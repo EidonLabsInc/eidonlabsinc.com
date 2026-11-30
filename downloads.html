@@ -161,12 +161,13 @@
   var form = document.getElementById('deskForm');
   var answers = {
     build: 'We build AI companions people can talk with, and tools that check claims against the record of what actually happened. Vesper, our companion, is in trial on phones today. Our research is gathered on this site.',
-    trial: 'The Vesper trial runs on phones for a small group today, by invitation. Leave us a message with how to reach you, and we will let you know when more places open up.',
+    trial: 'The Vesper trial runs on phones and in the chat tile on this page, for a small group today, by invitation. Email support@eidonlabsinc.com with the subject Vesper trial and your name, and we will write back with your trial token. You can also leave your details in a message here.',
     person: 'Of course. Fill in the short form and your message goes straight to our team. A person reads every message and will get back to you.'
   };
   function add(text, cls){
     var p = document.createElement('p');
     p.className = cls;
+    p.textContent = text;
     log.appendChild(p);
     log.scrollTop = log.scrollHeight;
   }
