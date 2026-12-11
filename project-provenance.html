@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project Provenance - Eidon Labs Inc</title>
+  <meta name="description" content="Project Provenance: the Eidon Labs trust and safety case study on how AI systems confuse background content, media, and game play with a user's own words, and the standard we set in response.">
+  <link rel="icon" href="logo.jpg">
+  <meta property="og:title" content="Project Provenance - Eidon Labs Inc">
+  <meta property="og:description" content="Heard, but not said by the user: a case study on background content, game speech, and crime misclassification in large language models, with the Eidon Labs opinion statement.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://eidonlabsinc.com/project-provenance.html">
+  <meta property="og:image" content="https://eidonlabsinc.com/banner.jpg">
+<style>
+  :root{
+    --ink:#1d2530; --muted:#5b6673; --accent:#b34a12; --line:#e4e8ed; --card:#f7f8fa;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background-color:#fff;line-height:1.65;background-image:linear-gradient(to bottom, rgba(255,255,255,0) 24%, rgba(255,255,255,.72) 44%, #ffffff 64%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100' viewBox='0 0 56 100'%3E%3Cpath d='M28 66L0 50L0 16L28 0L56 16L56 50L28 66L28 100' fill='none' stroke='%232ea86f' stroke-opacity='0.34'/%3E%3Cpath d='M28 0L28 34L0 50L0 84L28 100L56 84L56 50L28 34' fill='none' stroke='%232ea86f' stroke-opacity='0.34'/%3E%3C/svg%3E")}
+  .wrap{max-width:880px;margin:0 auto;padding:0 24px}
+  .banner{background:#02081a}
+  .banner img{width:100%;height:clamp(118px,32vw,430px);object-fit:cover;object-position:center 40%;display:block}
+  .place{background:#02081a;text-align:center;font-size:12px;color:#8d99a8;letter-spacing:.22em;text-transform:uppercase;padding:0 24px 16px}
+  .hero{padding:64px 0 8px}
+  .hero h1{font-size:32px;line-height:1.25;margin:0 0 14px;font-weight:700}
+  .hero p{font-size:17px;color:var(--muted);margin:0;max-width:660px}
+  section{padding:36px 0}
+  h2{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:0 0 18px}
+  .entry{border-top:1px solid var(--line);padding:26px 0}
+  .entry:first-of-type{border-top:none}
+  .entry h3{margin:0 0 4px;font-size:20px}
+  .entry .meta{color:var(--muted);font-size:13px;letter-spacing:.05em;margin:0 0 12px}
+  .entry p{margin:0 0 12px;max-width:700px}
+  .entry ul{margin:0 0 12px;padding-left:20px;max-width:700px}
+  .entry li{margin-bottom:6px}
+  .entry h4{margin:18px 0 8px;font-size:16px}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  footer{border-top:1px solid var(--line);padding:22px 0 30px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+  <div class="banner">
+    <img src="banner.jpg" alt="Eidon Labs. AI, Robotics, Advanced Innovation.">
+  </div>
+  <div class="place">Charleston, Illinois</div>
+
+  <div class="wrap">
+    <div class="hero">
+      <h1>Project Provenance</h1>
+      <p>Trust and safety research from Eidon Labs Inc: how AI systems come to act on words a user never said, and the standard we set so ours classify what a person actually did, in the context in which they did it, before anyone acts on the classification.</p>
+      <p style="margin-top:14px"><a href="index.html">Back to the home page</a> &middot; <a href="research.html">All research</a></p>
+    </div>
+
+    <section>
+      <h2>The study in one paragraph</h2>
+      <div class="entry">
+        <p>Modern assistants increasingly work by ear: they sit in rooms, on calls, and inside games and voice chats, transcribing everything the microphone catches and reasoning over the result as if it were one person's deliberate message. Project Provenance studies what goes wrong when a system skips the first question, whose words were these. In our founding case, lawful adult content playing in the background of a room, not in English and involving no illegal material of any kind, was heard by an assistant, attributed to the user, and answered as though the user had asked for it, and the refusal escalated the framing to children although nothing in the situation involved a child. In the second class of case, the words are the user's own but the world they belong to is a game, and ordinary game speech about killing or kidnapping an in-game opponent can be matched to real-world crime categories. Our central claim: a safety system must establish the source and context of words before it classifies their content. Background sound is not a user request, quoted or played media is not user conduct, and violence inside a game is not violence in the world, and no external report should ever rest on a machine classification alone.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>The documents</h2>
+
+      <div class="entry">
+        <h3>Heard, but not said by the user</h3>
+        <p class="meta">Trust and Safety Case Study &middot; Eidon Labs Inc &middot; December 11, 2026 &middot; 20 pages</p>
+        <p>The case study. It examines the two founding cases from our own recent experience, sets out what the evidence shows about why current models make this class of mistake, reviews the wider record on reporting volumes, false positives, and provider safeguards, and lays out the standard and the build plan Eidon Labs will follow in its own products, including Vesper. No specific model, product, or company is named as a tested subject anywhere in the study.</p>
+        <p><a href="project-provenance-case-study.pdf">Read the case study (PDF)</a></p>
+      </div>
+
+      <div class="entry">
+        <h3>Heard is not the same as said: our position on trust and safety</h3>
+        <p class="meta">Opinion Statement &middot; Eidon Labs Inc &middot; December 11, 2026 &middot; 7 pages</p>
+        <p>Our summary statement and opinion piece, on company letterhead and signed by the Founder. It states what the research found, what we believe it means, and how Eidon Labs will maintain and handle these questions differently: machines flag, humans decide, provenance and categories stay separate, and every decision can be appealed and audited. The statement passed an Internal Affairs accuracy, citation, date, and defamation review on December 11, 2026, with all required cures applied.</p>
+        <p><a href="project-provenance-opinion-statement.pdf">Read the opinion statement (PDF)</a></p>
+      </div>
+    </section>
+
+    <section>
+      <h2>What the study finds</h2>
+      <div class="entry">
+        <ul>
+          <li><strong>Source comes before content.</strong> Until a system knows whether words came from the user, another person, a television, an advertisement, or a game, it does not yet have anything it is entitled to classify as user conduct.</li>
+          <li><strong>Adult and minor are separate questions.</strong> Adult content involving adults is its own category, handled on its own terms. It is not, by itself, evidence about a minor, and treating it as such is a misclassification with serious consequences for an innocent person.</li>
+          <li><strong>Game context changes the meaning of violent words.</strong> The same sentence is a threat, a joke, a line of dialogue, or a routine callout depending on the activity around it. Context is not a courtesy detail; it is part of the evidence.</li>
+          <li><strong>No translation needs to happen for foreign speech to become an apparent request.</strong> Multilingual systems can pass from sound in one language to an English category or refusal with no transcript and no translation step anywhere in the record, which is why our standard requires the original wording, the detected language, and an independent translation before any overheard segment can be attributed to a user.</li>
+          <li><strong>The wider record runs at very large scale.</strong> The NCMEC CyberTipline received 36.2 million reports in 2023 and 20.5 million in 2024, and in one large provider's 2025 program scanning public web material collected for model training, human review found 99.60 percent of initially reported items were false positives; those reports accused no individual user. No authoritative total of false allegations exists, and the study does not invent one.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>The standard we set</h2>
+      <div class="entry">
+        <p>The rule came first. On December 9, 2026, the day the founding incident was examined, Eidon Labs adopted an Accurate Classification Rule for every company application, including Vesper and Andrew: adult content and evidence involving a minor are classified on separate axes and never merged; background content is never attributed to the account holder; game violence is not a real violent act; flagged material is logged in its exact original wording with source and context attached; and no external report is made without human review, except where evidence involving a minor is clear and immediate. On December 10, 2026, we created the position of Director of Trust and Safety, a named human with sole authority to approve external reports, supported by a trained reviewer, with two-person concurrence on external reports and appeals decided by a reviewer who did not make the original decision. The lab build that implements the rule passed its full test suite and is not yet live on Vesper; the study says so plainly, and so do we.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Publication record</h2>
+      <div class="entry">
+        <p>This page is the canonical home of Project Provenance. Both documents were first published here on December 11, 2026. Deposits and submissions elsewhere, including preprint servers and the Journal of Online Trust and Safety, are recorded on this page as they are completed.</p>
+        <p>Author: Joshua Henne, Founder, Eidon Labs Inc., Charleston, Illinois. Contact: <a href="mailto:joshua@eidonlabsinc.com">joshua@eidonlabsinc.com</a></p>
+      </div>
+    </section>
+
+    <footer>&copy; 2026 Eidon Labs Inc. All rights reserved. &middot; <a href="index.html">Home</a> &middot; <a href="reports.html">Reports</a> &middot; <a href="https://github.com/EidonLabsInc">GitHub</a> &middot; <a href="https://www.facebook.com/joshua.henne.2025">Facebook</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a></footer>
+  </div>
+</body>
+</html>
