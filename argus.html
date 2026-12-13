@@ -4,16 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Project Argus - Eidon Labs Inc</title>
-  <meta name="description" content="Project Argus is Eidon Labs' own antivirus for Windows: lean, honest, no bloat, tied into the Eidon Labs Support app. In development.">
+  <meta name="description" content="Project Argus is Eidon Labs' own antivirus for Windows: lean, honest, no bloat, tied into the Eidon Labs Support app. $9.99/month for the whole household. In development.">
   <link rel="icon" href="logo.jpg">
   <meta property="og:title" content="Project Argus - Eidon Labs Inc">
-  <meta property="og:description" content="Project Argus is Eidon Labs' own antivirus for Windows: lean, honest, no bloat, tied into the Eidon Labs Support app. In development.">
+  <meta property="og:description" content="Project Argus is Eidon Labs' own antivirus for Windows: lean, honest, no bloat, tied into the Eidon Labs Support app. $9.99/month for the whole household. In development.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://eidonlabsinc.com/argus.html">
   <meta property="og:image" content="https://eidonlabsinc.com/banner.jpg">
 <style>
   :root{
     --ink:#1d2530; --muted:#5b6673; --accent:#b34a12; --line:#e4e8ed; --card:#f7f8fa;
+    --deep:#02081a; --cyan:#39c2d7; --gold:#e8b34b;
   }
   *{box-sizing:border-box}
   body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background-color:#fff;line-height:1.65;background-image:linear-gradient(to bottom, rgba(255,255,255,0) 24%, rgba(255,255,255,.72) 44%, #ffffff 64%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100' viewBox='0 0 56 100'%3E%3Cpath d='M28 66L0 50L0 16L28 0L56 16L56 50L28 66L28 100' fill='none' stroke='%232ea86f' stroke-opacity='0.34'/%3E%3Cpath d='M28 0L28 34L0 50L0 84L28 100L56 84L56 50L28 34' fill='none' stroke='%232ea86f' stroke-opacity='0.34'/%3E%3C/svg%3E")}
@@ -21,10 +22,6 @@
   .banner{background:#02081a}
   .banner img{width:100%;height:clamp(118px,32vw,430px);object-fit:cover;object-position:center 40%;display:block}
   .place{background:#02081a;text-align:center;font-size:12px;color:#8d99a8;letter-spacing:.22em;text-transform:uppercase;padding:0 24px 16px}
-  .hero{padding:64px 0 8px}
-  .hero h1{font-size:32px;line-height:1.25;margin:0 0 14px;font-weight:700}
-  .hero p{font-size:17px;color:var(--muted);margin:0;max-width:660px}
-  .hero video{width:100%;max-width:420px;border-radius:10px;display:block;margin:28px 0 4px}
   section{padding:36px 0}
   h2{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:0 0 18px}
   .entry{border-top:1px solid var(--line);padding:26px 0}
@@ -38,6 +35,49 @@
   a{color:var(--accent);text-decoration:none}
   a:hover{text-decoration:underline}
   footer{border-top:1px solid var(--line);padding:22px 0 30px;color:var(--muted);font-size:13px}
+
+  /* Argus hero — the loud part */
+  .argus-hero{background:radial-gradient(ellipse 90% 60% at 50% 0%, #0b2a4a 0%, var(--deep) 62%);color:#eef4f8;text-align:center;padding:56px 24px 48px;border-radius:0 0 18px 18px}
+  .argus-hero .eyebrow{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--cyan);margin:0 0 14px}
+  .argus-hero h1{font-size:clamp(34px,6vw,54px);line-height:1.12;margin:0 auto 16px;font-weight:800;max-width:720px}
+  .argus-hero h1 .gold{color:var(--gold)}
+  .argus-hero .sub{font-size:18px;color:#c3d2de;margin:0 auto 20px;max-width:620px}
+  .argus-hero .priceline{font-size:21px;font-weight:700;color:#fff;margin:0 0 6px}
+  .argus-hero .priceline .per{color:var(--cyan)}
+  .argus-hero .pricenote{font-size:14px;color:#8d99a8;margin:0 0 26px}
+  .argus-hero video{width:100%;max-width:560px;border-radius:14px;display:block;margin:0 auto 28px;box-shadow:0 18px 60px rgba(57,194,215,.22)}
+  .cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:0 0 18px}
+  .btn{display:inline-block;padding:13px 26px;border-radius:10px;font-weight:700;font-size:16px;text-decoration:none}
+  .btn:hover{text-decoration:none;filter:brightness(1.08)}
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-ghost{background:transparent;color:#eef4f8;border:1px solid #3d5a74}
+  .argus-hero .statusline{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#8d99a8;margin:0}
+
+  /* Feature grid */
+  .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .feature{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+  .feature h3{margin:0 0 6px;font-size:17px}
+  .feature p{margin:0;color:var(--muted);font-size:15px}
+
+  /* Pricing cards */
+  .tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin:6px 0 18px}
+  .tier{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 18px;text-align:center;display:flex;flex-direction:column}
+  .tier.featured{border:2px solid var(--accent);background:#fff}
+  .tier .tname{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+  .tier .tprice{font-size:30px;font-weight:800;margin:0;line-height:1.1}
+  .tier .tper{font-size:13px;color:var(--muted);margin:2px 0 10px}
+  .tier .tdesc{font-size:14px;color:var(--muted);margin:0 0 16px;flex:1}
+  .tier .btn{padding:11px 14px;font-size:14px}
+  .btn-card{background:var(--ink);color:#fff}
+  .tier.featured .btn-card{background:var(--accent)}
+  .honest{background:#fdf6ef;border:1px solid #ecd9c6;border-radius:12px;padding:18px 20px;max-width:700px}
+  .honest p{margin:0}
+
+  /* Download slot */
+  .download-box{border:2px dashed var(--line);border-radius:12px;padding:28px 22px;text-align:center}
+  .download-box h3{margin:0 0 8px;font-size:20px}
+  .download-box p{margin:0 auto 10px;max-width:560px;color:var(--muted)}
+  .btn-disabled{display:inline-block;padding:12px 24px;border-radius:10px;background:var(--line);color:var(--muted);font-weight:700;font-size:15px}
 </style>
 </head>
 <body>
@@ -47,14 +87,20 @@
   <div class="place">Charleston, Illinois</div>
 
   <div class="wrap">
-    <div class="hero">
-      <h1>Project Argus</h1>
-      <p>Argus is our own antivirus for Windows: lean, honest, and built to work alongside Windows Defender, tied straight into the Eidon Labs Support app so a real person responds when it sees something.</p>
+    <div class="argus-hero">
+      <p class="eyebrow">Eidon Labs &middot; Project Argus</p>
+      <h1>The antivirus that <span class="gold">watches</span> while you work.</h1>
+      <p class="sub">Argus is our own antivirus for Windows: lean, honest, and built to work alongside Windows Defender &mdash; and when it sees something, a real person at Eidon Labs responds.</p>
       <video autoplay muted loop playsinline aria-label="The Eidon Labs eye transforming into the Argus logo">
         <source src="argus_moving_icon.mp4" type="video/mp4">
       </video>
-      <p style="margin-top:14px"><strong>Status: In development.</strong> Argus is not finished and is not for sale yet.</p>
-      <p style="margin-top:14px"><a href="index.html">Back to the home page</a></p>
+      <p class="priceline">$9.99<span class="per">/month</span></p>
+      <p class="pricenote">Your whole household. Up to 5 devices. No cheap first year that triples at renewal.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#get-argus">Join the founding list</a>
+        <a class="btn btn-ghost" href="#how">See what it does</a>
+      </div>
+      <p class="statusline">Status: In development &mdash; building in the open</p>
     </div>
 
     <section>
@@ -66,43 +112,103 @@
         <p>We're building it in the open. Follow along.</p>
         <p>— Joshua Henne, Founder, Eidon Labs Inc.</p>
         <p>#EidonLabs #ProjectArgus #EidonArgus #Antivirus #CyberSecurity #InfoSec #EndpointProtection #WindowsSecurity #MalwareProtection #NoBloat #TechInnovation #AI #SmallBusinessTech #MSP #Illinois</p>
+        <p><a href="index.html">Back to the home page</a></p>
       </div>
     </section>
 
-    <section>
-      <h2>How Argus works</h2>
-      <div class="entry">
-        <ul>
-          <li><strong>A companion, not a replacement.</strong> In its first version, Argus works alongside Windows Defender rather than replacing it.</li>
-          <li><strong>One lean service.</strong> Argus runs as a single service with an idle budget of 60 MB or less, so it watches without slowing your machine to a crawl.</li>
-          <li><strong>Scanning, on demand and on access.</strong> Argus scans files when you ask it to, and as files are opened and used.</li>
-          <li><strong>Several ways of catching trouble.</strong> Hash and signature matching, human-read YARA rules, and a behavioral watch that looks for programs acting the way malware acts.</li>
-          <li><strong>Encrypted quarantine, with restore.</strong> Anything Argus catches is held in encrypted quarantine, and can be restored if a catch turns out to be a mistake.</li>
-          <li><strong>Updates that can undo themselves.</strong> Definition updates are signed, and if an update goes wrong it rolls back automatically.</li>
-          <li><strong>Zero telemetry.</strong> Nothing leaves your machine. Argus sends no usage data, no file data, and no reports to us or to anyone else.</li>
-          <li><strong>A real person responds.</strong> Detections file tickets in the Eidon Labs Support app, so when Argus sees something, a real person at Eidon Labs sees it too and responds.</li>
-        </ul>
+    <section id="how">
+      <h2>What Argus does</h2>
+      <div class="features">
+        <div class="feature">
+          <h3>👁️ A second set of eyes</h3>
+          <p>Argus stands beside Microsoft Defender as a second-opinion scanner and behavioral watch. It does not switch Defender off &mdash; two layers catch more than one.</p>
+        </div>
+        <div class="feature">
+          <h3>🪶 Under 60 MB at idle</h3>
+          <p>One lean service with a hard footprint budget: 60 MB of memory at idle or the build does not ship. No bundled VPN, no optimizer, no toolbars, no ads.</p>
+        </div>
+        <div class="feature">
+          <h3>🔍 Checked as files land</h3>
+          <p>Files are scanned on demand and as they arrive, against known-bad fingerprints and a rules engine where every shipped rule has been read by a human on our team.</p>
+        </div>
+        <div class="feature">
+          <h3>🎭 A watch for bad behavior</h3>
+          <p>A short, deliberate list of high-signal behaviors: unsigned programs writing into startup, bulk file renaming and encryption patterns, documents spawning shells.</p>
+        </div>
+        <div class="feature">
+          <h3>🔒 Encrypted quarantine</h3>
+          <p>Anything Argus catches is held in encrypted quarantine, with one-click restore if a catch turns out to be a mistake, and permanent delete when it isn't.</p>
+        </div>
+        <div class="feature">
+          <h3>🤫 Nothing leaves your machine</h3>
+          <p>No cloud lookups. No telemetry. No usage data, no file data, no reports sent anywhere. Definition updates are signed by Eidon Labs and roll back automatically if a set fails its self-check.</p>
+        </div>
+        <div class="feature">
+          <h3>🎫 A real person responds</h3>
+          <p>Serious detections write a ticket straight into the Eidon Labs Support app, so when Argus sees something, help is already on its way &mdash; not just a dialog box.</p>
+        </div>
+        <div class="feature">
+          <h3>🖥️ Lives in your tray</h3>
+          <p>No desktop clutter. Argus sits in the system tray, its app a click away, with real settings built in &mdash; and it says its own limits plainly on its home screen: companion, user-mode, working alongside Defender.</p>
+        </div>
       </div>
     </section>
 
-    <section>
-      <h2>Planned pricing</h2>
+    <section id="get-argus">
+      <h2>Get Argus</h2>
+      <div class="honest">
+        <p><strong>Argus is in development.</strong> Join the founding list today and your rate is locked at launch &mdash; no card, no charge until it ships.</p>
+      </div>
+      <div class="tiers">
+        <div class="tier featured">
+          <p class="tname">Argus Monthly</p>
+          <p class="tprice">$9.99</p>
+          <p class="tper">per month</p>
+          <p class="tdesc">One household, up to 5 devices. The whole product &mdash; protection, signed definition updates, and the Support-app tie-in.</p>
+          <a class="btn btn-card" href="mailto:joshua@eidonlabsinc.com?subject=Argus%20founding%20list%20%E2%80%94%20Monthly">Join the founding list</a>
+        </div>
+        <div class="tier">
+          <p class="tname">Argus Yearly</p>
+          <p class="tprice">$99</p>
+          <p class="tper">per year</p>
+          <p class="tdesc">The same household coverage, up to 5 devices, paid once a year &mdash; two months free against the monthly rate.</p>
+          <a class="btn btn-card" href="mailto:joshua@eidonlabsinc.com?subject=Argus%20founding%20list%20%E2%80%94%20Yearly">Join the founding list</a>
+        </div>
+        <div class="tier">
+          <p class="tname">Argus Family</p>
+          <p class="tprice">$14.99</p>
+          <p class="tper">per month</p>
+          <p class="tdesc">Up to 15 devices across the extended household &mdash; your machines, the kids', and the ones you get called to fix.</p>
+          <a class="btn btn-card" href="mailto:joshua@eidonlabsinc.com?subject=Argus%20founding%20list%20%E2%80%94%20Family">Join the founding list</a>
+        </div>
+        <div class="tier">
+          <p class="tname">Argus for Business</p>
+          <p class="tprice">$8</p>
+          <p class="tper">per seat / month, billed annually</p>
+          <p class="tdesc">Minimum 5 seats, with the managed layer and Support-app ticket integration for your whole fleet.</p>
+          <a class="btn btn-card" href="mailto:joshua@eidonlabsinc.com?subject=Argus%20founding%20list%20%E2%80%94%20Business">Join the founding list</a>
+        </div>
+      </div>
       <div class="entry">
-        <p>Nothing is sold yet. Argus is in development, and there is nothing to buy until the product ships. The planned pricing is:</p>
-        <ul>
-          <li><strong>Monthly: $9.99/month</strong> — household, up to 5 devices.</li>
-          <li><strong>Yearly: $99/year</strong> — household, up to 5 devices.</li>
-          <li><strong>Family: $14.99/month</strong> — up to 15 devices.</li>
-          <li><strong>Business: $8/seat/month, billed annually</strong> — minimum 5 seats.</li>
-        </ul>
-        <p>These are planned prices for a product still in development, and planned prices may change before anything is sold.</p>
+        <p>Flat pricing is the deal: no pop-up upsells, no protection held hostage in a higher tier, no renewal ambush. Cancel anytime; protection runs to the end of the paid period. Founding-list members keep the launch rate &mdash; joining costs nothing and charges nothing.</p>
+      </div>
+    </section>
+
+    <section id="download">
+      <h2>Download</h2>
+      <div class="download-box">
+        <h3>The Argus installer lands here at launch</h3>
+        <p>When Argus ships, the installer will be a single signed EXE, downloaded from this page &mdash; no bundles, no download managers, nothing else riding along.</p>
+        <p>Its SHA-256 fingerprint will be published right beside the download, so you can verify the file you got is the file we signed.</p>
+        <p><span class="btn-disabled">Coming at launch</span></p>
+        <p>Want it the day it ships? <a href="#get-argus">Join the founding list</a> and your rate is locked.</p>
       </div>
     </section>
 
     <section>
       <h2>Status</h2>
       <div class="entry">
-        <p><strong>In development.</strong> We are building Argus in the open and will say plainly here where it stands. When it ships, this page will say so, and only then will it be sold.</p>
+        <p><strong>In development.</strong> We are building Argus in the open and will say plainly here where it stands. Nothing is sold and nothing can be downloaded until the canary-proven build ships &mdash; and when it ships, this page will say so.</p>
         <p>Questions? Email <a href="mailto:support@eidonlabsinc.com?subject=Project%20Argus">support@eidonlabsinc.com</a> with the subject "Project Argus".</p>
       </div>
     </section>
