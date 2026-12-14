@@ -20,7 +20,7 @@
   body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background-color:#fff;line-height:1.65;background-image:linear-gradient(to bottom, rgba(255,255,255,0) 24%, rgba(255,255,255,.72) 44%, #ffffff 64%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100' viewBox='0 0 56 100'%3E%3Cpath d='M28 66L0 50L0 16L28 0L56 16L56 50L28 66L28 100' fill='none' stroke='%232ea86f' stroke-opacity='0.34'/%3E%3Cpath d='M28 0L28 34L0 50L0 84L28 100L56 84L56 50L28 34' fill='none' stroke='%232ea86f' stroke-opacity='0.34'/%3E%3C/svg%3E")}
   .wrap{max-width:880px;margin:0 auto;padding:0 24px}
   .banner{background:#02081a}
-  .banner img{width:100%;height:clamp(118px,32vw,430px);object-fit:cover;object-position:center 40%;display:block}
+  .banner img{width:100%;height:clamp(90px,18vw,220px);object-fit:cover;object-position:center 40%;display:block}
   .place{background:#02081a;text-align:center;font-size:12px;color:#8d99a8;letter-spacing:.22em;text-transform:uppercase;padding:0 24px 16px}
   section{padding:36px 0}
   h2{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:0 0 18px}
@@ -35,6 +35,7 @@
   a{color:var(--accent);text-decoration:none}
   a:hover{text-decoration:underline}
   footer{border-top:1px solid var(--line);padding:22px 0 30px;color:var(--muted);font-size:13px}
+  footer a{display:inline-block;padding:6px 4px}
 
   /* Argus hero — the loud part */
   .argus-hero{background:radial-gradient(ellipse 90% 60% at 50% 0%, #0b2a4a 0%, var(--deep) 62%);color:#eef4f8;text-align:center;padding:56px 24px 48px;border-radius:0 0 18px 18px}
@@ -91,15 +92,15 @@
       <p class="eyebrow">Eidon Labs &middot; Project Argus</p>
       <h1>The antivirus that <span class="gold">watches</span> while you work.</h1>
       <p class="sub">Argus is our own antivirus for Windows: lean, honest, and built to work alongside Windows Defender &mdash; and when it sees something, a real person at Eidon Labs responds.</p>
-      <video autoplay muted loop playsinline aria-label="The Eidon Labs eye transforming into the Argus logo">
-        <source src="argus_moving_icon.mp4" type="video/mp4">
-      </video>
       <p class="priceline">$9.99<span class="per">/month</span></p>
       <p class="pricenote">Your whole household. Up to 5 devices. No cheap first year that triples at renewal.</p>
       <div class="cta-row">
         <a class="btn btn-primary" href="#get-argus">Join the founding list</a>
         <a class="btn btn-ghost" href="#how">See what it does</a>
       </div>
+      <video autoplay muted loop playsinline aria-label="The Eidon Labs eye transforming into the Argus logo">
+        <source src="argus_moving_icon.mp4" type="video/mp4">
+      </video>
       <p class="statusline">Status: In development &mdash; building in the open</p>
     </div>
 
@@ -140,12 +141,12 @@
           <p>Anything Argus catches is held in encrypted quarantine, with one-click restore if a catch turns out to be a mistake, and permanent delete when it isn't.</p>
         </div>
         <div class="feature">
-          <h3>🤫 Nothing leaves your machine</h3>
-          <p>No cloud lookups. No telemetry. No usage data, no file data, no reports sent anywhere. Definition updates are signed by Eidon Labs and roll back automatically if a set fails its self-check.</p>
+          <h3>🤫 Almost nothing leaves your machine</h3>
+          <p>No cloud lookups. No telemetry. No usage data, and no file contents, ever. The one exception is the support ticket below: on a serious detection it carries the detection's name and the file's path &mdash; never the file itself, which stays in encrypted quarantine on your machine. Definition updates are signed by Eidon Labs and roll back automatically if a set fails its self-check.</p>
         </div>
         <div class="feature">
           <h3>🎫 A real person responds</h3>
-          <p>Serious detections write a ticket straight into the Eidon Labs Support app, so when Argus sees something, help is already on its way &mdash; not just a dialog box.</p>
+          <p>Serious detections write a ticket straight into the Eidon Labs Support app &mdash; the detection's name and the file's path, never the file itself &mdash; and you see the same detection in Argus at the same moment. When Argus sees something, help is already on its way &mdash; not just a dialog box.</p>
         </div>
         <div class="feature">
           <h3>🖥️ Lives in your tray</h3>
