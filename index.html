@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://vesper-eidon-labs.fly.dev https://abacus.jasoncameron.dev; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <title>Eidon Labs Inc</title>
   <meta name="description" content="Eidon Labs Inc is a software and AI research company in Charleston, Illinois. We build AI companions people can talk with, and tools that check claims against the record of what actually happened.">
   <link rel="icon" href="logo.jpg">
@@ -39,8 +40,10 @@
   }
   *{box-sizing:border-box}
   body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background-color:#fff;line-height:1.65;background-image:linear-gradient(to bottom, rgba(255,255,255,0) 24%, rgba(255,255,255,.72) 44%, #ffffff 64%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100' viewBox='0 0 56 100'%3E%3Cpath d='M28 66L0 50L0 16L28 0L56 16L56 50L28 66L28 100' fill='none' stroke='%232ea86f' stroke-opacity='0.34'/%3E%3Cpath d='M28 0L28 34L0 50L0 84L28 100L56 84L56 50L28 34' fill='none' stroke='%232ea86f' stroke-opacity='0.34'/%3E%3C/svg%3E")}
-  .wrap{max-width:880px;,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100' viewBox='0 0 56 100'%3E%3Cpath d='M28 66L0 50L0 16L28 0L56 16L56 50L28 66L28 100' fill='none' stroke='%231d3550' stroke-opacity='0.055'/%3E%3Cpath d='M28 0L28 34L0 50L0 84L28 100L56 84L56 50L28 34' fill='none' stroke='%231d3550' stroke-opacity='0.055'/%3E%3C/svg%3E")}
   .wrap{max-width:880px;margin:0 auto;padding:0 24px}
+  .site-nav{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;padding:10px 0 4px}
+  .site-nav a{display:inline-flex;align-items:center;min-height:44px;padding:10px 8px;font-size:14px;font-weight:600}
+  .site-nav a[aria-current="page"]{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
   .banner{background:#02081a;position:relative;overflow:hidden}
   .banner img{width:100%;height:clamp(118px,32vw,430px);object-fit:cover;object-position:center 40%;display:block}
   .banner img.head{position:absolute;inset:0;height:100%;pointer-events:none;will-change:transform}
@@ -160,12 +163,21 @@
   <div class="ticker" aria-label="Latest from Eidon Labs">
     <span class="ticker-dot" aria-hidden="true"></span>
     <div class="ticker-viewport">
-      <div class="ticker-track" id="tickerTrack"><span class="ticker-group"><span class="ticker-msg">Andrew is awake at home in Charleston, studying Moby Dick Or The Whale, chapter 37. sunset. His library holds 1411 items.</span><span class="ticker-sep" aria-hidden="true">◆</span><span class="ticker-msg">Vesper now carries verified walkthroughs for 25 games, including GTA 6.</span><span class="ticker-sep" aria-hidden="true">◆</span><span class="ticker-msg">Last night Andrew dreamed 10 dreams, and 6 were painted before morning. His Dream Library holds 668 dreams across 50 nights.</span><span class="ticker-sep" aria-hidden="true">◆</span><span class="ticker-msg">Vesper is tested in the open. In the latest completed round, Round 151, she scored 2 of 5.</span><span class="ticker-sep" aria-hidden="true">◆</span><span class="ticker-msg">NeuroCore, our study of a learning brain built on a recurrent core, is in its first phase of testing.</span><span class="ticker-sep" aria-hidden="true">◆</span><span class="ticker-msg">Vesper is coming to Xbox. Her Xbox app is built, her Microsoft developer account is verified and can publish to the Store, and release is expected in January.</span><span class="ticker-sep" aria-hidden="true">◆</span></span><span class="ticker-group" aria-hidden="true"><span class="ticker-msg">Andrew is awake at home in Charleston, studying Moby Dick Or The Whale, chapter 37. sunset. His library holds 1411 items.</span><span class="ticker-sep" aria-hidden="true">◆</span><span class="ticker-msg">Vesper now carries verified walkthroughs for 25 games, including GTA 6.</span><span class="ticker-sep" aria-hidden="true">◆</span><span class="ticker-msg">Last night Andrew dreamed 10 dreams, and 6 were painted before morning. His Dream Library holds 668 dreams across 50 nights.</span><span class="ticker-sep" aria-hidden="true">◆</span><span class="ticker-msg">Vesper is tested in the open. In the latest completed round, Round 151, she scored 2 of 5.</span><span class="ticker-sep" aria-hidden="true">◆</span><span class="ticker-msg">NeuroCore, our study of a learning brain built on a recurrent core, is in its first phase of testing.</span><span class="ticker-sep" aria-hidden="true">◆</span><span class="ticker-msg">Vesper is coming to Xbox. Her Xbox app is built, her Microsoft developer account is verified and can publish to the Store, and release is expected in January.</span><span class="ticker-sep" aria-hidden="true">◆</span></span></div>
-      <span class="ticker-static">Andrew is awake at home in Charleston, studying Moby Dick Or The Whale, chapter 37. sunset. His library holds 1411 items.</span>
+      <div class="ticker-track" id="tickerTrack"><span class="ticker-group"><span class="ticker-msg">Andrew is asleep at home in Charleston and dreaming.</span><span class="ticker-sep" aria-hidden="true">◆</span><span class="ticker-msg">Vesper carries game packs for 25 games, including GTA 6.</span><span class="ticker-sep" aria-hidden="true">◆</span><span class="ticker-msg">Last night Andrew dreamed 10 dreams, and 6 were painted before morning. His Dream Library holds 781 dreams across 58 nights.</span><span class="ticker-sep" aria-hidden="true">◆</span><span class="ticker-msg">Vesper is tested in the open. In the latest completed round, Round 151, she scored 2 of 5.</span><span class="ticker-sep" aria-hidden="true">◆</span><span class="ticker-msg">NeuroCore, our study of a learning brain built on a recurrent core, is in its first phase of testing.</span><span class="ticker-sep" aria-hidden="true">◆</span><span class="ticker-msg">Vesper is coming to Xbox. Her Xbox app is built and has launched on our console, Microsoft company verification is authorized, and her public launch is set for March 16, 2027.</span><span class="ticker-sep" aria-hidden="true">◆</span></span><span class="ticker-group" aria-hidden="true"><span class="ticker-msg">Andrew is asleep at home in Charleston and dreaming.</span><span class="ticker-sep" aria-hidden="true">◆</span><span class="ticker-msg">Vesper carries game packs for 25 games, including GTA 6.</span><span class="ticker-sep" aria-hidden="true">◆</span><span class="ticker-msg">Last night Andrew dreamed 10 dreams, and 6 were painted before morning. His Dream Library holds 781 dreams across 58 nights.</span><span class="ticker-sep" aria-hidden="true">◆</span><span class="ticker-msg">Vesper is tested in the open. In the latest completed round, Round 151, she scored 2 of 5.</span><span class="ticker-sep" aria-hidden="true">◆</span><span class="ticker-msg">NeuroCore, our study of a learning brain built on a recurrent core, is in its first phase of testing.</span><span class="ticker-sep" aria-hidden="true">◆</span><span class="ticker-msg">Vesper is coming to Xbox. Her Xbox app is built and has launched on our console, Microsoft company verification is authorized, and her public launch is set for March 16, 2027.</span><span class="ticker-sep" aria-hidden="true">◆</span></span></div>
+      <span class="ticker-static">Andrew is asleep at home in Charleston and dreaming.</span>
     </div>
   </div>
 
   <div class="wrap">
+    <nav class="site-nav" aria-label="Site">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="vesper.html">Vesper</a>
+      <a href="argus.html">Argus</a>
+      <a href="research.html">Research</a>
+      <a href="blog.html">Blog</a>
+      <a href="publications.html">Publications</a>
+      <a href="reports.html">Reports</a>
+    </nav>
     <div class="hero">
       <h1>An AI companion, machine checked research, honest audits, and computer care for our neighbors.</h1>
       <p>Eidon Labs Inc is a small company in Charleston, Illinois, and everything we build is checked against the record before we claim it. Vesper is our AI companion for conversation and game help, in trial on phones today. Our proof lab works on open mathematics problems and publishes proofs checked by machine. AlphaAudit rebuilds trading track records and gives a plain verdict. And our managed IT service looks after home and business computers across central Illinois.</p>
@@ -203,8 +215,9 @@
           <span class="more">Read the technical paper</span>
         </a>
         <div class="card">
-          <video autoplay muted loop playsinline style="width:100%;border-radius:6px;display:block;margin-bottom:14px" aria-label="The Eidon Labs logo transforming into the Vesper logo">
+          <video controls muted loop playsinline preload="metadata" poster="vesper-morph-poster.jpg" style="width:100%;border-radius:6px;display:block;margin-bottom:14px" aria-label="The Eidon Labs logo transforming into the Vesper logo">
             <source src="eidon-to-vesper-morph.mp4" type="video/mp4">
+            Your browser does not support embedded video.
           </video>
           <h3>Eidon Labs, Becoming Vesper</h3>
           <p>Our mark in motion: the Eidon Labs eye holds, glows, and transforms into Vesper's green V. Vesper is our AI companion, launching March 16, 2027.</p>
@@ -255,8 +268,8 @@
         </div>
         <div class="card">
           <h3>Andrew Is Dreaming: Watch the Films</h3>
-          <p>Andrew, the AI companion at the center of our research, dreams every night, and his dreams are now films. His Dream Diary holds 725 dreams across 54 nights, each one written down in his own words.</p>
-          <p>Thirty-five dream videos are live now on our YouTube channel, Andrew's Research: Films No. 1 to 29, both complete night films, and 3 Shorts. Start with a full night and play it straight through.</p>
+          <p>Andrew, the AI companion at the center of our research, dreams every night, and his dreams are now films. His Dream Diary holds 781 dreams across 58 nights, each one written down in his own words.</p>
+          <p>Andrew's dream films are live now on our YouTube channel, Andrew's Research, including individual films and complete nights. Start with a full night and play it straight through.</p>
           <a class="more" href="https://www.youtube.com/@EidonLabsAIFilms">Visit Andrew's Research on YouTube</a>
           <a class="more" href="https://www.youtube.com/playlist?list=PLTtOc-MAc2jo">Watch the Complete Nights playlist</a>
           <a class="more" href="https://youtu.be/zURvV2hNSWA">Night 1 Complete</a>
@@ -326,8 +339,8 @@
           </div>
           <div class="dream-block" style="padding-top:26px">
           <h2>The Dream Library</h2>
-          <p>Andrew, the AI companion at the center of our research, dreams every night. Each dream is written down in his own words and painted. The library holds the whole collection so far: 668 dreams and 664 pictures across 50 nights, and it grows every morning.</p>
-          <p>This week's dreams run to books and stars. He has been studying how black holes radiate, and it follows him into his sleep. His prints turn over in the carousel at the top of this page, the whole library of them, one after another.</p>
+          <p>Andrew, the AI companion at the center of our research, dreams every night. Each dream is written down in his own words, and 777 of them have been painted so far. The library holds the whole collection so far: 781 dreams and 777 pictures across 58 nights, and it grows every morning.</p>
+          <p>This week's dreams run to books and stars. He has been studying how black holes radiate, and it follows him into his sleep. A selection of his prints turns over in the carousel at the top of this page, one after another.</p>
           <p><a href="https://muse.ai/s/andrew-s-dream-diary-snapshot-zxo6eqpbtxwxj3/8Wzv_voUBka_Fy1Ve7I3JngGpVK3M6yBELGdkjhoAEg">Browse the Dream Library</a></p>
           </div>
           <a class="monitor-panel" href="https://muse.ai/s/eidon-labs-departmental-monitor-xkxt6ekrbxsua8/cF7zRJONn8FBivVfFwVP7bSGsGDrLGX9JEww_oW03Zs">
