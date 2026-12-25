@@ -1,0 +1,53 @@
+# Project Argus - Definitions v1 - Known-Bad SHA-256 Hash Set
+# Product: Eidon Argus (Eidon Labs Inc.)
+# File: hashes_v1.txt
+# Format: one lowercase hex SHA-256 hash per line; lines starting with '#' are comments.
+#         The service must ignore comment lines and blank lines when loading this set.
+#
+# SOURCES AND LICENSE TERMS
+# -------------------------
+# 1. EICAR Standard Anti-Virus Test File
+#    Source: European Institute for Computer Antivirus Research (EICAR),
+#            https://www.eicar.org - the industry-standard harmless test file.
+#    Terms: The EICAR test file is intended for public use to test anti-virus
+#           products. It is not malware, contains no executable payload, and is
+#           freely distributable for testing purposes. The hash below was
+#           computed locally in this build from the exact standard 68-byte
+#           EICAR string:
+#           X5O!P%@AP[4\PZX54(P^)7CC)7}$EICAR-STANDARD-ANTIVIRUS-TEST-FILE!$H+H*
+#    Entry: 275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f
+#
+# 2. House synthetic test samples (PENDING - harness seat)
+#    Source: Generated in-house by the Argus test harness seat. No external
+#            source, no external license - Eidon Labs house material.
+#    Terms: House-owned synthetic files only; they embed house marker strings
+#           (see rules_v1.yar) and perform only simulated / dummy-file actions.
+#    Status: The harness seat has not yet generated these samples at the time
+#            this v1 pack was built. The placeholder section below marks exactly
+#            where their hashes go. No hash is invented here.
+#
+# WHAT IS DELIBERATELY ABSENT - PLAINLY STATED
+# --------------------------------------------
+# This v1 set contains NO hashes from any real malware feed, and NO real
+# malware hashes at all. Per the Argus Design Paper (2026-12-13) sections 5
+# and 7.4: (a) testing in this build uses EICAR and house synthetics only -
+# no real malware material at all; and (b) the licensing of public hash feeds
+# and rule sets for commercial redistribution is UNVERIFIED - any source whose
+# terms do not clearly allow our use stays out, however good its data is.
+# Feed hashes may only be added in a later definitions release after the
+# definitions seat verifies and records each feed's license terms by name.
+#
+# --- Known-bad hashes begin below this line ---
+# EICAR Standard Anti-Virus Test File (68 bytes, computed locally, see above)
+275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f
+#
+# --- House synthetic test samples: PLACEHOLDER STRUCTURE (no entries yet) ---
+# When the harness seat generates each synthetic sample, add its real,
+# locally computed SHA-256 below, one per line, with a comment naming the
+# sample file it came from. Do not add any hash that was not computed locally
+# from a house-generated synthetic file in hand.
+# PLACEHOLDER: synthetic_startup_dropper  - hash pending harness generation
+# PLACEHOLDER: synthetic_massrename       - hash pending harness generation
+# PLACEHOLDER: synthetic_persistence      - hash pending harness generation
+# PLACEHOLDER: synthetic_behavior         - hash pending harness generation
+# --- End of hashes_v1.txt ---

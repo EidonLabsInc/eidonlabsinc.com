@@ -1,0 +1,34 @@
+{
+  "files": [
+    {
+      "name": "hashes_v1.txt",
+      "sha256": "f27a0b05eab11736bf42ade5f6f583a64737ae68a0df9192df97ab23a8df8106",
+      "size_bytes": 3211
+    },
+    {
+      "name": "rules_pack.bin",
+      "sha256": "8aae2da0cd0934fc4a29f69c339c47357e9e3b4e1965ebfac1f39ed641baf2a5",
+      "size_bytes": 34247
+    }
+  ],
+  "generated_utc": "2026-12-25T19:24:23Z",
+  "manifest_type": "argus-definitions",
+  "product": "Eidon Argus",
+  "signing_algorithm": "Ed25519",
+  "sources": [
+    {
+      "content": "EICAR test signature (hash computed locally from the standard EICAR test string, eicar.org) and five house-written pattern rules",
+      "license": "Eidon Labs house material; EICAR test file intended for public AV testing use",
+      "name": "Eidon Labs house definitions"
+    },
+    {
+      "author": "Florian Roth and contributors (Nextron Systems)",
+      "content": "250 community YARA rules converted to the Argus MiniYara grammar (plain-text strings and hit/filesize conditions only); author attribution retained in each rule's meta and in Argus detection messages, per DRL 1.1",
+      "license": "Detection Rule License (DRL) 1.1",
+      "name": "signature-base",
+      "note": "Rules whose syntax MiniYara cannot evaluate faithfully (hex/regex strings, module references, count/offset conditions) were not taken; they await the Phase-2 native YARA engine. Since pack v1.2.0 the converted rules ship compiled into Argus's binary rules pack (rules_pack.bin) under this same signed manifest; no raw rule text is distributed.",
+      "uri": "https://github.com/Neo23x0/signature-base"
+    }
+  ],
+  "version": "1.2.1"
+}
