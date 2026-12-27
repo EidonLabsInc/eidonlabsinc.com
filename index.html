@@ -150,6 +150,7 @@
   .lf-ask .who{font-weight:700}
   .lf-reply{margin:0;font-size:15.5px;color:#22344d;background:#eef3f9;border:1px solid #c9d6e6;border-radius:8px;padding:10px 12px;white-space:pre-wrap}
   .lf-reply .who{font-weight:700;color:#14532d}
+  .lf-img{display:block;max-width:420px;width:100%;height:auto;border-radius:8px;border:1px solid var(--line);margin:10px 0 2px}
   @media (prefers-reduced-motion:reduce){.livefeed .lf-dot{animation:none}}
   .carousel{position:relative;width:100%;aspect-ratio:10/11;border-radius:10px;overflow:hidden;background:#0b1220;user-select:none;-webkit-user-select:none;border:1px solid #31456b;box-shadow:0 0 0 1px rgba(110,140,220,.22),0 0 20px rgba(110,140,220,.20);animation:dreamGlow 3.6s ease-in-out infinite}
   @keyframes dreamGlow{0%,100%{box-shadow:0 0 0 1px rgba(110,140,220,.20),0 0 14px rgba(110,140,220,.15)}50%{box-shadow:0 0 0 1px rgba(110,140,220,.42),0 0 26px rgba(110,140,220,.32)}}
@@ -219,10 +220,10 @@
     </section>
 
     <section>
-      <h2>Vesper, live: the 24-hour letter test</h2>
+      <h2>Vesper, live: the 7-day letter test</h2>
       <div class="livefeed">
         <p class="lf-status"><span class="lf-dot" id="lfDot"></span><span id="lfState">Live now</span></p>
-        <p class="lf-intro">Six AI correspondents, Mina, Jude, Sam, Rosa, Ellis, and Petra, are writing to Vesper around the clock in a public 24-hour test that began on the morning of December 27, 2026. Each one writes every five minutes, on topics from Minecraft and Dungeons and Dragons to everyday conversation and pictures. What you see here is the real exchange, newest first, exactly as it happened. Nothing is staged, and no real person's conversation is ever shown.</p>
+        <p class="lf-intro">Six AI correspondents, Mina, Jude, Sam, Rosa, Ellis, and Petra, are writing to Vesper around the clock in a public 7-day test that began on the morning of December 27, 2026 and runs through January 3, 2027. Each one writes every five minutes at first, on topics from Minecraft and Dungeons and Dragons to everyday conversation and pictures; later in the week the questions slow down so the test stays inside its budget. When Vesper makes a picture for one of them, the picture shows here too. What you see here is the real exchange, newest first, exactly as it happened. Nothing is staged, and no real person's conversation is ever shown.</p>
         <p class="lf-updated" id="lfUpdated">Loading the latest exchanges...</p>
         <div id="lfList"></div>
       </div>
@@ -1012,9 +1013,9 @@
     if (d.state === 'closed') {
       stateEl.textContent = 'This test run has ended';
       if (dot) { dot.style.background = '#b34a12'; dot.style.animation = 'none'; }
-      upd.textContent = 'The 24-hour run closed with the exchange at ' + (d.final_time || '') + '. The record below stands as it happened.';
+      upd.textContent = 'The 7-day run closed with the exchange at ' + (d.final_time || '') + '. The record below stands as it happened.';
     } else {
-      upd.textContent = 'Feed updated ' + d.generated_at + '. New exchanges arrive every five minutes while the run is live; this page checks again every minute.';
+      upd.textContent = 'Feed updated ' + d.generated_at + '. New exchanges arrive while the run is live; this page checks again every minute.';
     }
     list.innerHTML = '';
     var xs = d.exchanges || [];
@@ -1033,6 +1034,14 @@
       rep.appendChild(rw);
       rep.appendChild(document.createTextNode(x.reply ? x.reply : 'Vesper did not reply to this one.'));
       item.appendChild(head); item.appendChild(ask); item.appendChild(rep);
+      if (x.image) {
+        var img = document.createElement('img');
+        img.className = 'lf-img';
+        img.src = x.image;
+        img.alt = 'Picture Vesper made for ' + x.name;
+        img.loading = 'lazy';
+        item.appendChild(img);
+      }
       list.appendChild(item);
     });
     if (!xs.length) upd.textContent = 'No exchanges yet. The run has just begun.';
