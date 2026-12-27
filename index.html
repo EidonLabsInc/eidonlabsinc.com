@@ -137,6 +137,20 @@
   .chat-lock input,.chat-row input{flex:1;min-width:0;background:#0a141f;border:1px solid #24503a;border-radius:6px;color:#e9f6ee;padding:8px;font-size:13px}
   .chat-lock button,.chat-row button{background:#14532d;color:#eafff2;border:1px solid #2ea35f;border-radius:6px;padding:8px 12px;font-size:13px;cursor:pointer}
   .chat-lock button:hover,.chat-row button:hover{background:#1a6b3c}
+  .livefeed{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:20px}
+  .livefeed .lf-status{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
+  .livefeed .lf-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#2ea86f;margin-right:7px;animation:tickerPulse 2.8s ease-in-out infinite}
+  .livefeed .lf-intro{margin:0 0 8px;color:var(--muted);font-size:15.5px;max-width:680px}
+  .livefeed .lf-updated{font-size:13px;color:var(--muted);margin:0 0 6px}
+  .lf-item{border-top:1px solid var(--line);padding:14px 0}
+  .lf-item:first-of-type{border-top:none}
+  .lf-head{font-size:13px;color:var(--muted);margin:0 0 6px}
+  .lf-head strong{color:var(--ink);font-size:14px}
+  .lf-ask{margin:0 0 6px;font-size:15.5px}
+  .lf-ask .who{font-weight:700}
+  .lf-reply{margin:0;font-size:15.5px;color:#22344d;background:#eef3f9;border:1px solid #c9d6e6;border-radius:8px;padding:10px 12px;white-space:pre-wrap}
+  .lf-reply .who{font-weight:700;color:#14532d}
+  @media (prefers-reduced-motion:reduce){.livefeed .lf-dot{animation:none}}
   .carousel{position:relative;width:100%;aspect-ratio:10/11;border-radius:10px;overflow:hidden;background:#0b1220;user-select:none;-webkit-user-select:none;border:1px solid #31456b;box-shadow:0 0 0 1px rgba(110,140,220,.22),0 0 20px rgba(110,140,220,.20);animation:dreamGlow 3.6s ease-in-out infinite}
   @keyframes dreamGlow{0%,100%{box-shadow:0 0 0 1px rgba(110,140,220,.20),0 0 14px rgba(110,140,220,.15)}50%{box-shadow:0 0 0 1px rgba(110,140,220,.42),0 0 26px rgba(110,140,220,.32)}}
   @media (prefers-reduced-motion:reduce){.chat-tile,.carousel{animation:none}}
@@ -202,6 +216,16 @@
         <iframe src="https://www.youtube-nocookie.com/embed/C9HA8xbjOow" title="Meet Vesper — The AI Companion for Xbox That Stands Guard | Eidon Labs" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       </div>
       <p>Vesper is the AI companion for Xbox that helps kids play and stands guard while they do. She launches March 16, 2027. <a href="vesper-announcement.html">Watch the announcement and read more</a>.</p>
+    </section>
+
+    <section>
+      <h2>Vesper, live: the 24-hour letter test</h2>
+      <div class="livefeed">
+        <p class="lf-status"><span class="lf-dot" id="lfDot"></span><span id="lfState">Live now</span></p>
+        <p class="lf-intro">Six AI correspondents, Mina, Jude, Sam, Rosa, Ellis, and Petra, are writing to Vesper around the clock in a public 24-hour test that began on the morning of December 27, 2026. Each one writes every five minutes, on topics from Minecraft and Dungeons and Dragons to everyday conversation and pictures. What you see here is the real exchange, newest first, exactly as it happened. Nothing is staged, and no real person's conversation is ever shown.</p>
+        <p class="lf-updated" id="lfUpdated">Loading the latest exchanges...</p>
+        <div id="lfList"></div>
+      </div>
     </section>
 
     <section>
@@ -975,6 +999,56 @@
       rebuild(data.messages.slice());
     }).catch(function(){});
   } catch (e) {}
+})();
+</script>
+<script>
+(function(){
+  var list = document.getElementById('lfList');
+  if (!list) return;
+  var upd = document.getElementById('lfUpdated'),
+      stateEl = document.getElementById('lfState'),
+      dot = document.getElementById('lfDot');
+  function render(d){
+    if (d.state === 'closed') {
+      stateEl.textContent = 'This test run has ended';
+      if (dot) { dot.style.background = '#b34a12'; dot.style.animation = 'none'; }
+      upd.textContent = 'The 24-hour run closed with the exchange at ' + (d.final_time || '') + '. The record below stands as it happened.';
+    } else {
+      upd.textContent = 'Feed updated ' + d.generated_at + '. New exchanges arrive every five minutes while the run is live; this page checks again every minute.';
+    }
+    list.innerHTML = '';
+    var xs = d.exchanges || [];
+    xs.forEach(function(x){
+      var item = document.createElement('div'); item.className = 'lf-item';
+      var head = document.createElement('p'); head.className = 'lf-head';
+      var nm = document.createElement('strong'); nm.textContent = x.name;
+      head.appendChild(nm);
+      head.appendChild(document.createTextNode(' \u00b7 ' + x.lane + ' \u00b7 ' + x.time + (x.latency_s != null ? ' \u00b7 Vesper answered in ' + x.latency_s + 's' : '')));
+      var ask = document.createElement('p'); ask.className = 'lf-ask';
+      var aw = document.createElement('span'); aw.className = 'who'; aw.textContent = x.name + ': ';
+      ask.appendChild(aw);
+      ask.appendChild(document.createTextNode(x.ask || ''));
+      var rep = document.createElement('p'); rep.className = 'lf-reply';
+      var rw = document.createElement('span'); rw.className = 'who'; rw.textContent = 'Vesper: ';
+      rep.appendChild(rw);
+      rep.appendChild(document.createTextNode(x.reply ? x.reply : 'Vesper did not reply to this one.'));
+      item.appendChild(head); item.appendChild(ask); item.appendChild(rep);
+      list.appendChild(item);
+    });
+    if (!xs.length) upd.textContent = 'No exchanges yet. The run has just begun.';
+  }
+  function load(){
+    try {
+      fetch('vesper-live.json', {cache: 'no-store'}).then(function(r){
+        if (!r || !r.ok) return null;
+        return r.json();
+      }).then(function(d){
+        if (d) render(d);
+      }).catch(function(){});
+    } catch (e) {}
+  }
+  load();
+  setInterval(load, 60000);
 })();
 </script>
 <div id="vcBox" style="position:fixed;left:10px;bottom:8px;z-index:60;font-size:11px;letter-spacing:.04em;color:#5a6b60;opacity:.8;font-family:inherit;">Visits: <span id="vcCount"></span></div>
