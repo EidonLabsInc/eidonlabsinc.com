@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://vesper-eidon-labs.fly.dev https://abacus.jasoncameron.dev; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<title>Departmental Monitor - Eidon Labs Inc</title>
+  <meta name="description" content="The Eidon Labs departmental monitor: real, verified progress only, updated hourly from the CTO efficiency review. No cadence numbers, no hollow scores.">
+  <link rel="icon" href="logo.jpg">
+  <meta property="og:title" content="Departmental Monitor - Eidon Labs Inc">
+  <meta property="og:description" content="Real, verified progress only, updated hourly. If work cannot be checked against its receipt, it is not published as a score.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://eidonlabsinc.com/monitor.html">
+  <meta property="og:image" content="https://eidonlabsinc.com/banner.jpg">
+<style>
+  :root{
+    --ink:#1d2530; --muted:#5b6673; --accent:#b34a12; --line:#e4e8ed; --card:#f7f8fa;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background-color:#fff;line-height:1.65;background-image:linear-gradient(to bottom, rgba(255,255,255,0) 24%, rgba(255,255,255,.72) 44%, #ffffff 64%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100' viewBox='0 0 56 100'%3E%3Cpath d='M28 66L0 50L0 16L28 0L56 16L56 50L28 66L28 100' fill='none' stroke='%232ea86f' stroke-opacity='0.34'/%3E%3Cpath d='M28 0L28 34L0 50L0 84L28 100L56 84L56 50L28 34' fill='none' stroke='%232ea86f' stroke-opacity='0.34'/%3E%3C/svg%3E")}
+  .wrap{max-width:880px;margin:0 auto;padding:0 24px}
+  .banner{background:#02081a}
+  .banner img{width:100%;height:clamp(118px,32vw,430px);object-fit:cover;object-position:center 40%;display:block}
+  .place{background:#02081a;text-align:center;font-size:12px;color:#8d99a8;letter-spacing:.22em;text-transform:uppercase;padding:0 24px 16px}
+  .hero{padding:64px 0 8px}
+  .hero h1{font-size:32px;line-height:1.25;margin:0 0 14px;font-weight:700}
+  .hero p{font-size:17px;color:var(--muted);margin:0;max-width:660px}
+  section{padding:36px 0}
+  h2{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:0 0 18px}
+  .post{border-top:1px solid var(--line);padding:22px 0}
+  .post:first-of-type{border-top:none;padding-top:4px}
+  .p-date{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 4px}
+  .p-title{font-size:19px;font-weight:600;color:var(--ink)}
+  .p-note{margin:4px 0 0;color:var(--muted);font-size:15px;max-width:680px}
+  .num{color:var(--accent)}
+  .null{color:var(--muted);font-weight:600}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  footer{border-top:1px solid var(--line);padding:22px 0 30px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+  <div class="banner">
+    <img src="banner.jpg" alt="Eidon Labs. AI, Robotics, Advanced Innovation.">
+  </div>
+  <div class="place">Charleston, Illinois</div>
+
+  <div class="wrap">
+    <div class="hero">
+      <h1>The Departmental Monitor</h1>
+      <p>This page shows real progress only. A desk is scored on work that was finished and checked against its receipt: verified closures and claims that held under review. A desk with no verified work in the current window is shown as not scored, with the reason stated. Scheduled jobs merely running on time is cadence, and cadence is never published here as a score.</p>
+      <p style="margin-top:14px">Readings as of Sunday, December 27, 2026, 7:16 AM CST. This page is regenerated every hour from the CTO efficiency review.</p>
+      <p style="margin-top:14px"><a href="index.html">Back to the home page</a></p>
+    </div>
+
+    <section>
+      <h2>Headline state</h2>
+      <div class="post">
+        <p class="p-title">Project Vesper: <span class="num">90</span></p>
+        <p class="p-note">Vesper&#x27;s Medium Plan stands finished. The LOW findings round is scheduled for tomorrow, Dec 28, on Tanner&#x27;s order. The Trust and Safety Plan is compiled and approved. Live service 0.5.54.70 on Fly v215, client 0.4.14, verified in the current reading. Agent ledger burn stands at 765 of 2000.</p>
+      </div>
+      <div class="post">
+        <p class="p-title">Done-groups: <span class="num">0 of 6</span></p>
+        <p class="p-note">No done-group has closed yet. The plan line for the six groups runs to Wednesday, December 30, 2026, and this page will show a group only when it closes with verified evidence.</p>
+      </div>
+      <div class="post">
+        <p class="p-title">Project Birch: <span class="num">8.2 percent</span></p>
+        <p class="p-note">8.2 percent verified. 69,187 of 847,550 curves with stack-one results (64,687 prior ok plus 4,500 rows in chunk 013, 0 failures, 12 of 170 chunks NAS-proven, Stage 5 held on the accounting gate, chunks 170 and 149 outputs still buffered and not counted), verified unchanged at the keeper cycle 06:56 on Dec 27, WesPC bridge healthy. Range 3 Stage 3 COMPLETE: 444 of 444 chunks, 2,217,152 ok and 3 failed closing to 2,217,155, hash pass PASS. Range 2 pull complete 260 of 260, 847,550 curves. Range 3 pull complete 740 of 740, 2,217,155 curves. Schroeder last verified at 4,330 of 24,630 on 2026-12-07.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Desk by desk</h2>
+      <div class="post">
+        <p class="p-title">Engineering: <span class="null">Not scored</span></p>
+        <p class="p-note">No new accepted closure counted in this hour; the 06:58 pack refresh scan edited no pack; Cadence, Verification and Throughput null, no fresh denominator this hour Open items: 9.</p>
+      </div>
+      <div class="post">
+        <p class="p-title">Audit and Truth: <span class="null">Not scored</span></p>
+        <p class="p-note">No verified closures or checked claims were counted in this window. Scheduled runs ran on time, which is cadence only, and cadence is not published as a score. Open items: 2.</p>
+      </div>
+      <div class="post">
+        <p class="p-title">Studies and Letters: <span class="null">Not scored</span></p>
+        <p class="p-note">No verified closures or checked claims were counted in this window. Scheduled runs ran on time, which is cadence only, and cadence is not published as a score. Open items: 3.</p>
+      </div>
+      <div class="post">
+        <p class="p-title">Systems and Home: <span class="null">Not scored</span></p>
+        <p class="p-note">No verified closures or checked claims were counted in this window. Scheduled runs ran on time, which is cadence only, and cadence is not published as a score. Open items: 6.</p>
+      </div>
+      <div class="post">
+        <p class="p-title">Knowledge and Research: <span class="null">Not scored</span></p>
+        <p class="p-note">All components null, score not carried; no verified shelving, source and title verification, or index work counted this hour Open items: 3.</p>
+      </div>
+      <div class="post">
+        <p class="p-title">Company: <span class="null">Not scored</span></p>
+        <p class="p-note">No verified closures or checked claims were counted in this window. Scheduled runs ran on time, which is cadence only, and cadence is not published as a score. Open items: 2.</p>
+      </div>
+      <div class="post">
+        <p class="p-title">App Desk: <span class="null">Not scored</span></p>
+        <p class="p-note">No verified closures or checked claims were counted in this window. Scheduled runs ran on time, which is cadence only, and cadence is not published as a score. Open items: 3.</p>
+      </div>
+      <div class="post">
+        <p class="p-title">App Help Center: <span class="null">Not scored</span></p>
+        <p class="p-note">No verified closures or checked claims were counted in this window. Scheduled runs ran on time, which is cadence only, and cadence is not published as a score. Open items: 1.</p>
+      </div>
+    </section>
+
+    <footer>
+      Eidon Labs Inc, Charleston, Illinois. Questions: +1 (447) 288-7635, Central Time. This monitor is updated hourly; a figure appears here only when the hourly review reading behind it carries its receipt.
+    </footer>
+  </div>
+</body>
+</html>
