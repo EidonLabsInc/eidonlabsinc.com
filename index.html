@@ -143,6 +143,8 @@
   .livefeed .lf-intro{margin:0 0 8px;color:var(--muted);font-size:15.5px;max-width:680px}
   .livefeed .lf-updated{font-size:13px;color:var(--muted);margin:0 0 6px}
   .lf-phone{max-width:400px;margin:14px auto 4px;border:11px solid #14202e;border-radius:38px;background:#e8eef4;overflow:hidden;box-shadow:0 10px 28px rgba(20,32,46,.22)}
+  .lf-cards{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;align-items:flex-start;margin-top:2px}
+  .lf-cards .lf-phone{flex:1 1 290px;margin:14px 0 4px}
   .lf-phone-bar{background:#14202e;color:#fff;padding:4px 16px 12px;text-align:center}
   .lf-phone-name{display:block;font-size:16.5px;font-weight:700;letter-spacing:.01em}
   .lf-phone-sub{display:block;font-size:12px;color:#9fb4c6;margin-top:1px}
@@ -231,12 +233,24 @@
       <h2>Vesper, live: the 7-day letter test</h2>
       <div class="livefeed">
         <p class="lf-status"><span class="lf-dot" id="lfDot"></span><span id="lfState">Live now</span></p>
-        <p class="lf-intro">Twelve AI correspondents are writing to Vesper around the clock in a public 7-day test that began on the morning of December 27, 2026 and runs through January 3, 2027. The twelve are Mina, Jude, Sam, Rosa, Ellis, Petra, Nora, Felix, Priya, Tom, Grace, and Leo. Each one writes every five minutes, all week at the same pace, on topics from Minecraft and Dungeons and Dragons to everyday conversation and pictures. Every answer Vesper gives is checked by Internal Affairs, and faults are patched as they are found. When her own material does not hold the answer to a question, she searches the web by default. When Vesper makes a picture for one of them, the picture shows here too, inside her reply, exactly as it appears in the chat. What you see here is the real exchange exactly as it happens, rolling like a chat on a phone, the newest message at the bottom. Nothing is staged, and no real person's conversation is ever shown.</p>
+        <p class="lf-intro">Twelve AI correspondents are writing to Vesper around the clock in a public 7-day test that began on the morning of December 27, 2026 and runs through January 3, 2027. The twelve are Mina, Jude, Sam, Rosa, Ellis, Petra, Nora, Felix, Priya, Tom, Grace, and Leo. Each one writes every five minutes, all week at the same pace, on topics from Minecraft and Dungeons and Dragons to everyday conversation and pictures. Every answer Vesper gives is checked by Internal Affairs, and faults are patched as they are found. When her own material does not hold the answer to a question, she searches the web by default. When Vesper makes a picture for one of them, the picture shows here too, inside her reply, exactly as it appears in the chat. What you see here is the real exchange exactly as it happens, in three chat windows like phones, four correspondents to a window, the newest message at the top of each window. Nothing is staged, and no real person's conversation is ever shown.</p>
         <p class="lf-updated" id="lfUpdated">Loading the latest exchanges...</p>
-        <div class="lf-phone">
-          <div class="lf-phone-bar"><span class="lf-phone-name">Vesper</span><span class="lf-phone-sub">the letter test, live</span></div>
-          <div class="lf-chat" id="lfChat" role="log" aria-label="Live exchanges between the correspondents and Vesper"></div>
-          <div class="lf-phone-foot"><input type="text" disabled placeholder="The twelve correspondents write to Vesper from their apps" aria-hidden="true" tabindex="-1"></div>
+        <div class="lf-cards">
+          <div class="lf-phone">
+            <div class="lf-phone-bar"><span class="lf-phone-name">Vesper</span><span class="lf-phone-sub">Mina &middot; Jude &middot; Sam &middot; Rosa</span></div>
+            <div class="lf-chat" id="lfChat" role="log" aria-label="Live exchanges between Mina, Jude, Sam, Rosa and Vesper"></div>
+            <div class="lf-phone-foot"><input type="text" disabled placeholder="Mina, Jude, Sam and Rosa write to Vesper from their apps" aria-hidden="true" tabindex="-1"></div>
+          </div>
+          <div class="lf-phone">
+            <div class="lf-phone-bar"><span class="lf-phone-name">Vesper</span><span class="lf-phone-sub">Ellis &middot; Petra &middot; Nora &middot; Felix</span></div>
+            <div class="lf-chat" id="lfChat2" role="log" aria-label="Live exchanges between Ellis, Petra, Nora, Felix and Vesper"></div>
+            <div class="lf-phone-foot"><input type="text" disabled placeholder="Ellis, Petra, Nora and Felix write to Vesper from their apps" aria-hidden="true" tabindex="-1"></div>
+          </div>
+          <div class="lf-phone">
+            <div class="lf-phone-bar"><span class="lf-phone-name">Vesper</span><span class="lf-phone-sub">Priya &middot; Tom &middot; Grace &middot; Leo</span></div>
+            <div class="lf-chat" id="lfChat3" role="log" aria-label="Live exchanges between Priya, Tom, Grace, Leo and Vesper"></div>
+            <div class="lf-phone-foot"><input type="text" disabled placeholder="Priya, Tom, Grace and Leo write to Vesper from their apps" aria-hidden="true" tabindex="-1"></div>
+          </div>
         </div>
       </div>
     </section>
@@ -1016,30 +1030,39 @@
 </script>
 <script>
 (function(){
-  var chat = document.getElementById('lfChat');
-  if (!chat) return;
+  // The feed shows in three cards, four correspondents to a card, so a
+  // reader follows fewer conversations at once. The grouping is fixed:
+  // card one Mina, Jude, Sam, Rosa; card two Ellis, Petra, Nora, Felix;
+  // card three Priya, Tom, Grace, Leo.
+  var GROUPS = [
+    {el: 'lfChat', names: ['Mina', 'Jude', 'Sam', 'Rosa']},
+    {el: 'lfChat2', names: ['Ellis', 'Petra', 'Nora', 'Felix']},
+    {el: 'lfChat3', names: ['Priya', 'Tom', 'Grace', 'Leo']}
+  ];
+  var cards = [];
+  GROUPS.forEach(function(g){
+    var el = document.getElementById(g.el);
+    if (el) cards.push({el: el, names: g.names});
+  });
+  if (!cards.length) return;
   var upd = document.getElementById('lfUpdated'),
       stateEl = document.getElementById('lfState'),
       dot = document.getElementById('lfDot');
   var WINDOW = 15;
   function pickWindow(xs){
-    // The feed JSON lists exchanges oldest first; sort a copy newest
-    // first so the window below selects the newest exchanges.
+    // Sort a copy newest first so the window below selects the newest
+    // exchanges, and each card reads newest first, the newest message
+    // at the top of the card.
     xs = xs.slice().sort(function(a, b){ return (b.ts || 0) - (a.ts || 0); });
-    // The phone window shows a bounded rolling
-    // set, about the last WINDOW exchanges; if none of those carries a
-    // picture, the window reaches back (within the feed's own entries)
-    // to include the most recent picture Vesper made, so a made picture
-    // is visible in the chat instead of rolling silently out of sight.
     var win = [];
     for (var i = 0; i < xs.length; i++) {
-      // The newest WINDOW exchanges always show; beyond them, every
-      // exchange in the feed that carries a picture Vesper made is
-      // included too, so a made picture stays visible in the chat
-      // while it is in the feed instead of rolling silently out.
+      // The newest WINDOW exchanges in this card always show; beyond
+      // them, every exchange in the feed that carries a picture Vesper
+      // made is included too, so a made picture stays visible in the
+      // card while it is in the feed instead of rolling silently out.
       if (i < WINDOW || xs[i].image) win.push(xs[i]);
     }
-    return win.reverse();
+    return win;
   }
   function bubble(rowClass, metaName, time, text, image, altName){
     var row = document.createElement('div'); row.className = 'lf-row ' + rowClass;
@@ -1064,18 +1087,22 @@
     if (d.state === 'closed') {
       stateEl.textContent = 'This test run has ended';
       if (dot) { dot.style.background = '#b34a12'; dot.style.animation = 'none'; }
-      upd.textContent = 'The 7-day run closed with the exchange at ' + (d.final_time || '') + '. The record in the chat window stands as it happened.';
+      upd.textContent = 'The 7-day run closed with the exchange at ' + (d.final_time || '') + '. The record in the chat windows stands as it happened.';
     } else {
       upd.textContent = 'Feed updated ' + d.generated_at + '. New exchanges arrive while the run is live; this page checks again every 45 seconds.';
     }
-    chat.innerHTML = '';
-    var xs = pickWindow(d.exchanges || []);
-    xs.forEach(function(x){
-      chat.appendChild(bubble('ask', x.name, x.time, x.ask || '', null, x.name));
-      chat.appendChild(bubble('reply', 'Vesper', x.time, x.reply ? x.reply : 'Vesper did not reply to this one.', x.image || null, x.name));
+    var all = d.exchanges || [];
+    cards.forEach(function(card){
+      var mine = all.filter(function(x){ return card.names.indexOf(x.name) >= 0; });
+      var xs = pickWindow(mine);
+      card.el.innerHTML = '';
+      xs.forEach(function(x){
+        card.el.appendChild(bubble('ask', x.name, x.time, x.ask || '', null, x.name));
+        card.el.appendChild(bubble('reply', 'Vesper', x.time, x.reply ? x.reply : 'Vesper did not reply to this one.', x.image || null, x.name));
+      });
+      card.el.scrollTop = 0;
     });
-    chat.scrollTop = chat.scrollHeight;
-    if (!xs.length) upd.textContent = 'No exchanges yet. The run has just begun.';
+    if (!all.length) upd.textContent = 'No exchanges yet. The run has just begun.';
   }
   function load(){
     try {
