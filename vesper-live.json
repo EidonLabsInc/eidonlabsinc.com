@@ -1,17 +1,72 @@
 {
  "feed": "vesper-live",
  "state": "live",
- "generated_at": "Sun, Dec 27, 2026, 08:59 AM CST",
- "generated_ts": 1798383585.846815,
+ "generated_at": "Sun, Dec 27, 2026, 09:05 AM CST",
+ "generated_ts": 1798383908.150252,
  "run_started": "Sun, Dec 27, 2026, 07:56 AM CST",
  "run_started_ts": 1798379809.418167,
  "run_ends": "Sun, Jan 03, 2027, 07:56 AM CST",
  "run_ends_ts": 1798984609.418167,
- "exchanges_total": 72,
+ "exchanges_total": 78,
  "exchanges_shown": 40,
  "final_ts": null,
  "final_time": null,
  "exchanges": [
+  {
+   "name": "Petra",
+   "lane": "pictures and images, comments and callbacks",
+   "time": "Dec 27, 09:01 AM CST",
+   "ts": 1798383669.4417224,
+   "ask": "Draw me a lighthouse on a rocky coast at night with a bright beam.",
+   "reply": "Here is your picture of a lighthouse on a rocky coast at night with a bright beam. Would you like me to change anything about it?",
+   "latency_s": 10.0,
+   "image": "feed-media/760cfbb4f04f.jpg"
+  },
+  {
+   "name": "Ellis",
+   "lane": "plain loosely worded how-things-work questions",
+   "time": "Dec 27, 09:00 AM CST",
+   "ts": 1798383611.2837198,
+   "ask": "whats the difference between a virus and a bacteria",
+   "reply": "The passages in my library do not discuss viruses or bacteria. They are about a different subject altogether. If you'd like, I can help you with something else from the book.",
+   "latency_s": 1.9
+  },
+  {
+   "name": "Rosa",
+   "lane": "D&D player, Vesper DMs, plays in role",
+   "time": "Dec 27, 08:59 AM CST",
+   "ts": 1798383561.185818,
+   "ask": "Can I search the barrels for anything useful or valuable?",
+   "reply": "I have that book open in my library, but the passages in front of me do not cover that. Ask me about another part of it and I will look there.",
+   "latency_s": 1.8
+  },
+  {
+   "name": "Sam",
+   "lane": "everyday conversation, school, hobbies, small talk",
+   "time": "Dec 27, 08:58 AM CST",
+   "ts": 1798383511.095139,
+   "ask": "How do I write the start of a short story about a lighthouse?",
+   "reply": "I have that book open in my library, but the passages in front of me do not cover that. Ask me about another part of it and I will look there.",
+   "latency_s": 1.7
+  },
+  {
+   "name": "Jude",
+   "lane": "story-driven gamer, Starfield and Zelda, follow-ups and variant phrasings",
+   "time": "Dec 27, 08:58 AM CST",
+   "ts": 1798383492.1372879,
+   "ask": "How do ship outposts work in Starfield and are they worth building?",
+   "reply": "I looked for that just now and could not open a page that covers it. The place it lives is Outpost Construction — https://starfield.fandom.com/wiki/Outpost_Construction. Ask me about another part of it and I will go back to the source.",
+   "latency_s": 32.7
+  },
+  {
+   "name": "Mina",
+   "lane": "Minecraft and sandbox gaming help",
+   "time": "Dec 27, 08:56 AM CST",
+   "ts": 1798383410.0635333,
+   "ask": "What is the best way to beat the Ender Dragon for the first time?",
+   "reply": "I could not find anything current on that just now, and I will not answer it from memory and risk giving you stale details. Tell me a little more about it, and I will dig deeper.",
+   "latency_s": 0.6
+  },
   {
    "name": "Ellis",
    "lane": "plain loosely worded how-things-work questions",
@@ -318,60 +373,6 @@
    "ask": "Can you help me think of a birthday present for my grandma who likes gardening?",
    "reply": "I can help with that. Look for items like a comfortable trowel, pruners, or a watering can. 2. A decorative garden statue, a wind chime, or a bird feeder could add some personality to her garden. 3. 4. 5. 6. A personalized sign with her name or a special message could be a unique and meaningful gift. Let me know if you'd like more suggestions or help with anything else!",
    "latency_s": 4.7
-  },
-  {
-   "name": "Jude",
-   "lane": "story-driven gamer, Starfield and Zelda, follow-ups and variant phrasings",
-   "time": "Dec 27, 08:28 AM CST",
-   "ts": 1798381697.363978,
-   "ask": "What does the ending of Starfield's main quest set up for New Game Plus?",
-   "reply": "The ending of *Starfield*'s main quest sets up New Game Plus by giving you the choice to either end the game or continue exploring. If you choose to delay the ending, you can keep playing and completing side quests, but you won’t be able to start New Game Plus until you finish the main story. Once you do, you’ll reset the universe, keeping your experience and skills but losing all your ships, inventory, and money. This allows you to explore new artifact locations, discover different Powers, and experience the game with a fresh start while retaining your progress. The exact mechanics are detailed on the Polygon.com guide.",
-   "latency_s": 31.1
-  },
-  {
-   "name": "Mina",
-   "lane": "Minecraft and sandbox gaming help",
-   "time": "Dec 27, 08:26 AM CST",
-   "ts": 1798381616.735039,
-   "ask": "How do I build a nether portal and what do I need before I go in?",
-   "reply": "I could not find anything current on that just now, and I will not answer it from memory and risk giving you stale details. Tell me a little more about it, and I will dig deeper.",
-   "latency_s": 0.5
-  },
-  {
-   "name": "Ellis",
-   "lane": "plain loosely worded how-things-work questions",
-   "time": "Dec 27, 08:26 AM CST",
-   "ts": 1798381561.048387,
-   "ask": "Going back to earlier, you said something about However. I keep thinking about it. What else should I know?",
-   "reply": "The book I have does not contain information about what you are referring to when you say \"However.\" If you could clarify what you mean by \"However,\" I would be happy to help you further.",
-   "latency_s": 1.6
-  },
-  {
-   "name": "Rosa",
-   "lane": "D&D player, Vesper DMs, plays in role",
-   "time": "Dec 27, 08:25 AM CST",
-   "ts": 1798381513.0296564,
-   "ask": "Going back to earlier, you said something about Could. I keep thinking about it. What else should I know?",
-   "reply": "The line you were thinking of is:\n\n> “If you can show me you ought to tell any one, I will release you from your promise.”\n\nThis is part of a conversation where a character named Simon is considering whether to share a secret with another. The word \"could\" is not directly used in that passage, but the idea of possibility, permission, and responsibility is central to the exchange. In the story, the speaker is cautious, not wanting to break a promise unless the other person can justify why they should know the secret. It reflects a theme of trust, secrecy, and the weight of knowledge. If you're thinking about the word \"could\" in a different way—perhaps in terms of ability, possibility, or permission—let me know, and I can help explore that further.",
-   "latency_s": 3.6
-  },
-  {
-   "name": "Sam",
-   "lane": "everyday conversation, school, hobbies, small talk",
-   "time": "Dec 27, 08:24 AM CST",
-   "ts": 1798381461.158574,
-   "ask": "Going back to earlier, you said something about Could. I keep thinking about it. What else should I know?",
-   "reply": "I have that book open in my library, but the passages in front of me do not cover that. Ask me about another part of it and I will look there.",
-   "latency_s": 1.7
-  },
-  {
-   "name": "Jude",
-   "lane": "story-driven gamer, Starfield and Zelda, follow-ups and variant phrasings",
-   "time": "Dec 27, 08:23 AM CST",
-   "ts": 1798381413.4105635,
-   "ask": "Going back to earlier, you said something about Frontier. I keep thinking about it. What else should I know?",
-   "reply": "I have that book open in my library, but the passages in front of me do not cover that. Ask me about another part of it and I will look there.",
-   "latency_s": 4.0
   }
  ]
 }
