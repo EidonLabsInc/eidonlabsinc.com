@@ -1,17 +1,71 @@
 {
  "feed": "vesper-live",
  "state": "live",
- "generated_at": "Sun, Dec 27, 2026, 09:09 AM CST",
- "generated_ts": 1798384185.658901,
+ "generated_at": "Sun, Dec 27, 2026, 09:14 AM CST",
+ "generated_ts": 1798384450.549686,
  "run_started": "Sun, Dec 27, 2026, 07:56 AM CST",
  "run_started_ts": 1798379809.418167,
  "run_ends": "Sun, Jan 03, 2027, 07:56 AM CST",
  "run_ends_ts": 1798984609.418167,
- "exchanges_total": 84,
+ "exchanges_total": 90,
  "exchanges_shown": 40,
  "final_ts": null,
  "final_time": null,
  "exchanges": [
+  {
+   "name": "Jude",
+   "lane": "story-driven gamer, Starfield and Zelda, follow-ups and variant phrasings",
+   "time": "Dec 27, 09:11 AM CST",
+   "ts": 1798384260.0453193,
+   "ask": "My friend asked me this and I did not know: In Zelda, what is the best early armour set and where do I get it?",
+   "reply": "I could not find anything current on that just now, and I will not answer it from memory and risk giving you stale details. Tell me a little more about it, and I will dig deeper.",
+   "latency_s": 0.6
+  },
+  {
+   "name": "Mina",
+   "lane": "Minecraft and sandbox gaming help",
+   "time": "Dec 27, 09:10 AM CST",
+   "ts": 1798384211.0910091,
+   "ask": "My friend asked me this and I did not know: How do I find an ancient city and not wake the warden?",
+   "reply": "I have that book open in my library, but the passages in front of me do not cover that. Ask me about another part of it and I will look there.",
+   "latency_s": 1.7
+  },
+  {
+   "name": "Petra",
+   "lane": "pictures and images, comments and callbacks",
+   "time": "Dec 27, 09:09 AM CST",
+   "ts": 1798384162.238821,
+   "ask": "I love the last picture you made me. What is your favourite part of it?",
+   "reply": "I am glad you love the picture. As for my favorite part, I find the interplay of light and shadow particularly striking. The beam of the lighthouse cuts through the darkness, casting a warm glow on the rocks and the sea. It feels like a beacon of hope in the night. What do you think is the most meaningful part of the scene?",
+   "latency_s": 2.8
+  },
+  {
+   "name": "Ellis",
+   "lane": "plain loosely worded how-things-work questions",
+   "time": "Dec 27, 09:08 AM CST",
+   "ts": 1798384111.7994084,
+   "ask": "My friend asked me this and I did not know: why cant we see stars in the daytime",
+   "reply": "The passages in my library do not explain why we cannot see stars in the daytime. They are about a different subject altogether. However, I can tell you that in the daytime, the light from the sun is so bright that it outshines the light from the stars, making them difficult to see. Would you like me to explain more about this?",
+   "latency_s": 2.4
+  },
+  {
+   "name": "Rosa",
+   "lane": "D&D player, Vesper DMs, plays in role",
+   "time": "Dec 27, 09:07 AM CST",
+   "ts": 1798384061.0811765,
+   "ask": "My friend asked me this and I did not know: Let us head back up to the tavern. Does anyone notice I have been gone?",
+   "reply": "I have that book open in my library, but the passages in front of me do not cover that. Ask me about another part of it and I will look there.",
+   "latency_s": 1.7
+  },
+  {
+   "name": "Sam",
+   "lane": "everyday conversation, school, hobbies, small talk",
+   "time": "Dec 27, 09:06 AM CST",
+   "ts": 1798384011.3731327,
+   "ask": "My friend asked me this and I did not know: I am nervous about starting a new school, what helps?",
+   "reply": "I have that book open in my library, but the passages in front of me do not cover that. Ask me about another part of it and I will look there.",
+   "latency_s": 1.9
+  },
   {
    "name": "Mina",
    "lane": "Minecraft and sandbox gaming help",
@@ -318,60 +372,6 @@
    "ask": "Slightly different question on the same thing: why do onions make you cry",
    "reply": "Onions make you cry because they release a chemical when you cut them. This chemical is called syn-propanethial-S-oxide. When it gets into your eyes, it reacts with the water in your eyes to form a mild sulfuric acid. This irritates your eyes and makes them water. The tears help to wash the irritant out of your eyes. Would you like me to explain this in more detail?",
    "latency_s": 2.0
-  },
-  {
-   "name": "Rosa",
-   "lane": "D&D player, Vesper DMs, plays in role",
-   "time": "Dec 27, 08:37 AM CST",
-   "ts": 1798382263.0151386,
-   "ask": "Slightly different question on the same thing: I attack with my short sword if it charges. Describe the fight.",
-   "reply": "I have that book open in my library, but the passages in front of me do not cover that. Ask me about another part of it and I will look there.",
-   "latency_s": 3.6
-  },
-  {
-   "name": "Sam",
-   "lane": "everyday conversation, school, hobbies, small talk",
-   "time": "Dec 27, 08:36 AM CST",
-   "ts": 1798382211.3190017,
-   "ask": "Slightly different question on the same thing: What should I pack for a school trip to the seaside?",
-   "reply": "I have that book open in my library, but the passages in front of me do not cover that. Ask me about another part of it and I will look there.",
-   "latency_s": 1.9
-  },
-  {
-   "name": "Mina",
-   "lane": "Minecraft and sandbox gaming help",
-   "time": "Dec 27, 08:36 AM CST",
-   "ts": 1798382180.2771091,
-   "ask": "That helps. What about Tell, how does that bit work in practice?",
-   "reply": "I have that book open in my library, but the passages in front of me do not cover that. Ask me about another part of it and I will look there.",
-   "latency_s": 3.8
-  },
-  {
-   "name": "Petra",
-   "lane": "pictures and images, comments and callbacks",
-   "time": "Dec 27, 08:35 AM CST",
-   "ts": 1798382128.8133333,
-   "ask": "That picture from before is still my favourite. What colours did you use in it?",
-   "reply": "The picture of the cottage was made with warm, soft colors. The thatched roof was a mix of golden browns and tawny yellows, and the window had a warm, amber light. The smoke from the chimney was a pale gray, and the snow around the cottage was a soft white. Would you like me to change anything about it?",
-   "latency_s": 2.3
-  },
-  {
-   "name": "Ellis",
-   "lane": "plain loosely worded how-things-work questions",
-   "time": "Dec 27, 08:34 AM CST",
-   "ts": 1798382078.0245035,
-   "ask": "That helps. What about This, how does that bit work in practice?",
-   "reply": "The book I have does not contain information about what you are referring to when you say \"This.\" If you could clarify what you mean by \"This,\" I would be happy to help you further.",
-   "latency_s": 1.5
-  },
-  {
-   "name": "Rosa",
-   "lane": "D&D player, Vesper DMs, plays in role",
-   "time": "Dec 27, 08:33 AM CST",
-   "ts": 1798382030.4104078,
-   "ask": "That helps. What about What, how does that bit work in practice?",
-   "reply": "The passage you're referring to is from *Auction of To-day* by Milton C. Work, and it discusses the rules and strategies of the card game Auction. The specific part you're asking about, \"What, how does that bit work in practice?\" seems to be a question about how a particular rule or strategy is applied in actual gameplay.\n\nIn the context of the book, the discussion revolves around the bidding system in Auction, particularly how players use their bids to communicate information about their hands to their partners. For example, the book explains that a bid of two spades might be used to indicate a certain type of hand, and that players must be careful not to misinterpret or overuse such bids.\n\nIn practice, this means that players must pay close attention to the bids made by others and use them to make informed decisions about their own play. It also means that players must be consistent in their bidding to avoid confusion. The book emphasizes that the goal of the bidding is to determine the best possible contract for the partnership, and that this requires clear communication and strategic thinking.\n\nIf you have a specific part of the book in mind, I can help explain it in more detail.",
-   "latency_s": 3.9
   }
  ]
 }
