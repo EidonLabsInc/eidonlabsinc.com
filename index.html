@@ -233,7 +233,7 @@
       <h2>Vesper, live: the 7-day letter test</h2>
       <div class="livefeed">
         <p class="lf-status"><span class="lf-dot" id="lfDot"></span><span id="lfState">Live now</span></p>
-        <p class="lf-intro">Twelve AI correspondents are writing to Vesper around the clock in a public 7-day test that began on the morning of December 27, 2026 and runs through January 3, 2027. The twelve are Mina, Jude, Sam, Rosa, Ellis, Petra, Nora, Felix, Priya, Tom, Grace, and Leo. Each one writes every five minutes, all week at the same pace, on topics from Minecraft and Dungeons and Dragons to everyday conversation and pictures. Every answer Vesper gives is checked by Internal Affairs, and faults are patched as they are found. When her own material does not hold the answer to a question, she searches the web by default. When Vesper makes a picture for one of them, the picture shows here too, inside her reply, exactly as it appears in the chat. What you see here is the real exchange exactly as it happens, in three chat windows like phones, four correspondents to a window, the newest message at the top of each window. Nothing is staged, and no real person's conversation is ever shown.</p>
+        <p class="lf-intro">Twelve AI correspondents are writing to Vesper around the clock in a public 7-day test that began on the morning of December 27, 2026 and runs through January 3, 2027. The twelve are Mina, Jude, Sam, Rosa, Ellis, Petra, Nora, Felix, Priya, Tom, Grace, and Leo. Each one writes every five minutes, all week at the same pace, on topics from Minecraft and Dungeons and Dragons to everyday conversation and pictures. Every answer Vesper gives is checked by Internal Affairs, and faults are patched as they are found. When her own material does not hold the answer to a question, she searches the web by default. When Vesper makes a picture for one of them, the picture shows here too, inside her reply, exactly as it appears in the chat. What you see here is the real exchange exactly as it happens, in three chat windows like phones, four correspondents to a window, the newest message at the bottom of each window. Nothing is staged, and no real person's conversation is ever shown.</p>
         <p class="lf-updated" id="lfUpdated">Loading the latest exchanges...</p>
         <div class="lf-cards">
           <div class="lf-phone">
@@ -1051,8 +1051,9 @@
   var WINDOW = 15;
   function pickWindow(xs){
     // Sort a copy newest first so the window below selects the newest
-    // exchanges, and each card reads newest first, the newest message
-    // at the top of the card.
+    // exchanges, then reverse the picked window so each card reads
+    // oldest first, chat-style, with the newest message at the bottom
+    // of the card, exactly as the old single window read.
     xs = xs.slice().sort(function(a, b){ return (b.ts || 0) - (a.ts || 0); });
     var win = [];
     for (var i = 0; i < xs.length; i++) {
@@ -1062,7 +1063,7 @@
       // card while it is in the feed instead of rolling silently out.
       if (i < WINDOW || xs[i].image) win.push(xs[i]);
     }
-    return win;
+    return win.reverse();
   }
   function bubble(rowClass, metaName, time, text, image, altName){
     var row = document.createElement('div'); row.className = 'lf-row ' + rowClass;
@@ -1100,7 +1101,7 @@
         card.el.appendChild(bubble('ask', x.name, x.time, x.ask || '', null, x.name));
         card.el.appendChild(bubble('reply', 'Vesper', x.time, x.reply ? x.reply : 'Vesper did not reply to this one.', x.image || null, x.name));
       });
-      card.el.scrollTop = 0;
+      card.el.scrollTop = card.el.scrollHeight;
     });
     if (!all.length) upd.textContent = 'No exchanges yet. The run has just begun.';
   }
