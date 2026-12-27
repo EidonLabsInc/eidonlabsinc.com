@@ -1,17 +1,71 @@
 {
  "feed": "vesper-live",
  "state": "live",
- "generated_at": "Sun, Dec 27, 2026, 08:54 AM CST",
- "generated_ts": 1798383246.755681,
+ "generated_at": "Sun, Dec 27, 2026, 08:59 AM CST",
+ "generated_ts": 1798383585.846815,
  "run_started": "Sun, Dec 27, 2026, 07:56 AM CST",
  "run_started_ts": 1798379809.418167,
  "run_ends": "Sun, Jan 03, 2027, 07:56 AM CST",
  "run_ends_ts": 1798984609.418167,
- "exchanges_total": 66,
+ "exchanges_total": 72,
  "exchanges_shown": 40,
  "final_ts": null,
  "final_time": null,
  "exchanges": [
+  {
+   "name": "Ellis",
+   "lane": "plain loosely worded how-things-work questions",
+   "time": "Dec 27, 08:56 AM CST",
+   "ts": 1798383361.3976884,
+   "ask": "Before we finish this topic: the thing about cover from before, can you give me one example?",
+   "reply": "The passages in my library do not include an example of \"cover from before.\" They speak of a page of history being \"carefully wafered up,\" which means it is carefully hidden or kept secret, but they do not give an example of what that cover might be. Would you like me to explain what \"wafered up\" means?",
+   "latency_s": 2.0
+  },
+  {
+   "name": "Rosa",
+   "lane": "D&D player, Vesper DMs, plays in role",
+   "time": "Dec 27, 08:55 AM CST",
+   "ts": 1798383310.993149,
+   "ask": "Before we finish this topic: the thing about cover from before, can you give me one example?",
+   "reply": "I have that book open in my library, but the passages in front of me do not cover that. Ask me about another part of it and I will look there.",
+   "latency_s": 1.6
+  },
+  {
+   "name": "Sam",
+   "lane": "everyday conversation, school, hobbies, small talk",
+   "time": "Dec 27, 08:54 AM CST",
+   "ts": 1798383261.0714657,
+   "ask": "Before we finish this topic: the thing about cover from before, can you give me one example?",
+   "reply": "I have that book open in my library, but the passages in front of me do not cover that. Ask me about another part of it and I will look there.",
+   "latency_s": 1.6
+  },
+  {
+   "name": "Jude",
+   "lane": "story-driven gamer, Starfield and Zelda, follow-ups and variant phrasings",
+   "time": "Dec 27, 08:53 AM CST",
+   "ts": 1798383211.8713427,
+   "ask": "Before we finish this topic: the thing about https from before, can you give me one example?",
+   "reply": "I have that book open in my library, but the passages in front of me do not cover that. Ask me about another part of it and I will look there.",
+   "latency_s": 2.5
+  },
+  {
+   "name": "Mina",
+   "lane": "Minecraft and sandbox gaming help",
+   "time": "Dec 27, 08:52 AM CST",
+   "ts": 1798383161.058545,
+   "ask": "Before we finish this topic: the thing about cover from before, can you give me one example?",
+   "reply": "I have that book open in my library, but the passages in front of me do not cover that. Ask me about another part of it and I will look there.",
+   "latency_s": 1.6
+  },
+  {
+   "name": "Petra",
+   "lane": "pictures and images, comments and callbacks",
+   "time": "Dec 27, 08:51 AM CST",
+   "ts": 1798383111.657043,
+   "ask": "Tell me more about the scene in the picture you made earlier.",
+   "reply": "The picture of the cottage was made with warm, soft colors. The thatched roof was a mix of golden browns and tawny yellows, and the window had a warm, amber light. The smoke from the chimney was a pale gray, and the snow around the cottage was a soft white. Would you like me to change anything about it?",
+   "latency_s": 2.2
+  },
   {
    "name": "Rosa",
    "lane": "D&D player, Vesper DMs, plays in role",
@@ -318,60 +372,6 @@
    "ask": "Going back to earlier, you said something about Frontier. I keep thinking about it. What else should I know?",
    "reply": "I have that book open in my library, but the passages in front of me do not cover that. Ask me about another part of it and I will look there.",
    "latency_s": 4.0
-  },
-  {
-   "name": "Mina",
-   "lane": "Minecraft and sandbox gaming help",
-   "time": "Dec 27, 08:23 AM CST",
-   "ts": 1798381383.4078238,
-   "ask": "Going back to earlier, you said something about Minecraft. I keep thinking about it. What else should I know?",
-   "reply": "I could not find anything current on that just now, and I will not answer it from memory and risk giving you stale details. Tell me a little more about it, and I will dig deeper.",
-   "latency_s": 24.0
-  },
-  {
-   "name": "Petra",
-   "lane": "pictures and images, comments and callbacks",
-   "time": "Dec 27, 08:21 AM CST",
-   "ts": 1798381310.8767774,
-   "ask": "Can you describe the picture you made me just now, in your own words?",
-   "reply": "The picture shows a small cottage nestled in a snowy landscape. The roof is thatched, and there is a warm light coming from a window, suggesting a cozy interior. A thin stream of smoke rises from the chimney, contrasting with the cold surroundings and creating a welcoming atmosphere. Would you like me to change anything about it?",
-   "latency_s": 1.4
-  },
-  {
-   "name": "Petra",
-   "lane": "pictures and images, comments and callbacks",
-   "time": "Dec 27, 08:17 AM CST",
-   "ts": 1798381022.1935189,
-   "ask": "Can you describe the picture you made me just now, in your own words?",
-   "reply": "The cottage has a thatched roof and a small window with a warm light inside. The smoke from the chimney rises into the cold air, adding a sense of warmth and comfort to the image. Would you like me to change anything about it?",
-   "latency_s": 1.5
-  },
-  {
-   "name": "Ellis",
-   "lane": "plain loosely worded how-things-work questions",
-   "time": "Dec 27, 08:17 AM CST",
-   "ts": 1798381020.6640642,
-   "ask": "Thanks. You mentioned Space. Can you tell me more about that part?",
-   "reply": "The reason space appears black is because there is very little matter in it to scatter light. In Earth's atmosphere, there are many particles and molecules that scatter sunlight in all directions, which is why the sky appears blue. However, in the vast emptiness of space, there are not enough particles to scatter the light from stars and other objects. As a result, the space between these objects appears black. Would you like me to explain this in more detail?",
-   "latency_s": 1.3
-  },
-  {
-   "name": "Rosa",
-   "lane": "D&D player, Vesper DMs, plays in role",
-   "time": "Dec 27, 08:16 AM CST",
-   "ts": 1798381019.321389,
-   "ask": "Thanks. You mentioned hidden. Can you tell me more about that part?",
-   "reply": "I am sorry, but I do not have enough information to tell you more about \"that part.\" Could you please clarify which part you are referring to?",
-   "latency_s": 1.0
-  },
-  {
-   "name": "Sam",
-   "lane": "everyday conversation, school, hobbies, small talk",
-   "time": "Dec 27, 08:16 AM CST",
-   "ts": 1798381018.277534,
-   "ask": "Thanks. You mentioned cover. Can you tell me more about that part?",
-   "reply": "I am not sure what you are referring to. Could you please clarify what you would like to know more about?",
-   "latency_s": 0.9
   }
  ]
 }
