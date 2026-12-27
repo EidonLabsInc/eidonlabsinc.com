@@ -1033,12 +1033,11 @@
     // is visible in the chat instead of rolling silently out of sight.
     var win = [];
     for (var i = 0; i < xs.length; i++) {
-      win.push(xs[i]);
-      if (win.length >= WINDOW) {
-        var hasPic = false;
-        for (var j = 0; j < win.length; j++) { if (win[j].image) { hasPic = true; break; } }
-        if (hasPic) break;
-      }
+      // The newest WINDOW exchanges always show; beyond them, every
+      // exchange in the feed that carries a picture Vesper made is
+      // included too, so a made picture stays visible in the chat
+      // while it is in the feed instead of rolling silently out.
+      if (i < WINDOW || xs[i].image) win.push(xs[i]);
     }
     return win.reverse();
   }
