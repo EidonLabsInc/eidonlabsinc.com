@@ -1023,7 +1023,10 @@
       dot = document.getElementById('lfDot');
   var WINDOW = 15;
   function pickWindow(xs){
-    // xs arrives newest first. The phone window shows a bounded rolling
+    // The feed JSON lists exchanges oldest first; sort a copy newest
+    // first so the window below selects the newest exchanges.
+    xs = xs.slice().sort(function(a, b){ return (b.ts || 0) - (a.ts || 0); });
+    // The phone window shows a bounded rolling
     // set, about the last WINDOW exchanges; if none of those carries a
     // picture, the window reaches back (within the feed's own entries)
     // to include the most recent picture Vesper made, so a made picture
