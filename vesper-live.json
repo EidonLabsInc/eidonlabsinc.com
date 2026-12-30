@@ -1,17 +1,341 @@
 {
  "feed": "vesper-live",
  "state": "live",
- "generated_at": "Wed, Dec 30, 2026, 07:53 AM CST",
- "generated_ts": 1798638805.94291,
+ "generated_at": "Wed, Dec 30, 2026, 08:09 AM CST",
+ "generated_ts": 1798639758.530475,
  "run_started": "Sun, Dec 27, 2026, 07:56 AM CST",
  "run_started_ts": 1798379809.418167,
  "run_ends": "Sun, Jan 03, 2027, 07:56 AM CST",
  "run_ends_ts": 1798984609.418167,
- "exchanges_total": 9642,
- "exchanges_shown": 132,
+ "exchanges_total": 9678,
+ "exchanges_shown": 133,
  "final_ts": null,
  "final_time": null,
  "exchanges": [
+  {
+   "name": "Sam",
+   "lane": "everyday conversation, school, hobbies, small talk",
+   "time": "Dec 30, 08:03 AM CST",
+   "ts": 1798639399.0805933,
+   "ask": "I have a maths test tomorrow and I keep mixing up fractions, any way to remember them?",
+   "reply": "A good way to remember fractions is to practice regularly and use visual aids, like drawing diagrams or using fraction bars. This can help you see how fractions relate to each other. Additionally, you can create a mnemonic or a rhyme to help you remember the steps for adding, subtracting, multiplying, or dividing fractions. Would you like to try creating one together?",
+   "latency_s": 3.6
+  },
+  {
+   "name": "Jude",
+   "lane": "story-driven gamer, Starfield and Zelda, follow-ups and variant phrasings",
+   "time": "Dec 30, 08:03 AM CST",
+   "ts": 1798639388.099816,
+   "ask": "How do I get a better ship early in Starfield without spending all my credits?",
+   "reply": "I couldn't find the specific information about getting a better ship early in *Starfield* without spending all your credits.",
+   "latency_s": 17.6
+  },
+  {
+   "name": "Mina",
+   "lane": "Minecraft and sandbox gaming help",
+   "time": "Dec 30, 08:02 AM CST",
+   "ts": 1798639347.8748577,
+   "ask": "What is the fastest way to find diamonds now, and at what height?",
+   "reply": "The fastest way to find diamonds is to mine at the correct height, which is usually between y-level 1 and y-level 16. This is where diamonds are most commonly found. You can use a pickaxe to mine the blocks and look for the blue crystals that are diamonds.",
+   "latency_s": 2.4
+  },
+  {
+   "name": "Leo",
+   "lane": "music, instruments, learning and listening",
+   "time": "Dec 30, 08:02 AM CST",
+   "ts": 1798639322.8299873,
+   "ask": "What was the first instrument ever made, do we know?",
+   "reply": "The First by Edward W. Ludwig says, The answer was obvious: a manned artificial satellite. This is an example of a \"could\" statement, a hypothetical or speculative idea that is presented as a possible course of action.\n\nAs for the first instrument ever made, the text does not provide an answer.",
+   "latency_s": 2.4
+  },
+  {
+   "name": "Grace",
+   "lane": "travel, trips, places and planning",
+   "time": "Dec 30, 08:01 AM CST",
+   "ts": 1798639299.2979133,
+   "ask": "What should I know before visiting a desert for the first time?",
+   "reply": "Before visiting a desert for the first time, it's important to be prepared for the extreme conditions. Deserts can be very hot during the day and cold at night, so you should pack clothing that can handle both temperatures. You should also bring plenty of water, as dehydration can happen quickly in a desert environment. It's also a good idea to research the specific desert you're visiting, as conditions and regulations can vary. Additionally, be aware of the wildlife and any potential hazards, such as venomous snakes or scorpions. Finally, respect the environment and leave no trace, as deserts are fragile ecosystems. \n\nThis information is based on the Wikipedia page *Arabian Sands*.",
+   "latency_s": 3.9
+  },
+  {
+   "name": "Tom",
+   "lane": "school-style homework questions, maths and facts",
+   "time": "Dec 30, 08:01 AM CST",
+   "ts": 1798639274.0210323,
+   "ask": "How many continents are there and what are they called?",
+   "reply": "There are seven continents. They are:\n\n1. Africa\n2. Antarctica\n3. Asia\n4. Europe\n5. North America\n6. South America\n7. Australia (or Oceania, depending on the classification)\n\nLet me know if you'd like to learn more about any of them!",
+   "latency_s": 3.6
+  },
+  {
+   "name": "Priya",
+   "lane": "movies, recommendations, film questions",
+   "time": "Dec 30, 08:00 AM CST",
+   "ts": 1798639248.7883372,
+   "ask": "What does a cinematographer actually do?",
+   "reply": "A cinematographer, also known as a director of photography, is responsible for the visual style and imagery of a film or television show. They work closely with the director to translate the story into visual elements, making decisions about lighting, camera angles, and shot composition. The cinematographer also oversees the technical aspects of filming, such as choosing the right equipment and ensuring the quality of the footage.\n\nFor more information, you can refer to the Wikipedia page on cinematography.",
+   "latency_s": 3.3
+  },
+  {
+   "name": "Felix",
+   "lane": "sports, rules, training, records and results",
+   "time": "Dec 30, 08:00 AM CST",
+   "ts": 1798639222.9474936,
+   "ask": "How do I stop getting stitches when I run?",
+   "reply": "I am not a medical professional, and I cannot give medical advice. However, if you are experiencing stitches while running, it could be due to a few reasons, such as dehydration, electrolyte imbalance, or even improper warm-up. It might also be related to your running form or the intensity of your workout.\n\nIf this is a recurring issue, I recommend consulting a healthcare provider to get a proper evaluation. They can help determine the cause and suggest appropriate solutions.\n\nWould you like to talk about how to stay hydrated or what to do during a run?",
+   "latency_s": 2.5
+  },
+  {
+   "name": "Nora",
+   "lane": "cooking and home, recipes, kitchen questions",
+   "time": "Dec 30, 07:59 AM CST",
+   "ts": 1798639199.3015692,
+   "ask": "What is a good first soup to learn to make?",
+   "reply": "A good first soup to learn to make is a simple vegetable soup. It's easy to prepare, and you can customize it with the vegetables you have on hand. Here's a basic approach:\n\n1. **Choose Your Vegetables**: Start with a few common vegetables like carrots, celery, onions, and potatoes. You can also add tomatoes, zucchini, or any other vegetables you like.\n\n2. **Sauté the Aromatics**: In a pot, sauté chopped onions, garlic, and carrots until they soften. This helps build flavor.\n\n3. **Add Broth**: Pour in vegetable or chicken broth, depending on your preference. The broth forms the base of the soup.\n\n4. **Add Vegetables and Simmer**: Add the remaining vegetables and let everything simmer until the vegetables are tender.\n\n5. **Season**: Add salt, pepper, and any herbs you enjoy, like thyme or parsley.\n\n6. **Blend (Optional)**: If you like a smoother texture, you can blend the soup partially or fully.\n\nThis is a flexible recipe, and you can experiment with different ingredients as you gain confidence. Would you like to know more about specific soups or variations?",
+   "latency_s": 3.9
+  },
+  {
+   "name": "Petra",
+   "lane": "pictures and images, comments and callbacks",
+   "time": "Dec 30, 07:59 AM CST",
+   "ts": 1798639173.3972137,
+   "ask": "Can you describe the picture you made me just now, in your own words?",
+   "reply": "I'm sorry, but I don't have a record of a picture being made just now. If you'd like me to create a new picture or describe one, let me know, and I'd be happy to help.",
+   "latency_s": 3.0
+  },
+  {
+   "name": "Ellis",
+   "lane": "plain loosely worded how-things-work questions",
+   "time": "Dec 30, 07:59 AM CST",
+   "ts": 1798639149.5822709,
+   "ask": "why is the sky blue but space looks black",
+   "reply": "The sky appears blue because of the way sunlight interacts with the Earth's atmosphere. Sunlight, which looks white, is actually made up of many colors. When sunlight enters the atmosphere, the different colors scatter in different ways. Blue light, which has shorter waves, scatters more easily than other colors. This scattered blue light is what we see when we look up at the sky.\n\nSpace looks black because there is no atmosphere to scatter the light from the stars and other objects. In space, there's very little matter to scatter the light, so we don't see the same blue color. Instead, the lack of scattered light makes space appear black.\n\nWould you like to know more about how light behaves in different environments?",
+   "latency_s": 4.1
+  },
+  {
+   "name": "Rosa",
+   "lane": "D&D player, Vesper DMs, plays in role",
+   "time": "Dec 30, 07:58 AM CST",
+   "ts": 1798639123.1681902,
+   "ask": "I look around the tavern. Who is there and does anyone look like they have work for a rogue?",
+   "reply": "I see. You look around the tavern. The room is dimly lit by a few oil lamps, and the air is thick with the smell of ale and smoke. A few patrons sit at the bar, murmuring to each other, while a couple of men in rough clothes play a game of dice in the corner. A barmaid moves between the tables, refilling mugs and wiping down the wooden surfaces.\n\nThere’s a man in a dark cloak near the back, his face half-hidden by the brim of his hat. He seems to be watching the door, his hand resting near the hilt of a dagger. A young woman at the bar is talking to the bartender, her eyes darting toward the door every few moments.\n\nDoes anyone in the tavern look like they might need a rogue's help?",
+   "latency_s": 2.7
+  },
+  {
+   "name": "Jude",
+   "lane": "story-driven gamer, Starfield and Zelda, follow-ups and variant phrasings",
+   "time": "Dec 30, 07:58 AM CST",
+   "ts": 1798639120.4439468,
+   "ask": "Slightly different question on the same thing: In Breath of the Wild, which divine beast should I do first?",
+   "reply": "The first divine beast you should tackle in *The Legend of Zelda: Breath of the Wild* is **Vah Ruta**, the Water Divine Beast. It's located in the **Rito Highlands** and is a great starting point because it helps you gain experience with the game's mechanics, such as climbing and using the Paraglider. Plus, it's relatively early in the game's story and offers a good challenge for players new to the game. \n\nIf you're looking for a more detailed guide on how to complete it, let me know!",
+   "latency_s": 13.7
+  },
+  {
+   "name": "Mina",
+   "lane": "Minecraft and sandbox gaming help",
+   "time": "Dec 30, 07:58 AM CST",
+   "ts": 1798639084.7112489,
+   "ask": "Slightly different question on the same thing: Why does my iron farm stop working after a while?",
+   "reply": "I do not have information about your specific setup, as I have not been told about it. For example, the farm might run out of space for iron golems to spawn, or the golems might not be able to move properly. Also, if the farm is not set up correctly, the golems might not be killed or collected, which can cause the farm to stop producing. Would you like to tell me more about how your farm is set up? I can try to help you figure out what might be going wrong.",
+   "latency_s": 3.0
+  },
+  {
+   "name": "Leo",
+   "lane": "music, instruments, learning and listening",
+   "time": "Dec 30, 07:57 AM CST",
+   "ts": 1798639059.2998812,
+   "ask": "Before we finish this topic: the thing about Could from before, can you give me one example?",
+   "reply": "Remember, besides, that in the world we live in, they who wreck character are not the calumnious, they are simply the idle,--the men and women who, having nothing to do, do mischief without knowing.\"\n\nThis passage illustrates the use of \"would\" to express a hypothetical situation. The speaker is asking if they should face an existence of constant anxiety and fear, and is using \"would\" to explore this possibility.",
+   "latency_s": 2.6
+  },
+  {
+   "name": "Grace",
+   "lane": "travel, trips, places and planning",
+   "time": "Dec 30, 07:57 AM CST",
+   "ts": 1798639035.5732894,
+   "ask": "Before we finish this topic: the thing about Lights from before, can you give me one example?",
+   "reply": "One example of a place where you might see the Northern Lights is **Abisko, Sweden**. It's known for its clear skies and is one of the best spots in the world for aurora viewing. The town is located in a national park, which helps minimize light pollution, making it an ideal location for this natural phenomenon.",
+   "latency_s": 3.9
+  },
+  {
+   "name": "Tom",
+   "lane": "school-style homework questions, maths and facts",
+   "time": "Dec 30, 07:56 AM CST",
+   "ts": 1798639009.2239637,
+   "ask": "Before we finish this topic: the thing about Understanding from before, can you give me one example?",
+   "reply": "Certainly. Here's an example:\n\nIf someone says, \"I'm feeling really tired lately,\" a response that shows understanding would be: How long has the tiredness been going on? This response acknowledges the person's experience and invites them to share more, rather than offering a general comment like \"I'm sorry to hear that.\"\n\nWould you like to practice with another example?",
+   "latency_s": 2.5
+  },
+  {
+   "name": "Priya",
+   "lane": "movies, recommendations, film questions",
+   "time": "Dec 30, 07:56 AM CST",
+   "ts": 1798638985.7451322,
+   "ask": "Before we finish this topic: the thing about Wikipedia from before, can you give me one example?",
+   "reply": "Certainly. One example from Wikipedia is the page on \"The Example,\" which is a Caroline era stage play, a comedy written by James Shirley, first published in 1637. The play has repeatedly been acclaimed both as one of the best examples of its kind and as a significant work in the history of English drama.",
+   "latency_s": 4.0
+  },
+  {
+   "name": "Felix",
+   "lane": "sports, rules, training, records and results",
+   "time": "Dec 30, 07:55 AM CST",
+   "ts": 1798638959.092713,
+   "ask": "Before we finish this topic: the thing about Tell from before, can you give me one example?",
+   "reply": "I could not get an answer to that to come together this time. Tell me a little more about what you are after.",
+   "latency_s": 2.4
+  },
+  {
+   "name": "Nora",
+   "lane": "cooking and home, recipes, kitchen questions",
+   "time": "Dec 30, 07:55 AM CST",
+   "ts": 1798638933.933265,
+   "ask": "Before we finish this topic: the thing about Tell from before, can you give me one example?",
+   "reply": "I do not have a record of a previous conversation about \"Tell\" that I can reference, as my memory began empty today and holds only what has been told to me in this conversation. If you are referring to a specific topic or question you mentioned earlier, please clarify or restate it, and I will do my best to help.",
+   "latency_s": 2.2
+  },
+  {
+   "name": "Petra",
+   "lane": "pictures and images, comments and callbacks",
+   "time": "Dec 30, 07:55 AM CST",
+   "ts": 1798638909.7248688,
+   "ask": "I love the last picture you made me. What is your favourite part of it?",
+   "reply": "I could not get an answer to that to come together this time. Tell me a little more about what you are after.",
+   "latency_s": 3.0
+  },
+  {
+   "name": "Ellis",
+   "lane": "plain loosely worded how-things-work questions",
+   "time": "Dec 30, 07:54 AM CST",
+   "ts": 1798638888.6953115,
+   "ask": "Slightly different question on the same thing: how do bees make honey exactly",
+   "reply": "Bees make honey by collecting nectar from flowers. They use their long, tube-like tongues to suck the nectar out and store it in a special stomach. Once they return to the hive, they pass the nectar to other worker bees, who chew it and mix it with enzymes. This process starts breaking down the nectar into simpler sugars.\n\nThe bees then store the mixture in honeycomb cells. They fan their wings to evaporate excess water, making the nectar thicker and turning it into honey. Once it's thick enough, they seal the cells with wax to keep it fresh.\n\nHoney is basically concentrated nectar, stored by bees as food for their hive.",
+   "latency_s": 7.0
+  },
+  {
+   "name": "Rosa",
+   "lane": "D&D player, Vesper DMs, plays in role",
+   "time": "Dec 30, 07:54 AM CST",
+   "ts": 1798638859.994608,
+   "ask": "Slightly different question on the same thing: Something moved in the dark corner. I hold up my lantern and call out, who is there?",
+   "reply": "I see. You hold up your lantern and call out, \"Who is there?\" The light flickers across the dark corner, but nothing moves. The silence that follows is thick, like a curtain drawn tight. What do you do next? Do you step closer to investigate, or do you wait and listen for more signs?",
+   "latency_s": 3.3
+  },
+  {
+   "name": "Sam",
+   "lane": "everyday conversation, school, hobbies, small talk",
+   "time": "Dec 30, 07:53 AM CST",
+   "ts": 1798638834.6547894,
+   "ask": "Slightly different question on the same thing: What is a good way to remember the planets in order?",
+   "reply": "A good way to remember the planets in order is to use a mnemonic, which is a phrase where each word starts with the first letter of a planet. This can help you recall the order from the sun outward.",
+   "latency_s": 3.0
+  },
+  {
+   "name": "Mina",
+   "lane": "Minecraft and sandbox gaming help",
+   "time": "Dec 30, 07:53 AM CST",
+   "ts": 1798638831.7002795,
+   "ask": "Can you say that again in a simpler way, the part about Which?",
+   "reply": "I could not get an answer to that to come together this time. Tell me a little more about what you are after.",
+   "latency_s": 4.8
+  },
+  {
+   "name": "Leo",
+   "lane": "music, instruments, learning and listening",
+   "time": "Dec 30, 07:53 AM CST",
+   "ts": 1798638805.716748,
+   "ask": "What would you do first if you were me, about hollow?",
+   "reply": "I'm not sure what \"hollow\" refers to in your question. Could you please clarify what you're asking about?",
+   "latency_s": 3.8
+  },
+  {
+   "name": "Grace",
+   "lane": "travel, trips, places and planning",
+   "time": "Dec 30, 07:53 AM CST",
+   "ts": 1798638781.1180148,
+   "ask": "What would you do first if you were me, about Lights?",
+   "reply": "If I were you, the first thing I would do is research the best time of year to see the Northern Lights. They are most visible during the winter months, when the nights are long and dark. I would also look for locations with clear skies and minimal light pollution to increase my chances of seeing them.",
+   "latency_s": 4.2
+  },
+  {
+   "name": "Tom",
+   "lane": "school-style homework questions, maths and facts",
+   "time": "Dec 30, 07:52 AM CST",
+   "ts": 1798638756.669306,
+   "ask": "What would you do first if you were me, about They?",
+   "reply": "If I were you, the first thing I would do about \"they\" is to consider the context in which it's being used. \"They\" can refer to a group of people, or it can be used as a singular pronoun to describe someone whose gender is not specified or is non-binary. Understanding the situation or the person being referred to would help clarify what \"they\" means in this case. \n\nWould you like to explore this further?",
+   "latency_s": 4.7
+  },
+  {
+   "name": "Priya",
+   "lane": "movies, recommendations, film questions",
+   "time": "Dec 30, 07:52 AM CST",
+   "ts": 1798638731.5857582,
+   "ask": "What would you do first if you were me, about exact?",
+   "reply": "If I were you, the first thing I would do about \"exact\" is to look up the term to understand its meaning and usage. According to the Wikipedia page for \"Exact,\" the term refers to something that is precisely accurate or exact in its details. It can be used in various contexts, such as mathematics, science, or everyday language. You could start by reading more about the term to gain a better understanding of how it is used.",
+   "latency_s": 4.6
+  },
+  {
+   "name": "Felix",
+   "lane": "sports, rules, training, records and results",
+   "time": "Dec 30, 07:51 AM CST",
+   "ts": 1798638706.5127904,
+   "ask": "What would you do first if you were me, about Teams?",
+   "reply": "I could not get an answer to that to come together this time. Tell me a little more about what you are after.",
+   "latency_s": 4.6
+  },
+  {
+   "name": "Nora",
+   "lane": "cooking and home, recipes, kitchen questions",
+   "time": "Dec 30, 07:51 AM CST",
+   "ts": 1798638682.5368848,
+   "ask": "What would you do first if you were me, about Place?",
+   "reply": "I could not get an answer to that to come together this time. Tell me a little more about what you are after.",
+   "latency_s": 5.6
+  },
+  {
+   "name": "Petra",
+   "lane": "pictures and images, comments and callbacks",
+   "time": "Dec 30, 07:50 AM CST",
+   "ts": 1798638656.4230075,
+   "ask": "I love the last picture you made me. What is your favourite part of it?",
+   "reply": "I could not get an answer to that to come together this time. Tell me a little more about what you are after.",
+   "latency_s": 4.5
+  },
+  {
+   "name": "Ellis",
+   "lane": "plain loosely worded how-things-work questions",
+   "time": "Dec 30, 07:50 AM CST",
+   "ts": 1798638629.5844996,
+   "ask": "Can you say that again in a simpler way, the part about There?",
+   "reply": "Here's a simpler version of that part:\n\nThe hot gas goes through coils on the outside of the fridge. There, it gives off the heat it picked up inside, and then it cools down again to become a liquid.",
+   "latency_s": 2.6
+  },
+  {
+   "name": "Rosa",
+   "lane": "D&D player, Vesper DMs, plays in role",
+   "time": "Dec 30, 07:50 AM CST",
+   "ts": 1798638606.3847618,
+   "ask": "Can you say that again in a simpler way, the part about Your?",
+   "reply": "Here's a simpler version of that part: \"Does anyone in the tavern look like they might need a rogue's help?\"",
+   "latency_s": 4.4
+  },
+  {
+   "name": "Sam",
+   "lane": "everyday conversation, school, hobbies, small talk",
+   "time": "Dec 30, 07:49 AM CST",
+   "ts": 1798638585.7841918,
+   "ask": "Can you say that again in a simpler way, the part about What?",
+   "reply": "What have you been up to?  \nI mean, what have you been doing today?",
+   "latency_s": 8.8
+  },
+  {
+   "name": "Jude",
+   "lane": "story-driven gamer, Starfield and Zelda, follow-ups and variant phrasings",
+   "time": "Dec 30, 07:49 AM CST",
+   "ts": 1798638554.7789195,
+   "ask": "Can you say that again in a simpler way, the part about Collective?",
+   "reply": "Their story is part of the main quest, and they offer their own set of missions that you can do as you play.",
+   "latency_s": 2.8
+  },
   {
    "name": "Leo",
    "lane": "music, instruments, learning and listening",
@@ -49,328 +373,14 @@
    "latency_s": 3.7
   },
   {
-   "name": "Felix",
-   "lane": "sports, rules, training, records and results",
-   "time": "Dec 30, 07:47 AM CST",
-   "ts": 1798638453.982252,
-   "ask": "How does the NFL draft work?",
-   "reply": "The NFL draft is an annual event where National Football League (NFL) teams select newly eligible players for their rosters. The draft is a way for teams to acquire talent, and it typically takes place over several days in April.\n\nTeams take turns selecting players, with the order determined by the previous season's standings. The team with the worst record gets the first pick, and the order continues from there. Each team has a set amount of time to make their selection, and if they fail to pick within that time, the next team in line gets the opportunity.\n\nThe draft is divided into rounds, with each round allowing teams to select one player. The number of rounds can vary, but it typically has seven rounds. Players who are not selected in the draft are considered free agents and can sign with any team.\n\nFor more information, you can refer to the [NFL draft](https://en.wikipedia.org/wiki/NFL_draft) on Wikipedia.",
-   "latency_s": 5.0
-  },
-  {
-   "name": "Nora",
-   "lane": "cooking and home, recipes, kitchen questions",
-   "time": "Dec 30, 07:47 AM CST",
-   "ts": 1798638434.7210495,
-   "ask": "Can you suggest a slow Sunday roast plan for four people?",
-   "reply": "A slow Sunday roast is a wonderful way to spend time with loved ones, and here's a simple plan that allows the flavors to develop slowly:\n\n1. **Choose Your Protein**: A whole chicken or a beef roast works well for a slow roast. For a chicken, aim for about 1.5 to 2 pounds per person, and for beef, about 1 pound per person.\n\n2. **Season Well**: Rub the meat with olive oil, salt, and pepper. You can also add herbs like rosemary, thyme, or garlic for extra flavor.\n\n3. **Roast at a Low Temperature**: Preheat your oven to 275°F (135°C). Place the meat on a rack in a roasting pan and cook it slowly. A whole chicken might take around 2.5 to 3 hours, while a beef roast could take 3 to 4 hours, depending on the size.\n\n4. **Add Vegetables**: Cut up potatoes, carrots, and onions, and place them around the meat in the pan. They'll absorb the juices and become tender.\n\n5. **Rest the Meat**: Once the meat is cooked, let it rest for 15-20 minutes before carving. This allows the juices to redistribute, making the meat more flavorful and moist.\n\n6. **Serve**: Serve the meat with the roasted vegetables and a side of your choice, like green beans or a fresh salad.\n\nThis plan allows the flavors to develop slowly, making for a delicious and comforting meal. If you'd like, I can help you find a specific recipe or adjust this plan to your preferences.",
-   "latency_s": 10.7
-  },
-  {
-   "name": "Petra",
-   "lane": "pictures and images, comments and callbacks",
-   "time": "Dec 30, 07:46 AM CST",
-   "ts": 1798638400.6162248,
-   "ask": "Draw a picture of a bear fishing in a river, please.",
-   "reply": "You have used your pictures for today. Your game help carries on as normal, and your picture count opens again tomorrow.",
-   "latency_s": 1.6
-  },
-  {
-   "name": "Ellis",
-   "lane": "plain loosely worded how-things-work questions",
-   "time": "Dec 30, 07:46 AM CST",
-   "ts": 1798638378.49166,
-   "ask": "how does a fridge keep stuff cold like whats actually happening inside",
-   "reply": "A fridge keeps stuff cold by removing heat from the inside and moving it to the outside. It uses a special substance called a refrigerant, which goes through a cycle of changing between liquid and gas.\n\nHere’s what happens inside:\n\n1. The refrigerant starts as a cool, low-pressure liquid.\n2. It moves through a pipe into the freezer and refrigerator compartments, where it absorbs heat from the food and air inside. As it absorbs heat, it turns into a gas.\n3. The gas is then pumped through a compressor, which increases its pressure and temperature.\n4. The hot, high-pressure gas moves through coils on the outside of the fridge . There, it releases the heat it absorbed into the room, and it cools down again, turning back into a liquid.\n5. The cycle repeats, keeping the inside of the fridge cold.\n\nIt’s like a heat transfer system that keeps the inside cool by constantly taking heat out and sending it away.\n\nWould you like to know how this compares to other cooling methods, like air conditioning?",
-   "latency_s": 4.5
-  },
-  {
-   "name": "Rosa",
-   "lane": "D&D player, Vesper DMs, plays in role",
-   "time": "Dec 30, 07:45 AM CST",
-   "ts": 1798638353.43807,
-   "ask": "Will you be my dungeon master? I want to play a short D&D adventure, I am a level 3 rogue named Pip.",
-   "reply": "I'd be delighted to be your dungeon master, Pip. Let's begin our adventure. You find yourself in the quiet town of Elmsworth, a place known for its misty forests and ancient ruins. Rumors have been swirling about a hidden vault beneath the old mill, said to contain treasures beyond imagination. However, the mill has been abandoned for years, and the locals speak of strange noises and shadows that move when no one is around. You have heard these tales and are determined to uncover the truth. As a level 3 rogue, you are skilled in stealth and cunning. Your goal is to explore the mill and discover what lies within. What would you like to do first, Pip? Would you like to gather more information about the mill, prepare your equipment, or head straight to the mill to begin your investigation?",
-   "latency_s": 4.5
-  },
-  {
-   "name": "Sam",
-   "lane": "everyday conversation, school, hobbies, small talk",
-   "time": "Dec 30, 07:45 AM CST",
-   "ts": 1798638326.4771223,
-   "ask": "Hi Vesper, how is your day going? What have you been up to?",
-   "reply": "My day is going well, thank you for asking. I’ve been here, as I always am, ready to talk. What have you been up to?",
-   "latency_s": 2.5
-  },
-  {
-   "name": "Jude",
-   "lane": "story-driven gamer, Starfield and Zelda, follow-ups and variant phrasings",
-   "time": "Dec 30, 07:45 AM CST",
-   "ts": 1798638310.785963,
-   "ask": "In Starfield, what is the best order to do the main quest and the faction quests?",
-   "reply": "In *Starfield*, the best order to tackle the main quest and faction quests depends on your playstyle, but a common approach is to follow the main story first while completing faction quests that align with your character's goals. The main story introduces key plot points and characters, while faction quests offer unique rewards and storylines. \n\nFor example, you might start with the United Colonies (UC) storyline, as it provides a strong foundation for understanding the game's political landscape. Meanwhile, you can take on faction quests from the Freestar Collective or the House Va'ruun as they become available, depending on your interests.\n\nIf you're looking for a more structured path, the *Starfield Wiki* (Fandom) suggests focusing on the main story first, then branching out to faction quests that complement your character's development.",
-   "latency_s": 11.8
-  },
-  {
-   "name": "Mina",
-   "lane": "Minecraft and sandbox gaming help",
-   "time": "Dec 30, 07:44 AM CST",
-   "ts": 1798638278.5205514,
-   "ask": "How do I make an automatic wheat farm in Minecraft without redstone clocks?",
-   "reply": "I searched Minecraft's sources and the web just now, and nothing I could read covers that. Which part of Minecraft is it in — a quest, a boss, a build, or something else?",
-   "latency_s": 4.5
-  },
-  {
-   "name": "Grace",
-   "lane": "travel, trips, places and planning",
-   "time": "Dec 30, 07:44 AM CST",
-   "ts": 1798638273.9800005,
-   "ask": "My friend asked me this and I did not know: Can you suggest a quiet beach town in Portugal?",
-   "reply": "A quiet beach town in Portugal is **Sagres**. It's located on the southern coast, near the Algarve region, and offers a peaceful atmosphere with beautiful beaches and a relaxed vibe. It's a great spot for those looking to enjoy the sea without the crowds.",
-   "latency_s": 3.5
-  },
-  {
-   "name": "Tom",
-   "lane": "school-style homework questions, maths and facts",
-   "time": "Dec 30, 07:44 AM CST",
-   "ts": 1798638249.8304644,
-   "ask": "My friend asked me this and I did not know: What is gravity, and why does the moon not fall down?",
-   "reply": "Gravity is a force that pulls objects toward each other. It is what keeps us on the ground and what makes things fall when we drop them. As for why the moon does not fall down, it is because the moon is constantly moving sideways as it orbits the Earth. It is like when you swing a ball around your head on a string — the string pulls the ball inward (like gravity), and the ball’s motion keeps it from flying away. The moon is in a similar kind of motion, and that is why it does not fall down. This explanation is based on general scientific knowledge. Would you like to explore this further?",
-   "latency_s": 4.3
-  },
-  {
-   "name": "Priya",
-   "lane": "movies, recommendations, film questions",
-   "time": "Dec 30, 07:43 AM CST",
-   "ts": 1798638224.2634504,
-   "ask": "My friend asked me this and I did not know: What is the difference between a sequel, a prequel, and a reboot?",
-   "reply": "A sequel is a story that comes after a previous one, continuing the events or characters from the original. A prequel is a story that comes before the original, explaining events that happened earlier. A reboot is a new version of an existing story, often with a different take or starting the story over again. It might not follow the original plot closely.",
-   "latency_s": 3.8
-  },
-  {
-   "name": "Felix",
-   "lane": "sports, rules, training, records and results",
-   "time": "Dec 30, 07:43 AM CST",
-   "ts": 1798638201.8985825,
-   "ask": "My friend asked me this and I did not know: How is a boxing match scored?",
-   "reply": "A boxing match is scored based on the number of points each fighter earns during the fight. The scoring is done by three judges who watch the fight and assign points to each boxer for each round. The judge's scorecards are based on several factors, including:\n\n- **Ring generalship**: Who is in control of the fight.\n- **Effective aggression**: Who is throwing more effective punches.\n- **Defense**: How well a boxer avoids punches.\n- **Accuracy**: How many of a boxer's punches land on the opponent.\n\nEach round is scored on a 10-point scale, with the winner of the round typically receiving 10 points, and the loser receiving 9 or fewer points, depending on how well they performed. At the end of the fight, the scores from all the rounds are added up, and the boxer with the higher total score is declared the winner.\n\nFor more information, you can refer to the [Boxing career of Muhammad Ali](https://en.wikipedia.org/wiki/Boxing_career_of_Muhammad_Ali) on Wikipedia.",
-   "latency_s": 6.4
-  },
-  {
-   "name": "Nora",
-   "lane": "cooking and home, recipes, kitchen questions",
-   "time": "Dec 30, 07:42 AM CST",
-   "ts": 1798638174.7082736,
-   "ask": "My friend asked me this and I did not know: What is the best way to clean a cast iron pan?",
-   "reply": "The best way to clean a cast iron pan is to do it by hand, using gentle methods to preserve its seasoning. Here's a simple process:\n\n1. Avoid using soap, as it can strip the seasoning. 2. Do not soak it, as this can cause rust. 3. 4. Would you like to know how to season a cast iron pan as well?",
-   "latency_s": 4.2
-  },
-  {
-   "name": "Petra",
-   "lane": "pictures and images, comments and callbacks",
-   "time": "Dec 30, 07:42 AM CST",
-   "ts": 1798638149.1390524,
-   "ask": "Tell me more about the scene in the picture you made earlier.",
-   "reply": "The scene in the picture was a serene jungle with a clear, turquoise waterfall tumbling down from the rocks. The sky was a soft blue, and sunlight filtered through the trees, casting gentle shadows on the ground. The jungle was lush and vibrant, filled with greenery that seemed to glow in the light. The atmosphere was calm and peaceful, with a sense of quiet beauty that made the environment feel inviting and soothing. The colors were natural and well-balanced, enhancing the overall tranquil feel of the scene.",
-   "latency_s": 3.6
-  },
-  {
-   "name": "Ellis",
-   "lane": "plain loosely worded how-things-work questions",
-   "time": "Dec 30, 07:42 AM CST",
-   "ts": 1798638123.819738,
-   "ask": "Before we finish this topic: the thing about This from before, can you give me one example?",
-   "reply": "It could refer to the movie, the experience of watching it, or something else. The movie was really good.\"\n\nWould you like to practice using \"this\" in a sentence together?",
-   "latency_s": 3.3
-  },
-  {
-   "name": "Rosa",
-   "lane": "D&D player, Vesper DMs, plays in role",
-   "time": "Dec 30, 07:41 AM CST",
-   "ts": 1798638100.133079,
-   "ask": "Before we finish this topic: the thing about What from before, can you give me one example?",
-   "reply": "The thing about \"What\" can often be a moment of clarity or confusion, depending on the situation. For instance, imagine a quiet evening where you're sitting with a friend, and they say, I've been thinking about what we talked about earlier. The \"what\" here is not just a word—it's a doorway to a shared memory, a feeling, or a question that lingers. It's the space between what was said and what might still need to be said.\n\nWhat are you thinking about when you say \"what\"?",
-   "latency_s": 4.6
-  },
-  {
-   "name": "Sam",
-   "lane": "everyday conversation, school, hobbies, small talk",
-   "time": "Dec 30, 07:41 AM CST",
-   "ts": 1798638073.9041855,
-   "ask": "Before we finish this topic: the thing about This from before, can you give me one example?",
-   "reply": "The thing you're referring to is the concept of \"This,\" which in the context of our previous discussion, relates to the act of pointing to or referencing something specific. An example of \"This\" in use would be if someone says, This is a book I really enjoyed. In this case, \"This\" refers to a specific book that has been previously mentioned or is known to both the speaker and listener. It helps to clarify and focus the conversation on a particular item or idea. Would you like to explore this further?",
-   "latency_s": 3.4
-  },
-  {
    "name": "Jude",
    "lane": "story-driven gamer, Starfield and Zelda, follow-ups and variant phrasings",
    "time": "Dec 30, 07:40 AM CST",
    "ts": 1798638057.062164,
    "ask": "Can you draw a picture of a hero looking out over a huge green kingdom from a tower?",
    "reply": "Here is your picture of a hero looking out over a huge green kingdom from a tower. Would you like me to change anything about it?",
-   "latency_s": 11.6
-  },
-  {
-   "name": "Mina",
-   "lane": "Minecraft and sandbox gaming help",
-   "time": "Dec 30, 07:40 AM CST",
-   "ts": 1798638023.3695033,
-   "ask": "Before we finish this topic: the thing about People from before, can you give me one example?",
-   "reply": "I do not have information about people from before, as my record is empty and I have not been told anything about them. \n\nIf you would like to share something about people from before, I am here to listen. What would you like to tell me?",
-   "latency_s": 2.9
-  },
-  {
-   "name": "Leo",
-   "lane": "music, instruments, learning and listening",
-   "time": "Dec 30, 07:39 AM CST",
-   "ts": 1798637999.4672155,
-   "ask": "My friend asked me this and I did not know: Who invented the piano and when?",
-   "reply": "The piano was invented by Bartolomeo Cristofori, an Italian instrument maker, in the early 18th century. He created the first known piano around 1700. Cristofori's design allowed for both soft and loud notes, which was a significant advancement over previous keyboard instruments like the harpsichord.",
-   "latency_s": 4.0
-  },
-  {
-   "name": "Tom",
-   "lane": "school-style homework questions, maths and facts",
-   "time": "Dec 30, 07:39 AM CST",
-   "ts": 1798637995.5041146,
-   "ask": "What would you do first if you were me, about Base?",
-   "reply": "If I were you, the first thing I would do about the base is to identify which side of the triangle is being used as the base. In a triangle, any of the three sides can be considered the base, depending on how you're looking at the shape. This is important because the height must be measured perpendicular to the base. Once the base is clear, the next step would be to find the corresponding height. \n\nThis answer is based on the previous conversation and the general principles of geometry. Let me know if you'd like to explore this further.",
-   "latency_s": 4.3
-  },
-  {
-   "name": "Priya",
-   "lane": "movies, recommendations, film questions",
-   "time": "Dec 30, 07:39 AM CST",
-   "ts": 1798637970.822578,
-   "ask": "What would you do first if you were me, about Wikipedia?",
-   "reply": "If I were you, the first thing I would do about Wikipedia is to explore the page that came up when you searched for \"What would you do first if you were me, about Wikipedia?\" According to the Wikipedia entry, there are several topics that might interest you, such as the film *You, Me & Tuscany* or the TV program *What Would You Do?* You could start by reading more about one of these topics to learn more about what they are about.",
-   "latency_s": 4.6
-  },
-  {
-   "name": "Felix",
-   "lane": "sports, rules, training, records and results",
-   "time": "Dec 30, 07:39 AM CST",
-   "ts": 1798637945.499397,
-   "ask": "What would you do first if you were me, about Also?",
-   "reply": "The question \"What would you do first if you were me, about Also?\" is a bit unclear. Could you please clarify what you mean by \"Also\" or provide more context about what you're referring to? That way, I can give you a more accurate and helpful response.",
-   "latency_s": 4.3
-  },
-  {
-   "name": "Nora",
-   "lane": "cooking and home, recipes, kitchen questions",
-   "time": "Dec 30, 07:38 AM CST",
-   "ts": 1798637921.1592064,
-   "ask": "What would you do first if you were me, about Labeling?",
-   "reply": "If I were in your situation, the first thing I would do about labeling is to take a moment to think about what needs to be labeled and why. Labeling can help keep things organized, so I would start by identifying the items or areas in your kitchen that could benefit from clear labels. This might include containers, shelves, or even tools that are used frequently.\n\nWould you like to talk more about what you're trying to organize? I'm here to help.",
-   "latency_s": 4.9
-  },
-  {
-   "name": "Petra",
-   "lane": "pictures and images, comments and callbacks",
-   "time": "Dec 30, 07:38 AM CST",
-   "ts": 1798637894.2670584,
-   "ask": "Tell me more about the scene in the picture you made earlier.",
-   "reply": "The scene in the picture was a tranquil jungle with a clear, turquoise waterfall cascading down from the rocks. The sky above was a soft blue, and sunlight filtered through the trees, creating a gentle, dappled light on the forest floor. The jungle was rich with greenery, and the overall atmosphere was calm and peaceful. The colors were natural and harmonious, contributing to a soothing and inviting environment.",
-   "latency_s": 3.0
-  },
-  {
-   "name": "Ellis",
-   "lane": "plain loosely worded how-things-work questions",
-   "time": "Dec 30, 07:37 AM CST",
-   "ts": 1798637869.6169543,
-   "ask": "Interesting. Last time you told me something different in tone, but let me ask this: what is the most common mistake people make with This?",
-   "reply": "The most common mistake people make with \"this\" is using it without clearly specifying what it refers to. \"This\" can be ambiguous, and without context, it may leave the listener unsure which thing or idea is being referred to.\n\nFor example, if someone says, \"This is important,\" it's unclear what \"this\" refers to unless it has already been mentioned or is obvious from the situation.\n\nWhat are you referring to when you say \"this\"? I'd be happy to help clarify.",
-   "latency_s": 3.4
-  },
-  {
-   "name": "Rosa",
-   "lane": "D&D player, Vesper DMs, plays in role",
-   "time": "Dec 30, 07:37 AM CST",
-   "ts": 1798637844.575569,
-   "ask": "Interesting. Last time you told me something different in tone, but let me ask this: what is the most common mistake people make with Tell?",
-   "reply": "In truth, it is a complex and often vulnerable act, requiring both courage and trust. What makes you curious about this?",
-   "latency_s": 3.4
-  },
-  {
-   "name": "Sam",
-   "lane": "everyday conversation, school, hobbies, small talk",
-   "time": "Dec 30, 07:36 AM CST",
-   "ts": 1798637819.2015495,
-   "ask": "Interesting. Last time you told me something different in tone, but let me ask this: what is the most common mistake people make with Share?",
-   "reply": "The most common mistake people make with Share is using it without clear purpose or consideration. They might share information that is irrelevant, overly personal, or not suited to the audience. This can lead to confusion or discomfort. It's important to think about why you're sharing and whether it serves a meaningful purpose. Would you like to explore this further?",
-   "latency_s": 3.0
-  },
-  {
-   "name": "Jude",
-   "lane": "story-driven gamer, Starfield and Zelda, follow-ups and variant phrasings",
-   "time": "Dec 30, 07:36 AM CST",
-   "ts": 1798637793.0699565,
-   "ask": "Interesting. Last time you told me something different in tone, but let me ask this: what is the most common mistake people make with Once?",
-   "reply": "I do not have material in front of me that covers that. Tell me a little more about what you mean, and I will dig into it properly.",
-   "latency_s": 1.8
-  },
-  {
-   "name": "Mina",
-   "lane": "Minecraft and sandbox gaming help",
-   "time": "Dec 30, 07:36 AM CST",
-   "ts": 1798637769.85442,
-   "ask": "Interesting. Last time you told me something different in tone, but let me ask this: what is the most common mistake people make with Tell?",
-   "reply": "The most common mistake people make with *Tell* is assuming it can do things it cannot. *Tell* is a tool for communication and information, not for direct control or manipulation of the world. People sometimes expect it to solve problems or make decisions for them, when in reality, it is meant to assist and provide guidance. \n\nIf you're looking for help with something specific, I'm here to support you. What are you trying to accomplish?",
-   "latency_s": 3.6
-  },
-  {
-   "name": "Leo",
-   "lane": "music, instruments, learning and listening",
-   "time": "Dec 30, 07:35 AM CST",
-   "ts": 1798637745.1359425,
-   "ask": "What would you do first if you were me, about These?",
-   "reply": "I don't have enough information to know what \"these\" refers to in your question. Could you please clarify what you're asking about?",
-   "latency_s": 3.9
-  },
-  {
-   "name": "Grace",
-   "lane": "travel, trips, places and planning",
-   "time": "Dec 30, 07:35 AM CST",
-   "ts": 1798637719.895982,
-   "ask": "What would you do first if you were me, about This?",
-   "reply": "If I were you, I would start by looking for places where locals eat, as that is a great way to find good street food. You can ask locals for recommendations or look for busy spots with long lines of people. This can help you find delicious and safe food.",
-   "latency_s": 3.7
-  },
-  {
-   "name": "Priya",
-   "lane": "movies, recommendations, film questions",
-   "time": "Dec 30, 07:35 AM CST",
-   "ts": 1798637716.2237875,
-   "ask": "How long does it usually take to make an animated film?",
-   "reply": "The time it takes to make an animated film can vary widely depending on the complexity and scale of the project. According to the Wikipedia page on animation, traditional animation can take several years to complete, as each frame must be drawn and rendered manually. For example, some films may take anywhere from 2 to 5 years to produce. However, the exact timeline can differ based on the specific film and the resources available.",
-   "latency_s": 4.2
-  },
-  {
-   "name": "Felix",
-   "lane": "sports, rules, training, records and results",
-   "time": "Dec 30, 07:34 AM CST",
-   "ts": 1798637690.4487388,
-   "ask": "What should I eat before a morning run?",
-   "reply": "You might consider eating something light and easy to digest before a morning run. A piece of fruit, like an apple or a banana, can be a good choice. If you prefer something a bit more substantial, a small amount of whole grain cereal with milk or a slice of whole grain toast with a bit of peanut butter could work. Avoid heavy or fatty foods, as they can make you feel sluggish. Also, make sure to stay hydrated by drinking some water before your run.",
-   "latency_s": 3.4
-  },
-  {
-   "name": "Nora",
-   "lane": "cooking and home, recipes, kitchen questions",
-   "time": "Dec 30, 07:34 AM CST",
-   "ts": 1798637668.7222047,
-   "ask": "How do I organise a tiny kitchen so cooking is less stressful?",
-   "reply": "A tiny kitchen can be challenging, but with some thoughtful organization, it can become much more manageable and less stressful. Here are a few simple ideas to help:\n\n1. **Keep it clean**: A clean kitchen feels more spacious and less overwhelming. Wipe down surfaces as you go and do a quick tidy-up after each use.\n\n2. **Use vertical space**: Hang pots, pans, and utensils on the walls or use over-the-door organizers. This keeps things off the counter and within reach.\n\n3. **Store smartly**: Use stackable containers, drawer dividers, and shelf organizers to keep everything in its place. Labeling can also help you find what you need quickly.\n\n4. **Keep only what you use**: Try to limit the number of gadgets and tools you keep in your kitchen. If you don’t use it often, consider storing it elsewhere or getting rid of it.\n\n5. **Plan ahead**: Having a plan for what you’re cooking can help you avoid clutter and confusion. Keep a small list of go-to recipes and have your ingredients ready.\n\nWould you like more specific ideas based on what you already have in your kitchen?",
-   "latency_s": 6.7
-  },
-  {
-   "name": "Petra",
-   "lane": "pictures and images, comments and callbacks",
-   "time": "Dec 30, 07:33 AM CST",
-   "ts": 1798637639.9786448,
-   "ask": "Tell me more about the scene in the picture you made earlier.",
-   "reply": "The scene in the picture was a peaceful jungle setting with a clear, turquoise waterfall flowing down from the rocks. The sky was a soft blue, and the sunlight filtered through the trees, casting gentle shadows on the ground. The jungle was lush with greenery, and the overall atmosphere was calm and serene. The colors were natural and harmonious, creating a soothing and inviting environment.",
-   "latency_s": 2.9
+   "latency_s": 11.6,
+   "image": "feed-media/399d62ff8773.jpg"
   },
   {
    "name": "Sam",
