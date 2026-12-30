@@ -1,17 +1,125 @@
 {
  "feed": "vesper-live",
  "state": "live",
- "generated_at": "Wed, Dec 30, 2026, 05:26 AM CST",
- "generated_ts": 1798629991.132749,
+ "generated_at": "Wed, Dec 30, 2026, 05:28 AM CST",
+ "generated_ts": 1798630101.84682,
  "run_started": "Sun, Dec 27, 2026, 07:56 AM CST",
  "run_started_ts": 1798379809.418167,
  "run_ends": "Sun, Jan 03, 2027, 07:56 AM CST",
  "run_ends_ts": 1798984609.418167,
- "exchanges_total": 9258,
+ "exchanges_total": 9270,
  "exchanges_shown": 128,
  "final_ts": null,
  "final_time": null,
  "exchanges": [
+  {
+   "name": "Ellis",
+   "lane": "plain loosely worded how-things-work questions",
+   "time": "Dec 30, 05:24 AM CST",
+   "ts": 1798629878.7340746,
+   "ask": "Going back to earlier, you said something about Earth. I keep thinking about it. What else should I know?",
+   "reply": "The Earth is a planet in our solar system, and it's the only planet we know of that supports life. It has a unique combination of conditions—like liquid water, the right temperature, and an atmosphere—that make it possible for plants, animals, and humans to live here. The Earth also has a moon, which is a natural satellite that orbits around it. \n\nIt's a very special place, and there's still a lot we don't fully understand about it. Would you like to know more about something specific, like the Earth's structure, its place in space, or how it moves?",
+   "latency_s": 4.6
+  },
+  {
+   "name": "Rosa",
+   "lane": "D&D player, Vesper DMs, plays in role",
+   "time": "Dec 30, 05:24 AM CST",
+   "ts": 1798629851.2709908,
+   "ask": "Going back to earlier, you said something about know. I keep thinking about it. What else should I know?",
+   "reply": "I do not have material in front of me that covers that. Let me know what you mean, and I will try again.",
+   "latency_s": 2.2
+  },
+  {
+   "name": "Sam",
+   "lane": "everyday conversation, school, hobbies, small talk",
+   "time": "Dec 30, 05:23 AM CST",
+   "ts": 1798629826.343457,
+   "ask": "Going back to earlier, you said something about Also. I keep thinking about it. What else should I know?",
+   "reply": "I said that if the chain is worn out or damaged, it can slip off more easily. That is the main thing to know about \"Also.\" There is nothing else to add beyond that.",
+   "latency_s": 2.2
+  },
+  {
+   "name": "Jude",
+   "lane": "story-driven gamer, Starfield and Zelda, follow-ups and variant phrasings",
+   "time": "Dec 30, 05:23 AM CST",
+   "ts": 1798629802.329576,
+   "ask": "Going back to earlier, you said something about Sure. I keep thinking about it. What else should I know?",
+   "reply": "I said Sure. Let me know if you'd like more help! as a way to offer assistance. It means I'm here to help if you need anything else. If you have more questions or need further explanation, feel free to ask!",
+   "latency_s": 3.2
+  },
+  {
+   "name": "Mina",
+   "lane": "Minecraft and sandbox gaming help",
+   "time": "Dec 30, 05:22 AM CST",
+   "ts": 1798629776.1412644,
+   "ask": "Going back to earlier, you said something about Could. I keep thinking about it. What else should I know?",
+   "reply": "I meant to say: Could you explain a bit more about what you're trying to do? \n\nThat is all.",
+   "latency_s": 2.0
+  },
+  {
+   "name": "Leo",
+   "lane": "music, instruments, learning and listening",
+   "time": "Dec 30, 05:22 AM CST",
+   "ts": 1798629752.5224442,
+   "ask": "Let me ask that a different way: Who wrote the most famous film scores, and which are the best?",
+   "reply": "His music is celebrated for its emotional depth and memorable themes. His scores are known for their evocative and often haunting melodies. As for the best film scores, it often comes down to personal preference, but some of the most highly regarded include: Would you like to know more about any of these composers or their works?",
+   "latency_s": 3.4
+  },
+  {
+   "name": "Grace",
+   "lane": "travel, trips, places and planning",
+   "time": "Dec 30, 05:22 AM CST",
+   "ts": 1798629728.93809,
+   "ask": "Let me ask that a different way: What is the best way to get around Tokyo as a visitor?",
+   "reply": "The best way to get around Tokyo as a visitor depends on your preferences, but here are some common and effective options:\n\n- **Public Transportation**: Tokyo has an extensive and efficient public transportation system, including the Tokyo Metro and Toei Subway lines, as well as the JR Yamanote Line. A Suica or Pasmo card can make travel easier and more convenient.\n\n- **Buses**: While Tokyo's bus system is extensive, it can be challenging for visitors to navigate due to the complexity of routes and stops. However, it's a good option for shorter trips or when other options are not available.\n\n- **Taxis**: Taxis are available throughout Tokyo, but they can be expensive, especially during peak hours or in heavy traffic.\n\n- **Walking**: Tokyo is a walkable city, and many areas, especially in central Tokyo, are best explored on foot.\n\n- **Ride-Sharing Services**: Services like Japan Taxi, Japan Taxi App, and others can be useful for getting around, especially if you're traveling with a group.\n\nIf you're looking for more specific information or help with planning your transportation, let me know!",
+   "latency_s": 4.8
+  },
+  {
+   "name": "Tom",
+   "lane": "school-style homework questions, maths and facts",
+   "time": "Dec 30, 05:21 AM CST",
+   "ts": 1798629701.607753,
+   "ask": "Let me ask that a different way: What is the difference between a noun and a verb, with examples?",
+   "reply": "A verb is a word that shows an action, occurrence, or state of being. For example: - *Book* (a thing) Would you like more examples or a different way to think about it?",
+   "latency_s": 2.5
+  },
+  {
+   "name": "Priya",
+   "lane": "movies, recommendations, film questions",
+   "time": "Dec 30, 05:21 AM CST",
+   "ts": 1798629676.7315166,
+   "ask": "Let me ask that a different way: What is the difference between a director and a producer on a film?",
+   "reply": "The director and the producer are both essential to the making of a film, but they have different roles.\n\nThe **director** is responsible for the creative vision of the film. They work closely with the actors, the camera crew, and the other members of the production team to bring the script to life. The director makes decisions about how scenes should be shot, how actors should perform, and how the overall story should be told.\n\nThe **producer** is more involved with the business and logistical side of the film. They are responsible for getting the film made, which includes securing funding, hiring the crew, managing the budget, and ensuring that the film is completed on time and within budget. The producer may also be involved in the selection of the script and the cast.\n\nIn short, the director focuses on the creative aspects, while the producer focuses on the practical and financial aspects.\n\nWould you like to know more about how these roles might overlap or how they work together?",
+   "latency_s": 2.6
+  },
+  {
+   "name": "Felix",
+   "lane": "sports, rules, training, records and results",
+   "time": "Dec 30, 05:20 AM CST",
+   "ts": 1798629657.0266192,
+   "ask": "Let me ask that a different way: What is a good training plan for running my first 5k?",
+   "reply": "I could not get an answer to that to come together this time. Tell me a little more about what you are after.",
+   "latency_s": 7.9
+  },
+  {
+   "name": "Nora",
+   "lane": "cooking and home, recipes, kitchen questions",
+   "time": "Dec 30, 05:20 AM CST",
+   "ts": 1798629627.1139567,
+   "ask": "Let me ask that a different way: What is an easy weeknight dinner with just pasta, eggs, and cheese?",
+   "reply": "An easy weeknight dinner with just pasta, eggs, and cheese could be a simple pasta frittata. Here's how to make it:\n\n1. according to the package instructions, then drain and set aside. 2. and a splash of milk (optional) in a bowl. 3. **In a large skillet**, heat a bit of oil or butter over medium heat. 4. 5. over the top, and cover the skillet with a lid. 6. until the eggs are fully set and the cheese is melted and bubbly. 7. It’s quick, simple, and uses just three ingredients. Would you like a variation or a twist on this idea?",
+   "latency_s": 3.0
+  },
+  {
+   "name": "Petra",
+   "lane": "pictures and images, comments and callbacks",
+   "time": "Dec 30, 05:20 AM CST",
+   "ts": 1798629602.8049483,
+   "ask": "Can you describe the picture you made me just now, in your own words?",
+   "reply": "I could not get an answer to that to come together this time. Tell me a little more about what you are after.",
+   "latency_s": 3.7
+  },
   {
    "name": "Rosa",
    "lane": "D&D player, Vesper DMs, plays in role",
@@ -263,114 +371,6 @@
    "ask": "Before we finish this topic: the thing about Tell from before, can you give me one example?",
    "reply": "I can give you an example from the text we have. Stocmar. But remember, what would life be if passed upon a tightrope, always poising, always balancing, never a moment without the dread of a fall, never a second without the consciousness that the slightest divergence might be death!”\n\nThis is an example of a character speaking about their inner thoughts and feelings. It shows a moment of reflection and emotional weight. Would you like to explore this further?",
    "latency_s": 2.5
-  },
-  {
-   "name": "Tom",
-   "lane": "school-style homework questions, maths and facts",
-   "time": "Dec 30, 05:09 AM CST",
-   "ts": 1798628943.7199805,
-   "ask": "Before we finish this topic: the thing about Alexander from before, can you give me one example?",
-   "reply": "One example from the passage in *Style* by Walter Alexander, Sir, is the idea that style is not just about the choice of words, but about the relationship between the speaker and the language. The passage suggests that the most powerful words are those that have been used with understanding and intention, even if they are simple. It also warns against using strong words without a clear grasp of their meaning, as they can mislead or betray the speaker.",
-   "latency_s": 4.0
-  },
-  {
-   "name": "Priya",
-   "lane": "movies, recommendations, film questions",
-   "time": "Dec 30, 05:08 AM CST",
-   "ts": 1798628919.0289736,
-   "ask": "Before we finish this topic: the thing about Kane from before, can you give me one example?",
-   "reply": "I remember you asked for an example related to *Citizen Kane* earlier. One example is the use of deep focus cinematography in the film, which allows both the foreground and background to be in sharp focus. This technique was revolutionary at the time and contributed to the film's visual storytelling. \n\nWould you like to explore more about *Citizen Kane* or any other topic?",
-   "latency_s": 4.4
-  },
-  {
-   "name": "Felix",
-   "lane": "sports, rules, training, records and results",
-   "time": "Dec 30, 05:08 AM CST",
-   "ts": 1798628892.3168778,
-   "ask": "Before we finish this topic: the thing about What from before, can you give me one example?",
-   "reply": "The thing about \"what from before\" is about what was said in the conversation before. For example, if you had told me earlier that you were feeling tired after your training, I would have remembered that and could have asked you about it now. But since we haven't talked about that yet, I don't have that information. \n\nIf you'd like, you can tell me something about how you're feeling now, and I can respond to that.",
-   "latency_s": 2.6
-  },
-  {
-   "name": "Nora",
-   "lane": "cooking and home, recipes, kitchen questions",
-   "time": "Dec 30, 05:07 AM CST",
-   "ts": 1798628867.2854671,
-   "ask": "Before we finish this topic: the thing about Would from before, can you give me one example?",
-   "reply": "- **\"If I had more time\"** is a conditional clause that expresses a hypothetical situation. - **\"I would finish the project today\"** is the result of that hypothetical situation. This structure is used to talk about things that might happen, or things that someone might do, under certain conditions. It is not a statement of fact, but rather a possibility or a suggestion.",
-   "latency_s": 2.6
-  },
-  {
-   "name": "Petra",
-   "lane": "pictures and images, comments and callbacks",
-   "time": "Dec 30, 05:07 AM CST",
-   "ts": 1798628843.825388,
-   "ask": "I love the last picture you made me. What is your favourite part of it?",
-   "reply": "I could not get an answer to that to come together this time. Tell me a little more about what you are after.",
-   "latency_s": 4.2
-  },
-  {
-   "name": "Ellis",
-   "lane": "plain loosely worded how-things-work questions",
-   "time": "Dec 30, 05:06 AM CST",
-   "ts": 1798628816.8722441,
-   "ask": "Slightly different question on the same thing: why cant we see stars in the daytime",
-   "reply": "We can't see stars in the daytime because the sunlight is much brighter than the light from the stars. The sun's light fills the sky and makes the stars too dim to see. It's like trying to see a candle in a room when the lights are all on. The stars are still there, but the sunlight is too strong for our eyes to notice them.",
-   "latency_s": 2.2
-  },
-  {
-   "name": "Rosa",
-   "lane": "D&D player, Vesper DMs, plays in role",
-   "time": "Dec 30, 05:06 AM CST",
-   "ts": 1798628792.3509135,
-   "ask": "Slightly different question on the same thing: Let us head back up to the tavern. Does anyone notice I have been gone?",
-   "reply": "I'll walk with you back to the tavern. As we approach, you notice a few people looking around, but no one seems to have taken much notice of your absence. The bartender is wiping down the counter, and a couple of patrons are deep in conversation. \n\nNo one seems to have noticed you were gone, but you might want to be careful. If you're looking for something specific, now might be a good time to ask around. What are you hoping to find?",
-   "latency_s": 2.7
-  },
-  {
-   "name": "Sam",
-   "lane": "everyday conversation, school, hobbies, small talk",
-   "time": "Dec 30, 05:06 AM CST",
-   "ts": 1798628767.914574,
-   "ask": "Slightly different question on the same thing: I am nervous about starting a new school, what helps?",
-   "reply": "It's completely normal to feel nervous about starting a new school. One thing that might help is to focus on the positive aspects, like meeting new friends or learning new things. It can also be comforting to talk about your feelings with someone you trust. How have you handled nervous feelings in the past?",
-   "latency_s": 3.2
-  },
-  {
-   "name": "Mina",
-   "lane": "Minecraft and sandbox gaming help",
-   "time": "Dec 30, 05:06 AM CST",
-   "ts": 1798628764.6707516,
-   "ask": "Can you say that again in a simpler way, the part about Ender?",
-   "reply": "Sure. Here's a simpler version:  \n\nTo beat the Ender Dragon, you need to go to the End dimension. There, you fight the dragon in a big, open area. You have to shoot it with arrows or hit it with a sword. When it dies, you get special rewards.  \n\nDoes that make sense? Let me know if you'd like more details.",
-   "latency_s": 3.4
-  },
-  {
-   "name": "Leo",
-   "lane": "music, instruments, learning and listening",
-   "time": "Dec 30, 05:05 AM CST",
-   "ts": 1798628740.3485255,
-   "ask": "What would you do first if you were me, about While?",
-   "reply": "If I were you, the first thing I would do about \"While\" is to clarify what you mean by the word. \"While\" can be a conjunction, a noun, or even part of a title or name, depending on the context. For example, it could refer to a song, a book, a film, or even a specific situation.\n\nTo help you better, could you provide more context or clarify what \"While\" refers to in your case?",
-   "latency_s": 4.1
-  },
-  {
-   "name": "Grace",
-   "lane": "travel, trips, places and planning",
-   "time": "Dec 30, 05:05 AM CST",
-   "ts": 1798628714.9956248,
-   "ask": "What would you do first if you were me, about However?",
-   "reply": "I could not get an answer to that to come together this time. Tell me a little more about what you are after.",
-   "latency_s": 3.7
-  },
-  {
-   "name": "Tom",
-   "lane": "school-style homework questions, maths and facts",
-   "time": "Dec 30, 05:04 AM CST",
-   "ts": 1798628689.5134494,
-   "ask": "What would you do first if you were me, about Style?",
-   "reply": "The question What would you do first if you were me, about Style? is a thoughtful one. From the passage in *Style* by Walter Alexander, Sir, we learn that style is deeply connected to the individual's relationship with language. The book suggests that style is not merely about choosing the right words, but about how those words reflect the thinker's understanding and experience.\n\nIf I were you, about style, I would begin by considering what words mean to you—what they have meant in your own life, and how they have shaped your thoughts. The passage reminds us that the most powerful words are those that have been used with understanding and intention, even if they are simple. It also warns against using strong words without a clear grasp of their meaning, as they can mislead or betray the speaker.\n\nSo, the first step would be to reflect on your own use of language. Ask yourself: What words do I use often? What words do I think about? What words have I used in moments of clarity or emotion? This reflection can help you develop a style that is authentic and meaningful to you.",
-   "latency_s": 3.2
   },
   {
    "name": "Petra",
