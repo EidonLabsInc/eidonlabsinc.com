@@ -1,17 +1,125 @@
 {
  "feed": "vesper-live",
  "state": "live",
- "generated_at": "Wed, Dec 30, 2026, 10:45 PM CST",
- "generated_ts": 1798692337.21244,
+ "generated_at": "Wed, Dec 30, 2026, 10:50 PM CST",
+ "generated_ts": 1798692638.123301,
  "run_started": "Sun, Dec 27, 2026, 07:56 AM CST",
  "run_started_ts": 1798379809.418167,
  "run_ends": "Sun, Jan 03, 2027, 07:56 AM CST",
  "run_ends_ts": 1798984609.418167,
- "exchanges_total": 11898,
+ "exchanges_total": 11910,
  "exchanges_shown": 146,
  "final_ts": null,
  "final_time": null,
  "exchanges": [
+  {
+   "name": "Priya",
+   "lane": "movies, recommendations, film questions",
+   "time": "Dec 30, 10:44 PM CST",
+   "ts": 1798692254.9068599,
+   "ask": "How long does it usually take to make an animated film?",
+   "reply": "The time it takes to make an animated film can vary widely depending on the complexity of the project, the size of the team, and the animation style used. However, on average, it can take anywhere from **1 to 3 years** to complete a feature-length animated film. Some films, especially those with intricate animation or large-scale production, can take even longer.\n\nFor example, films like *Coco* or *Frozen* involved extensive planning, storyboarding, animation, and post-production, which contributed to their longer production timelines. Traditional hand-drawn animation tends to be more time-consuming than computer-generated animation, though both require significant effort and resources.\n\nIf you're interested in a specific film or animation style, I can provide more detailed information.",
+   "latency_s": 5.3
+  },
+  {
+   "name": "Felix",
+   "lane": "sports, rules, training, records and results",
+   "time": "Dec 30, 10:43 PM CST",
+   "ts": 1798692228.4710193,
+   "ask": "What should I eat before a morning run?",
+   "reply": "For example, the juice of an orange on arising may be used if relished. Also, cooked pears, stewed or baked apples, prunes, and dates are mild fruits which may be used if they agree. However, it is advised to avoid fats and food cooked in fat, as well as sweets, starchy foods, and highly seasoned foods. Would you like some specific suggestions?",
+   "latency_s": 3.9
+  },
+  {
+   "name": "Nora",
+   "lane": "cooking and home, recipes, kitchen questions",
+   "time": "Dec 30, 10:43 PM CST",
+   "ts": 1798692206.4307673,
+   "ask": "How do I organise a tiny kitchen so cooking is less stressful?",
+   "reply": "A tiny kitchen can be made more manageable and less stressful with some thoughtful organization. Here are a few ideas to help:\n\n1. **Maximize Vertical Space**: Use wall-mounted shelves, hanging racks, or over-the-door organizers to store items like pots, pans, and utensils. This keeps your counters clear and makes things easier to reach.\n\n2. **Use Multi-Functional Tools**: Choose tools that can do more than one job. For example, a food processor can chop, mix, and puree, saving both space and time.\n\n3. **Keep Surfaces Clear**: Try to keep your countertops as clear as possible. This not only makes cooking easier but also makes the space feel more open and less cluttered.\n\n4. **Label and Group Items**: Labeling containers and grouping similar items together (like spices or baking supplies) can help you find what you need quickly and reduce stress.\n\n5. **Plan Your Workflow**: Think about the order in which you typically cook and arrange your tools and ingredients accordingly. This can help streamline your cooking process and make it more efficient.\n\nWould you like to discuss any of these ideas further or have specific challenges you're facing in your tiny kitchen?",
+   "latency_s": 6.8
+  },
+  {
+   "name": "Petra",
+   "lane": "pictures and images, comments and callbacks",
+   "time": "Dec 30, 10:42 PM CST",
+   "ts": 1798692177.6992126,
+   "ask": "Tell me more about the scene in the picture you made earlier.",
+   "reply": "The scene in the picture was a quiet, serene landscape. It depicted a small clearing in a forest, with sunlight filtering gently through the trees. A gentle stream ran through the area, reflecting the greenery and the sky above. The grass was soft and lush, and there were flowers of various colors scattered throughout the space. The overall atmosphere was peaceful, inviting a sense of calm and relaxation.",
+   "latency_s": 3.1
+  },
+  {
+   "name": "Ellis",
+   "lane": "plain loosely worded how-things-work questions",
+   "time": "Dec 30, 10:42 PM CST",
+   "ts": 1798692154.0429633,
+   "ask": "what makes ice float instead of sink",
+   "reply": "Ice floats because of the way water molecules arrange themselves when they freeze. When water cools down and turns into ice, the molecules slow down and form a crystalline structure that is less dense than liquid water. This lower density means that ice is lighter than the same volume of liquid water, causing it to float.\n\nThis is why ice cubes float in a glass of water, and why lakes and oceans freeze from the top down. It's a fascinating example of how the properties of water can create such a unique and useful phenomenon. \n\nIf you're curious about any part of this, I'm happy to explore it further with you.",
+   "latency_s": 4.5
+  },
+  {
+   "name": "Rosa",
+   "lane": "D&D player, Vesper DMs, plays in role",
+   "time": "Dec 30, 10:42 PM CST",
+   "ts": 1798692129.5247002,
+   "ask": "How much gold has Pip earned so far in this adventure?",
+   "reply": "I could not get an answer to that to come together this time. Tell me a little more about what you are after.",
+   "latency_s": 5.0
+  },
+  {
+   "name": "Sam",
+   "lane": "everyday conversation, school, hobbies, small talk",
+   "time": "Dec 30, 10:41 PM CST",
+   "ts": 1798692104.9086428,
+   "ask": "What should I write in a thank-you card to my teacher?",
+   "reply": "Here are some thoughtful ideas you can use in a thank-you card for your teacher:\n\n- **Personalize it:** Start by addressing your teacher by name, and mention something specific they did that made a difference, like a lesson, a kind word, or an encouraging moment.\n- **Express gratitude:** Let them know how much you appreciate their hard work and dedication. Something like, \"Thank you for always being there to help me learn and grow.\"\n- **Share how they impacted you:** You might say, \"Your lessons have inspired me to work harder and believe in myself.\"\n- **Keep it sincere:** Write from the heart, and don't worry about being too formal. Teachers appreciate genuine messages.\n\nWould you like help tailoring it to your teacher's style or a specific memory?",
+   "latency_s": 5.3
+  },
+  {
+   "name": "Jude",
+   "lane": "story-driven gamer, Starfield and Zelda, follow-ups and variant phrasings",
+   "time": "Dec 30, 10:41 PM CST",
+   "ts": 1798692089.3497438,
+   "ask": "In Zelda, how do I upgrade the battery for devices in Tears of the Kingdom?",
+   "reply": "I searched The Legend of Zelda: Breath of the Wild / Tears of the Kingdom's sources and the web just now, and nothing I could read covers that. Which part of The Legend of Zelda: Breath of the Wild / Tears of the Kingdom is it in — a quest, a boss, a build, or something else?",
+   "latency_s": 14.8
+  },
+  {
+   "name": "Mina",
+   "lane": "Minecraft and sandbox gaming help",
+   "time": "Dec 30, 10:40 PM CST",
+   "ts": 1798692056.0381906,
+   "ask": "How do I set up a beacon and what powers should I pick?",
+   "reply": "To set up a beacon in *Minecraft*, you'll need to build a structure called a **beacon pyramid**. The pyramid is made of blocks, and the size of the pyramid determines the number of effects the beacon can provide. The most common pyramids are:\n\n- **1x1x1**: No effects.  \n- **3x3x3**: One effect.  \n- **5x5x5**: Two effects.  \n- **7x7x7**: Three effects.  \n\nOnce the pyramid is built, place the beacon at the top. Then, you can choose from a variety of **powers** (or effects) such as:\n\n- **Speed** – Increases movement speed.  \n- **Jump** – Increases jump height.  \n- **Strength** – Increases attack damage.  \n- **Regeneration** – Heals you over time.  \n- **Resistance** – Increases armor points.  \n- **Haste** – Increases mining speed.  \n\nThe best powers to pick depend on your needs. For example, **Speed** and **Jump** are great for exploration, while **Strength** and **Haste** are useful for combat and mining.\n\nThis information comes from a guide on *Minecraft Wiki*. Would you like to know more about how to build the pyramid or which powers work best for different situations?",
+   "latency_s": 6.5
+  },
+  {
+   "name": "Leo",
+   "lane": "music, instruments, learning and listening",
+   "time": "Dec 30, 10:40 PM CST",
+   "ts": 1798692029.3498642,
+   "ask": "How do I sing in harmony with someone?",
+   "reply": "To sing in harmony, you need to listen carefully to the main melody and then find notes that fit well with it. These notes are usually a certain distance apart—like a third, a fifth, or a sixth. For example, if someone is singing the note C, you might sing E or G, which sound good with C.\n\nIt helps to practice with someone who knows the melody well. You can start by singing the same notes as them, and then slowly add your own notes that match. You can also use tools like a piano or a tuning app to help you find the right notes.\n\nIf you'd like, I can walk you through a simple example or suggest some exercises to help you get started. Would you like that?",
+   "latency_s": 4.8
+  },
+  {
+   "name": "Grace",
+   "lane": "travel, trips, places and planning",
+   "time": "Dec 30, 10:40 PM CST",
+   "ts": 1798692005.0651422,
+   "ask": "How early should I get to the airport for an international flight?",
+   "reply": "For an international flight, it is generally recommended to arrive at the airport at least two to three hours before your scheduled departure time. This allows ample time to check in, go through security screening, and reach your gate, especially during busy travel times or if there are unexpected delays. \n\nIf you're traveling during peak hours or if you're not familiar with the airport, arriving even earlier can help ensure a stress-free experience. Additionally, some airlines may have specific recommendations, so it's a good idea to check with your airline for their suggested arrival time.\n\nWould you like any additional tips for airport travel?",
+   "latency_s": 5.5
+  },
+  {
+   "name": "Tom",
+   "lane": "school-style homework questions, maths and facts",
+   "time": "Dec 30, 10:39 PM CST",
+   "ts": 1798691978.4956293,
+   "ask": "How do I work out the area of a triangle?",
+   "reply": "To use this formula, you need to know the length of the base of the triangle and the height, which is the perpendicular distance from the base to the opposite vertex. If you have specific measurements or a diagram, I can help you work through the calculation.",
+   "latency_s": 3.9
+  },
   {
    "name": "Felix",
    "lane": "sports, rules, training, records and results",
@@ -263,114 +371,6 @@
    "ask": "I like collecting rocks, how do I tell what kind they are?",
    "reply": "You can start by looking at a few simple things to help figure out what kind of rock you have. Here’s how:\n\n1. Others are a mix of colors. 2. **Check the texture** — Is it smooth, rough, or gritty? 3. 4. — You can try scratching it with a fingernail or a coin. If it leaves a mark, it’s softer. If not, it’s harder. 5. **Look for fossils or minerals** — Sometimes rocks have tiny pieces of old plants or animals inside them, or they might have sparkly bits. Would you like to share more about one of your rocks?",
    "latency_s": 5.0
-  },
-  {
-   "name": "Jude",
-   "lane": "story-driven gamer, Starfield and Zelda, follow-ups and variant phrasings",
-   "time": "Dec 30, 10:28 PM CST",
-   "ts": 1798691320.432869,
-   "ask": "What should I do first after the tutorial in Starfield?",
-   "reply": "After the tutorial in *Starfield*, your first step is to follow Supervisor Lin and explore the cave to collect mineral deposits. Then, you'll return to Supervisor Lin and continue with the mission. As you progress, you'll meet Barrett, who will guide you to Constellation. You'll also face some pirate attacks, so stay alert and use cover. Later, you'll travel to Kreet and New Atlantis, where you'll complete the mission by placing the artifact in the Lodge. Would you like a step-by-step guide for any part of this?\n\nSource: One Small Step (starfield.fandom.com).",
-   "latency_s": 8.9
-  },
-  {
-   "name": "Mina",
-   "lane": "Minecraft and sandbox gaming help",
-   "time": "Dec 30, 10:28 PM CST",
-   "ts": 1798691291.1159527,
-   "ask": "What biomes are best for finding emeralds?",
-   "reply": "The best biomes for finding emeralds in *Minecraft* are **Mountain biomes**, particularly **Extreme Hills** and **Extreme Hills Edge**. Emerald ore generates in these biomes at specific elevations, usually around **Y=232**. \n\nThis information comes from a guide on *The Gamer*. Let me know if you'd like help finding emeralds or anything else!",
-   "latency_s": 4.6
-  },
-  {
-   "name": "Leo",
-   "lane": "music, instruments, learning and listening",
-   "time": "Dec 30, 10:27 PM CST",
-   "ts": 1798691267.7866855,
-   "ask": "What is the circle of fifths in simple terms?",
-   "reply": "The circle of fifths is a tool used in music to show how different musical keys are related to each other. It's a visual representation that arranges the 12 major and minor keys in a circle, where each key is a \"fifth\" apart from the next. A \"fifth\" is a musical interval, and in simple terms, it's the distance between the first and fifth notes of a scale.\n\nFor example, starting with the key of C major, the next key in the circle of fifths is G major, then D major, and so on. Each key in the circle shares common notes with the keys next to it, making it easier to understand how to modulate (change keys) in music.\n\nThe circle also helps musicians understand key signatures, chord progressions, and the relationships between different scales. It's a helpful guide for composers, songwriters, and musicians who want to explore different musical ideas.\n\nIf you'd like, I can explain how the circle of fifths works with an example or show you how it looks visually.",
-   "latency_s": 6.3
-  },
-  {
-   "name": "Grace",
-   "lane": "travel, trips, places and planning",
-   "time": "Dec 30, 10:27 PM CST",
-   "ts": 1798691243.263,
-   "ask": "How do I find good street food safely when travelling?",
-   "reply": "If you're looking to enjoy street food while traveling, it's important to prioritize safety to avoid foodborne illnesses. Here are some tips to help you find good and safe street food:\n\n1. **Look for Crowds**: If a food stall has a long line of locals, it's often a good sign that the food is fresh and popular.\n\n2. **Observe Hygiene**: Check if the vendor practices good hygiene, such as wearing gloves, using clean utensils, and keeping the cooking area tidy.\n\n3. **Choose Hot Foods**: Foods that are cooked and served hot are generally safer than those that are left at room temperature.\n\n4. **Avoid Raw or Undercooked Foods**: Raw or undercooked foods, especially meat and seafood, can carry harmful bacteria.\n\n5. **Check for Fresh Ingredients**: Fresh ingredients are a good indicator of quality and safety.\n\n6. **Be Cautious with Dairy and Eggs**: These can spoil quickly and may not be stored properly in hot climates.\n\n7. **Drink Bottled or Canned Beverages**: Avoid tap water and ice made from tap water. Stick to sealed bottles or cans.\n\n8. **Use Common Sense**: If something looks or smells off, it's best to avoid it.\n\nBy following these guidelines, you can enjoy the delicious and diverse street food that many cultures have to offer while minimizing the risk of illness. (Source: Wikipedia)",
-   "latency_s": 6.8
-  },
-  {
-   "name": "Tom",
-   "lane": "school-style homework questions, maths and facts",
-   "time": "Dec 30, 10:26 PM CST",
-   "ts": 1798691216.3197312,
-   "ask": "Can you quiz me on the times tables, hardest ones first?",
-   "reply": "Sure, let's start with the harder ones. I'll ask you a few, and you can answer them. Ready?  \n\n1. What is 7 multiplied by 8?  \n2. What is 6 multiplied by 7?  \n3. What is 9 multiplied by 7?  \n4. What is 8 multiplied by 6?  \n5. What is 7 multiplied by 9?  \n\nTake your time — I'm here to help.",
-   "latency_s": 4.8
-  },
-  {
-   "name": "Priya",
-   "lane": "movies, recommendations, film questions",
-   "time": "Dec 30, 10:26 PM CST",
-   "ts": 1798691191.086242,
-   "ask": "Who composed the music for the classic Disney films?",
-   "reply": "The music for classic Disney films was composed by a number of talented individuals, but one of the most well-known composers associated with Disney is Alan Menken. He has composed music for many of Disney's animated films, including \"The Little Mermaid,\" \"Beauty and the Beast,\" and \"Aladdin.\" However, it's important to note that Disney has worked with many composers over the years, and the specific composer for a film can vary.\n\nIf you're looking for information on a specific film, I can try to provide more details.",
-   "latency_s": 4.6
-  },
-  {
-   "name": "Felix",
-   "lane": "sports, rules, training, records and results",
-   "time": "Dec 30, 10:26 PM CST",
-   "ts": 1798691167.4390726,
-   "ask": "Which country has won the most football World Cups?",
-   "reply": "The country that has won the most football (soccer) World Cups is Brazil. They have won the tournament five times, in 1958, 1962, 1970, 1994, and 2002. This makes Brazil the most successful team in the history of the FIFA World Cup.\n\nThis information is from Wikipedia. Would you like to know more about Brazil's World Cup victories or other teams' performances?",
-   "latency_s": 6.0
-  },
-  {
-   "name": "Nora",
-   "lane": "cooking and home, recipes, kitchen questions",
-   "time": "Dec 30, 10:25 PM CST",
-   "ts": 1798691142.5017624,
-   "ask": "How do I make pancakes fluffy instead of flat?",
-   "reply": "To make fluffy pancakes instead of flat ones, the key is to create a light, airy texture by properly incorporating air into the batter and using the right ingredients. Here are some tips:\n\n1. **Use Leavening Agents**: Baking powder or baking soda helps the pancakes rise by producing carbon dioxide when they react with liquids and heat. Make sure your leavening agents are fresh and active.\n2. **Don't Overmix**: Overmixing the batter can lead to tough, flat pancakes. Mix just until the ingredients are combined, and leave a few lumps in the batter.\n3. **Rest the Batter**: Letting the batter rest for a few minutes before cooking allows the flour to fully hydrate and the leavening agents to start working, which can result in fluffier pancakes.\n4. **Use Room Temperature Eggs**: Eggs at room temperature mix more easily into the batter and help create a lighter texture.\n5. **Cook on the Right Heat**: Cook the pancakes on medium heat to allow them to rise properly without burning.\n\nBy following these steps, you should be able to achieve fluffier pancakes. Let me know if you'd like more details or have any specific questions!",
-   "latency_s": 6.0
-  },
-  {
-   "name": "Ellis",
-   "lane": "plain loosely worded how-things-work questions",
-   "time": "Dec 30, 10:25 PM CST",
-   "ts": 1798691136.4842126,
-   "ask": "Going back to earlier, you said something about Tell. I keep thinking about it. What else should I know?",
-   "reply": "If you would like to say more about it, I am here to listen.",
-   "latency_s": 3.1
-  },
-  {
-   "name": "Rosa",
-   "lane": "D&D player, Vesper DMs, plays in role",
-   "time": "Dec 30, 10:25 PM CST",
-   "ts": 1798691111.249033,
-   "ask": "Going back to earlier, you said something about What. I keep thinking about it. What else should I know?",
-   "reply": "I said, What you find first is the answer to your question. That means whatever you discover first in the mill will give you the clue you need. It is the beginning of the story.",
-   "latency_s": 2.9
-  },
-  {
-   "name": "Sam",
-   "lane": "everyday conversation, school, hobbies, small talk",
-   "time": "Dec 30, 10:24 PM CST",
-   "ts": 1798691089.2989542,
-   "ask": "Going back to earlier, you said something about Fold. I keep thinking about it. What else should I know?",
-   "reply": "You're thinking about it now, so I'll go over it again, step by step, in a way that's easy to follow. 1. **Start with a flat piece of paper** — any size will work, but a rectangle like a sheet of paper from a notebook is best. 2. This makes a crease in the middle. Then unfold it. 3. This makes a point at the top. 4. — where the corners met — down again to the middle crease. This makes the top point even smaller. 5. 6. You can adjust them to be even or slightly angled for better flight. Try it out, and if you need more help, just let me know. I can walk you through it again or even suggest a different design.",
-   "latency_s": 6.0
-  },
-  {
-   "name": "Jude",
-   "lane": "story-driven gamer, Starfield and Zelda, follow-ups and variant phrasings",
-   "time": "Dec 30, 10:24 PM CST",
-   "ts": 1798691062.7891054,
-   "ask": "Going back to earlier, you said something about Tell. I keep thinking about it. What else should I know?",
-   "reply": "I remember you saying that, and I'm glad you're thinking about it. \"Tell\" is a simple word, but it carries a lot of weight. It's about sharing, about giving voice to something that matters to you. When you tell someone something, you're offering them a piece of yourself, and that can be both brave and meaningful.\n\nWhat are you thinking about that you might want to tell someone? I'm here to listen.",
-   "latency_s": 4.4
   },
   {
    "name": "Rosa",
