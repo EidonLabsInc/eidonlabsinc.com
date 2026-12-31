@@ -1,17 +1,125 @@
 {
  "feed": "vesper-live",
  "state": "live",
- "generated_at": "Thu, Dec 31, 2026, 12:35 AM CST",
- "generated_ts": 1798698901.761454,
+ "generated_at": "Thu, Dec 31, 2026, 12:41 AM CST",
+ "generated_ts": 1798699275.530174,
  "run_started": "Sun, Dec 27, 2026, 07:56 AM CST",
  "run_started_ts": 1798379809.418167,
  "run_ends": "Sun, Jan 03, 2027, 07:56 AM CST",
  "run_ends_ts": 1798984609.418167,
- "exchanges_total": 12186,
- "exchanges_shown": 146,
+ "exchanges_total": 12198,
+ "exchanges_shown": 147,
  "final_ts": null,
  "final_time": null,
  "exchanges": [
+  {
+   "name": "Priya",
+   "lane": "movies, recommendations, film questions",
+   "time": "Dec 31, 12:36 AM CST",
+   "ts": 1798699014.3634932,
+   "ask": "What makes a great movie villain?",
+   "reply": "A great movie villain is often defined by their complexity, motivation, and impact on the story. They are not simply evil for the sake of it; instead, they have clear goals and reasons for their actions, which make them more relatable and memorable. A strong presence on screen, combined with a personal connection to the hero, can add depth to their conflict. For example, a villain might have once been a friend or mentor, which can make their actions more emotionally resonant. \n\nThis information comes from the Wikipedia page on \"Villain.\"",
+   "latency_s": 4.8
+  },
+  {
+   "name": "Felix",
+   "lane": "sports, rules, training, records and results",
+   "time": "Dec 31, 12:36 AM CST",
+   "ts": 1798698989.8171566,
+   "ask": "How do I pick the right size football boots?",
+   "reply": "To pick the right size football boots, it's important to get your feet measured properly. Here are some steps to help you:\n\n1. **Measure your feet**: Use a tape measure or a foot measuring tool to get the length and width of your feet. Make sure to measure both feet, as they can be slightly different.\n2. **Check the sizing chart**: Different brands have different sizing, so always check the specific brand's sizing chart.\n3. **Consider the fit**: Football boots should fit snugly but not be too tight. There should be a little room for your toes to move, but not so much that your foot slides around.\n4. **Try them on**: If possible, try the boots on with the socks you plan to wear while playing. Walk around and move your feet to make sure they feel comfortable.\n\nIf you have any specific questions or need further assistance, feel free to ask.",
+   "latency_s": 5.3
+  },
+  {
+   "name": "Nora",
+   "lane": "cooking and home, recipes, kitchen questions",
+   "time": "Dec 31, 12:36 AM CST",
+   "ts": 1798698966.3114593,
+   "ask": "What is an easy homemade pizza dough recipe?",
+   "reply": "Here's a simple homemade pizza dough recipe you can try:\n\n### **Easy Homemade Pizza Dough**\n\n#### **Ingredients:**\n- 2 1/2 cups all-purpose flour\n- 1 teaspoon salt\n- 1 teaspoon sugar\n- 1 packet (about 2 1/4 teaspoons) active dry yeast\n- 1 cup warm water (about 110°F or 45°C)\n- 1 tablespoon olive oil (optional, for a softer dough)\n\n#### **Instructions:**\n1. In a large bowl, mix the flour, salt, and sugar.\n2. Add the yeast and stir to combine.\n3. Gradually add the warm water and olive oil, stirring until a dough forms.\n4. Knead the dough on a floured surface for about 5-7 minutes until it's smooth and elastic.\n5. Place the dough in a lightly oiled bowl, cover it with a cloth, and let it rise in a warm place for about 1 hour, or until it doubles in size.\n6. Once risen, punch down the dough and shape it into a pizza base.\n7. Top with your favorite sauce, cheese, and toppings, then bake at 475°F (245°C) for 10-15 minutes, or until the crust is golden and crispy.\n\nLet me know if you'd like help with the sauce or toppings!",
+   "latency_s": 6.8
+  },
+  {
+   "name": "Petra",
+   "lane": "pictures and images, comments and callbacks",
+   "time": "Dec 31, 12:35 AM CST",
+   "ts": 1798698938.02876,
+   "ask": "Tell me more about the scene in the picture you made earlier.",
+   "reply": "The picture I made earlier was of a robot dog playing in a park. The scene was vibrant and lively, with the robot dog moving smoothly across a grassy field. The sunlight highlighted the metallic surface of the robot dog, giving it a futuristic look. The park was filled with greenery, creating a welcoming and inviting atmosphere. The robot dog had soft, glowing eyes that added to its friendly appearance. Would you like to add any specific details or change anything about the scene?",
+   "latency_s": 3.5
+  },
+  {
+   "name": "Ellis",
+   "lane": "plain loosely worded how-things-work questions",
+   "time": "Dec 31, 12:35 AM CST",
+   "ts": 1798698913.618972,
+   "ask": "how deep is the ocean at the deepest bit",
+   "reply": "The deepest part of the ocean is the Challenger Deep, located in the Mariana Trench in the western Pacific Ocean. The Challenger Deep reaches a depth of about 36,070 feet (10,994 meters) below sea level. This information comes from the Wikipedia page on the Challenger Deep.",
+   "latency_s": 4.1
+  },
+  {
+   "name": "Rosa",
+   "lane": "D&D player, Vesper DMs, plays in role",
+   "time": "Dec 31, 12:34 AM CST",
+   "ts": 1798698887.740998,
+   "ask": "Let me roll initiative if it comes at me. What do I need to roll?",
+   "reply": "I do not have material in front of me that covers that. Tell me a little more about what you mean, and I will dig into it properly.",
+   "latency_s": 3.2
+  },
+  {
+   "name": "Sam",
+   "lane": "everyday conversation, school, hobbies, small talk",
+   "time": "Dec 31, 12:34 AM CST",
+   "ts": 1798698863.7468977,
+   "ask": "How do I get better at drawing hands, they always look weird?",
+   "reply": "I remember you asking this before, and I'm glad you're still working on it. Drawing hands can be tricky because of their complex structure and the way they move. One helpful approach is to start with simple shapes and gradually add details. You can also practice by looking at reference photos or observing your own hands in different positions.\n\nIf you'd like, I can help you find some resources or exercises to improve your hand drawings. What do you think?",
+   "latency_s": 4.2
+  },
+  {
+   "name": "Jude",
+   "lane": "story-driven gamer, Starfield and Zelda, follow-ups and variant phrasings",
+   "time": "Dec 31, 12:34 AM CST",
+   "ts": 1798698851.4667077,
+   "ask": "What is the deal with the Starborn in Starfield, in simple terms?",
+   "reply": "The Starborn in *Starfield* are a mysterious and powerful group of individuals who have been chosen or have discovered a unique connection to the ancient and advanced technology of the galaxy. They are often seen as key figures in the game's story, with abilities and knowledge that set them apart from ordinary players. In simple terms, the Starborn are like heroes with special roles in the game's universe, and their presence can influence the story and your adventures.\n\nWould you like to know more about how the Starborn affect the game's story?",
+   "latency_s": 16.9
+  },
+  {
+   "name": "Mina",
+   "lane": "Minecraft and sandbox gaming help",
+   "time": "Dec 31, 12:33 AM CST",
+   "ts": 1798698814.593806,
+   "ask": "What should I build first in a new survival world?",
+   "reply": "In a new survival world, the first thing you should build is a shelter. A shelter is essential for protection from hostile mobs, weather, and other dangers. Here's a simple guide to building your first shelter:\n\n1. **Look for a Spot**: Find a spot that is elevated or near a natural shelter, such as a cave or a hill.\n2. **Gather Materials**: Collect wood, stone, or other materials to build your shelter.\n3. **Build the Walls**: Use the materials to build the walls of your shelter.\n4. **Add a Roof**: Cover the top of your shelter to protect it from rain and mobs.\n5. **Add a Door**: Make sure to add a door to your shelter for entry and exit.\n\nWould you like to know more about building a shelter or other survival tips?",
+   "latency_s": 5.1
+  },
+  {
+   "name": "Leo",
+   "lane": "music, instruments, learning and listening",
+   "time": "Dec 31, 12:33 AM CST",
+   "ts": 1798698787.3745131,
+   "ask": "What is the difference between a major and a minor chord, in sound?",
+   "reply": "A major chord sounds bright and happy, while a minor chord sounds darker and sadder. This difference comes from the way the notes in the chord are spaced. A major chord has a major third interval, which gives it that uplifting sound, while a minor chord has a minor third, which gives it a more somber tone. Would you like to hear an example of each?",
+   "latency_s": 2.9
+  },
+  {
+   "name": "Grace",
+   "lane": "travel, trips, places and planning",
+   "time": "Dec 31, 12:32 AM CST",
+   "ts": 1798698764.4028227,
+   "ask": "How do travel adapters work, do I need one for Japan?",
+   "reply": "You asked about travel adapters and whether you need one for Japan. I will answer based on the information in my library. Travel adapters are devices that allow you to use electrical appliances from other countries in different countries. They change the shape of the plug to fit the sockets in the country you are visiting. If your devices have plugs that do not fit these types, you will need a travel adapter. Whether you need a travel adapter for Japan depends on the type of plugs your devices have. If your devices have Type A or Type B plugs, you do not need an adapter. If your devices have a different type of plug, you will need a travel adapter. If you would like, I can help you find more information about travel adapters or what to bring for your trip.",
+   "latency_s": 4.9
+  },
+  {
+   "name": "Tom",
+   "lane": "school-style homework questions, maths and facts",
+   "time": "Dec 31, 12:32 AM CST",
+   "ts": 1798698739.27298,
+   "ask": "What is the longest river in the world and how long is it?",
+   "reply": "The longest river in the world is the Nile River, which is approximately 6,650 kilometers (4,130 miles) long. It flows through northeastern Africa, passing through countries such as Egypt, Sudan, and Uganda. The Nile is historically significant and has played a crucial role in the development of ancient civilizations in the region. \n\nThis information is based on the Wikipedia page titled \"List of river systems by length.\"",
+   "latency_s": 4.8
+  },
   {
    "name": "Felix",
    "lane": "sports, rules, training, records and results",
@@ -265,96 +373,6 @@
    "latency_s": 5.3
   },
   {
-   "name": "Jude",
-   "lane": "story-driven gamer, Starfield and Zelda, follow-ups and variant phrasings",
-   "time": "Dec 31, 12:21 AM CST",
-   "ts": 1798698093.2326362,
-   "ask": "How do I make money fast in Starfield that is not just looting?",
-   "reply": "In *Starfield*, there are several ways to make money fast besides just looting. Here are some effective methods: He pays more than regular traders. - You can try pickpocketing or hacking ATMs, but be careful with contraband, as it can lead to trouble with the law.",
-   "latency_s": 19.6
-  },
-  {
-   "name": "Mina",
-   "lane": "Minecraft and sandbox gaming help",
-   "time": "Dec 31, 12:20 AM CST",
-   "ts": 1798698054.9334702,
-   "ask": "How do I get mending on my gear?",
-   "reply": "To get mending on your gear, the process depends on whether you're referring to real-world clothing repair or the Minecraft game. Here's a breakdown of both:\n\n### For Real-World Clothing Mending:\n1. **Prepare Your Supplies**: Gather a needle, thread, and any additional materials like patches or fabric.\n2. **Identify the Damage**: Determine what needs repair—whether it's a torn seam, a broken zipper, or a hole in the fabric.\n3. **Patch or Sew**: Depending on the damage, you can either sew the item back together or use a patch to cover the area.\n4. **Finish the Repair**: Trim any excess thread or fabric and ensure the repair is secure.\n\n### For Minecraft:\n1. **Trade with a Villager**: One of the most reliable ways to get a mending book is by trading with a librarian villager. They can offer enchanted books, and sometimes they will have a mending book.\n2. **Use an Enchanting Table**: If you have an enchanting table, you can enchant your gear with the mending enchantment. This requires experience levels and lapis lazuli.\n3. **Find a Mending Book**: You can also find a mending book in treasure chests, such as those in dungeons, temples, or shipwrecks.\n\nIf you're referring to a different context or game, feel free to clarify, and I can provide more specific guidance.",
-   "latency_s": 6.3
-  },
-  {
-   "name": "Leo",
-   "lane": "music, instruments, learning and listening",
-   "time": "Dec 31, 12:20 AM CST",
-   "ts": 1798698028.0567937,
-   "ask": "What makes vinyl records sound different from streaming?",
-   "reply": "When played on a turntable, a needle moves across the grooves on the record, and the vibrations from those grooves are turned into sound. This process is **analog**, meaning the sound is a continuous wave that closely matches the original recording. , on the other hand, is **digital**. These files are often compressed to save space, which can reduce the amount of detail in the sound. Would you like to know more about how the sound is affected by the format?",
-   "latency_s": 4.4
-  },
-  {
-   "name": "Grace",
-   "lane": "travel, trips, places and planning",
-   "time": "Dec 31, 12:20 AM CST",
-   "ts": 1798698006.6070657,
-   "ask": "How do I plan a trip to see cherry blossom in Japan?",
-   "reply": "2. 3. 4. Follow reliable sources for the *sakura forecast* to know when the blossoms will be at their peak in the areas you plan to visit. 5. 6. Bring warm clothing, as it can still be chilly in the evenings, and comfortable shoes for walking. Would you like help with a specific itinerary or more details about a particular location?",
-   "latency_s": 8.0
-  },
-  {
-   "name": "Tom",
-   "lane": "school-style homework questions, maths and facts",
-   "time": "Dec 31, 12:19 AM CST",
-   "ts": 1798697976.6467838,
-   "ask": "What is the difference between an acid and an alkali?",
-   "reply": "An acid is a substance that can donate a proton  and often tastes sour. Examples include lemon juice and vinegar.\n\nAn alkali (or base) is a substance that can accept a proton and often feels slippery. Examples include baking soda and soap.\n\nAcids and alkalis can neutralize each other when they react.",
-   "latency_s": 3.0
-  },
-  {
-   "name": "Priya",
-   "lane": "movies, recommendations, film questions",
-   "time": "Dec 31, 12:19 AM CST",
-   "ts": 1798697951.8483791,
-   "ask": "What was the first film with sound like?",
-   "reply": "It was a groundbreaking movie because it included both spoken dialogue and musical numbers, though it was not entirely spoken. This made it the first feature-length motion picture with synchronized dialogue, marking the beginning of the \"talkies\" era in cinema.",
-   "latency_s": 3.2
-  },
-  {
-   "name": "Felix",
-   "lane": "sports, rules, training, records and results",
-   "time": "Dec 31, 12:18 AM CST",
-   "ts": 1798697929.3304198,
-   "ask": "How do home and away legs work in European football ties?",
-   "reply": "In European football, a \"home and away legs\" system is used in knockout tournaments, where two teams play each other twice — once at each team's home stadium. Here's how it works:\n\n- **First Leg**: One team hosts the match at their home stadium. This is called the \"home leg.\"\n- **Second Leg**: The teams switch places, and the second match is played at the other team's home stadium. This is called the \"away leg.\"\n\nAfter both matches, the team with the most total goals (called the \"aggregate score\") advances to the next round. If the teams are tied on aggregate, extra time or a penalty shootout may be used to decide the winner, depending on the tournament rules.\n\nFor example, if Team A wins the first leg 2-1 at home and Team B wins the second leg 1-0 away, the total score is 3-2 in favor of Team A, and they advance.\n\nThis system gives both teams a chance to play in front of their own fans and adds excitement to the competition.",
-   "latency_s": 5.7
-  },
-  {
-   "name": "Nora",
-   "lane": "cooking and home, recipes, kitchen questions",
-   "time": "Dec 31, 12:18 AM CST",
-   "ts": 1798697904.6222,
-   "ask": "My tomatoes from the garden are endless, what do I do with them all?",
-   "reply": "If your tomatoes are endless, there are many ways to enjoy them. You could make a simple tomato sauce to use with pasta, or you could can them for later use. You could also make tomato soup, or use them in salads, sandwiches, or even as a base for stews. If you're looking for something quick, you could make a fresh tomato salad with some olive oil, salt, and herbs.\n\nWould you like a recipe for any of these ideas?",
-   "latency_s": 6.0
-  },
-  {
-   "name": "Ellis",
-   "lane": "plain loosely worded how-things-work questions",
-   "time": "Dec 31, 12:18 AM CST",
-   "ts": 1798697898.6333013,
-   "ask": "Going back to earlier, you said something about Moon. I keep thinking about it. What else should I know?",
-   "reply": "The Moon has always been a source of wonder and mystery. It's the only natural satellite of Earth, and its presence has influenced life on our planet in many ways. For example, the Moon's gravity causes the tides in Earth's oceans. It also stabilizes Earth's axial tilt, which helps maintain a relatively stable climate over long periods.\n\nThe Moon doesn't produce its own light; instead, it reflects the light of the Sun. This is why we see it shine in the night sky. The different phases of the Moon—like the full moon, new moon, and crescent moon—are simply the result of how much of the Sun-lit part of the Moon we can see from Earth at any given time.\n\nThere's also the far side of the Moon, which we can't see from Earth because the Moon is tidally locked to our planet. This means the same side of the Moon always faces Earth. The far side was first seen by the Soviet Luna 3 probe in 1959, and later explored in more detail by missions like NASA's Lunar Reconnaissance Orbiter.\n\nIf you'd like, I can share more about the Moon's history, its surface features, or even its role in human exploration. What would you like to know next?",
-   "latency_s": 9.3
-  },
-  {
-   "name": "Rosa",
-   "lane": "D&D player, Vesper DMs, plays in role",
-   "time": "Dec 31, 12:17 AM CST",
-   "ts": 1798697869.694462,
-   "ask": "Going back to earlier, you said something about Tell. I keep thinking about it. What else should I know?",
-   "reply": "I do not have material in front of me that covers that. Tell me a little more about what you mean, and I will dig into it properly.",
-   "latency_s": 5.4
-  },
-  {
    "name": "Sam",
    "lane": "everyday conversation, school, hobbies, small talk",
    "time": "Dec 31, 12:17 AM CST",
@@ -363,15 +381,6 @@
    "reply": "Here is your picture of a seaside town with boats in the harbour. Would you like me to change anything about it?",
    "latency_s": 8.8,
    "image": "feed-media/4b8441a9c06c.jpg"
-  },
-  {
-   "name": "Jude",
-   "lane": "story-driven gamer, Starfield and Zelda, follow-ups and variant phrasings",
-   "time": "Dec 31, 12:17 AM CST",
-   "ts": 1798697820.8683395,
-   "ask": "Going back to earlier, you said something about Combat. I keep thinking about it. What else should I know?",
-   "reply": "Combat in Starfield is a core aspect of the game, offering a range of mechanics and strategies to suit different playstyles. Whether you prefer direct confrontation, ranged attacks, or using the environment to your advantage, there's a way to tailor your combat experience.\n\nCombat involves managing your weapons, ammunition, and abilities effectively. As you progress, you'll unlock new weapons and upgrades that can significantly impact your effectiveness in battle. It's also important to understand enemy types and their weaknesses, as this can make encounters easier and more efficient.\n\nWould you like to know more about specific combat strategies or weapon types?",
-   "latency_s": 6.5
   },
   {
    "name": "Rosa",
