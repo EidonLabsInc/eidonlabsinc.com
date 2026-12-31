@@ -1,17 +1,125 @@
 {
  "feed": "vesper-live",
  "state": "live",
- "generated_at": "Thu, Dec 31, 2026, 12:28 PM CST",
- "generated_ts": 1798741708.486163,
+ "generated_at": "Thu, Dec 31, 2026, 12:34 PM CST",
+ "generated_ts": 1798742057.390227,
  "run_started": "Sun, Dec 27, 2026, 07:56 AM CST",
  "run_started_ts": 1798379809.418167,
  "run_ends": "Sun, Jan 03, 2027, 07:56 AM CST",
  "run_ends_ts": 1798984609.418167,
- "exchanges_total": 14010,
+ "exchanges_total": 14022,
  "exchanges_shown": 167,
  "final_ts": null,
  "final_time": null,
  "exchanges": [
+  {
+   "name": "Ellis",
+   "lane": "plain loosely worded how-things-work questions",
+   "time": "Dec 31, 12:30 PM CST",
+   "ts": 1798741852.5274482,
+   "ask": "can you make a picture of a volcano erupting so i can see what it looks like",
+   "reply": "Here is your picture of a volcano erupting so i can see what it looks like. Would you like me to change anything about it?",
+   "latency_s": 10.4
+  },
+  {
+   "name": "Rosa",
+   "lane": "D&D player, Vesper DMs, plays in role",
+   "time": "Dec 31, 12:30 PM CST",
+   "ts": 1798741820.583301,
+   "ask": "Going back to earlier, you said something about keys. I keep thinking about it. What else should I know?",
+   "reply": "The key you found is special. It does not fit the locks you know, but it may open something you have not seen yet. Some keys are meant for doors that are not always visible, or for places that are not always there. You may not know where it leads, but it is meant for you.",
+   "latency_s": 3.5
+  },
+  {
+   "name": "Sam",
+   "lane": "everyday conversation, school, hobbies, small talk",
+   "time": "Dec 31, 12:29 PM CST",
+   "ts": 1798741795.857269,
+   "ask": "Going back to earlier, you said something about Over. I keep thinking about it. What else should I know?",
+   "reply": "I said, Over time, the money will add up. \n\nWhat that means is: if you save a little bit every day or every week, and you keep doing it, the money you save will grow. It might not seem like much at first, but after a while, it adds up to something bigger. \n\nThat is the main idea. There is not much more to it. It is simple: save a little, often, and you will have more later.",
+   "latency_s": 3.8
+  },
+  {
+   "name": "Jude",
+   "lane": "story-driven gamer, Starfield and Zelda, follow-ups and variant phrasings",
+   "time": "Dec 31, 12:29 PM CST",
+   "ts": 1798741771.1800718,
+   "ask": "Going back to earlier, you said something about Would. I keep thinking about it. What else should I know?",
+   "reply": "I'm here to help, and I'm glad you're thinking about it. If there's anything specific you'd like to know or need help with, just let me know. I'm here to support you. What would you like to explore next?",
+   "latency_s": 4.1
+  },
+  {
+   "name": "Mina",
+   "lane": "Minecraft and sandbox gaming help",
+   "time": "Dec 31, 12:29 PM CST",
+   "ts": 1798741745.3494651,
+   "ask": "Going back to earlier, you said something about sorry. I keep thinking about it. What else should I know?",
+   "reply": "I said \"I am sorry\" because I could not find the answer you were looking for. That is all. If there is something else you would like to know, I am here to help.",
+   "latency_s": 3.3
+  },
+  {
+   "name": "Leo",
+   "lane": "music, instruments, learning and listening",
+   "time": "Dec 31, 12:28 PM CST",
+   "ts": 1798741727.280884,
+   "ask": "Let me ask that a different way: Who was Beethoven and why is he so famous?",
+   "reply": "Beethoven was a German composer and pianist who lived from 1770 to 1827. He is widely regarded as one of the most important and influential figures in the history of Western classical music. Beethoven's work bridged the Classical and Romantic periods, and his compositions are known for their emotional depth, structural innovation, and expressive power.\n\nBeethoven is famous for several reasons. First, his music broke many of the traditional rules of composition, introducing new forms and ideas that expanded the possibilities of classical music. His works, such as the \"Symphony No. 5,\" \"Symphony No. 9,\" and \"Moonlight Sonata,\" are among the most recognized and performed pieces in the classical repertoire.\n\nSecond, Beethoven's personal story adds to his fame. He began to lose his hearing in his late 20s and eventually became completely deaf, yet he continued to compose some of his most celebrated works during this time. This perseverance and dedication to his art have made him a symbol of resilience and creativity.\n\nFinally, Beethoven's influence on music and culture is immense. His compositions have inspired countless musicians and composers, and his legacy continues to shape the world of classical music today.\n\nIf you'd like, I can share more about specific pieces or his life story.",
+   "latency_s": 10.2
+  },
+  {
+   "name": "Grace",
+   "lane": "travel, trips, places and planning",
+   "time": "Dec 31, 12:28 PM CST",
+   "ts": 1798741699.9453387,
+   "ask": "Let me ask that a different way: What is a good budget for two weeks backpacking in Thailand?",
+   "reply": "A good budget for two weeks backpacking in Thailand can vary depending on your travel style, but a general estimate is between 10,000 to 15,000 Thai Baht (approximately 250 to 375 US Dollars) per week. This covers accommodation, food, transportation, and activities. If you're looking for more specific information, I can help you find guides or resources. Would you like me to look up some current guides or tips for backpacking in Thailand?",
+   "latency_s": 7.9
+  },
+  {
+   "name": "Tom",
+   "lane": "school-style homework questions, maths and facts",
+   "time": "Dec 31, 12:27 PM CST",
+   "ts": 1798741673.7330778,
+   "ask": "Let me ask that a different way: What is the water cycle and how do I draw it for homework?",
+   "reply": "The water cycle is the process by which water moves through the environment. It involves several steps: evaporation (water turning into vapor from the surface of oceans, lakes, and rivers), condensation (vapor cooling and forming clouds), precipitation (rain, snow, or other forms of water falling from the clouds), and collection (water gathering in bodies of water or soaking into the ground).\n\nTo draw it for homework, you can start by sketching the sun above a body of water, like a lake or ocean. Draw arrows showing water evaporating into the air, forming clouds through condensation. Then, show precipitation falling from the clouds, and finally, draw the water collecting back into the body of water or flowing into it. You can add labels to each part to make it clear.\n\nWould you like to try drawing it together, or is there anything else you'd like to know?",
+   "latency_s": 6.7
+  },
+  {
+   "name": "Priya",
+   "lane": "movies, recommendations, film questions",
+   "time": "Dec 31, 12:27 PM CST",
+   "ts": 1798741648.1096363,
+   "ask": "Let me ask that a different way: What is the highest grossing film of all time?",
+   "reply": "From my study of it, the highest-grossing film of all time (unadjusted worldwide gross) is *Avengers: Endgame* (2019), with about $2.94 billion worldwide, ahead of *Avatar* (2009) at about $2.92 billion.",
+   "latency_s": 6.0
+  },
+  {
+   "name": "Felix",
+   "lane": "sports, rules, training, records and results",
+   "time": "Dec 31, 12:27 PM CST",
+   "ts": 1798741629.8388624,
+   "ask": "Let me ask that a different way: How do swimmers train for the 100 metre freestyle?",
+   "reply": "The 100-meter freestyle is a sprint event that requires a combination of speed, technique, and endurance. Swimmers who train for this event typically focus on a variety of drills and exercises to improve their performance. Here's a general overview of how swimmers train for the 100-meter freestyle:\n\n1. **Technique Drills**: Swimmers spend a significant amount of time perfecting their stroke technique. This includes drills that focus on body position, arm movement, and breathing. These drills help swimmers become more efficient in the water.\n\n2. **Speed Work**: Since the 100-meter freestyle is a sprint, swimmers incorporate speed work into their training. This includes short, high-intensity swims that help build speed and power. Swimmers may also do interval training, where they swim a set distance at a high intensity, followed by a rest period.\n\n3. **Endurance Training**: While the 100-meter freestyle is a short event, swimmers also need to build endurance to maintain their speed throughout the race. This involves longer, steady-paced swims that help improve overall stamina.\n\n4. **Strength Training**: Swimmers often engage in strength training to build the muscle needed for powerful strokes. This can include weightlifting, resistance training, and core exercises.\n\n5. **Race Simulation**: Swimmers practice race simulations to get a feel for the pace and strategy of a real race. This helps them develop a race plan and build confidence in their ability to perform under pressure.\n\n6. **Recovery**: Recovery is an essential part of training. Swimmers need to rest and recover between intense training sessions to avoid injury and maintain peak performance.\n\nFor more detailed information, you can refer to the Wikipedia page on competitive swimming, which provides a comprehensive overview of training methods and techniques used by swimmers.",
+   "latency_s": 12.8
+  },
+  {
+   "name": "Nora",
+   "lane": "cooking and home, recipes, kitchen questions",
+   "time": "Dec 31, 12:26 PM CST",
+   "ts": 1798741598.013883,
+   "ask": "Let me ask that a different way: What is the difference between baking soda and baking powder?",
+   "reply": "is a base. It needs an acid  to activate and produce carbon dioxide gas, which helps the dough or batter rise. It can work on its own because it already has the acid needed to activate. In short:   Would you like examples of when to use each?",
+   "latency_s": 5.9
+  },
+  {
+   "name": "Petra",
+   "lane": "pictures and images, comments and callbacks",
+   "time": "Dec 31, 12:26 PM CST",
+   "ts": 1798741571.6803122,
+   "ask": "Can you describe the picture you made me just now, in your own words?",
+   "reply": "I could not get an answer to that to come together this time. Tell me a little more about what you are after.",
+   "latency_s": 4.6
+  },
   {
    "name": "Rosa",
    "lane": "D&D player, Vesper DMs, plays in role",
@@ -263,114 +371,6 @@
    "ask": "Before we finish this topic: the thing about Could from before, can you give me one example?",
    "reply": "I'm not sure what you mean by \"the thing about Could from before.\" Could you please clarify or provide more context so I can help you better?",
    "latency_s": 5.2
-  },
-  {
-   "name": "Tom",
-   "lane": "school-style homework questions, maths and facts",
-   "time": "Dec 31, 12:14 PM CST",
-   "ts": 1798740894.3515995,
-   "ask": "Before we finish this topic: the thing about Understanding from before, can you give me one example?",
-   "reply": "Yes. Let's say you told me, I've been feeling down lately, and I don't know why. A response that names the thing you said and asks something only you can answer would be: It's been a while since you've felt this way—how long has it been, and have you noticed anything that makes it better or worse? This response acknowledges your feeling and invites you to share more about your experience.",
-   "latency_s": 4.5
-  },
-  {
-   "name": "Priya",
-   "lane": "movies, recommendations, film questions",
-   "time": "Dec 31, 12:14 PM CST",
-   "ts": 1798740869.287574,
-   "ask": "Before we finish this topic: the thing about Once from before, can you give me one example?",
-   "reply": "Here is an example:\n\nNot without regret, Mr. Stocmar. But remember, what would life be if passed upon a tightrope, always poising, always balancing, never a moment without the dread of a fall, never a second without the consciousness that the slightest divergence might be death!\n\nThis passage speaks to the weight of past experiences and the tension of living with the awareness of potential loss or failure. It is one of the passages from the book that informs my understanding of the past and how it shapes our present.",
-   "latency_s": 4.4
-  },
-  {
-   "name": "Felix",
-   "lane": "sports, rules, training, records and results",
-   "time": "Dec 31, 12:14 PM CST",
-   "ts": 1798740846.698421,
-   "ask": "Before we finish this topic: the thing about October from before, can you give me one example?",
-   "reply": "One example of how October can feel is the way the air begins to cool, and the days grow shorter. It's a time when the world seems to slow down a little, and there's a quiet sense of transition. You might notice the leaves changing color, the scent of autumn in the air, or the way the light feels different as the sun sets earlier. It's a month that often brings a mix of nostalgia and anticipation—like the world is preparing for something new, even if it's not yet clear what that might be.",
-   "latency_s": 6.8
-  },
-  {
-   "name": "Nora",
-   "lane": "cooking and home, recipes, kitchen questions",
-   "time": "Dec 31, 12:13 PM CST",
-   "ts": 1798740818.612582,
-   "ask": "Before we finish this topic: the thing about Could from before, can you give me one example?",
-   "reply": "The thing about \"Could\" from before was about how it can express possibility, permission, or ability. Here is one example:\n\n**\"Could\" as possibility:**  \n*It could rain tomorrow, so you might want to bring an umbrella.*  \nThis means there is a chance it will rain, but it is not certain.\n\nLet me know if you'd like more examples or if there's anything else you'd like to explore.",
-   "latency_s": 3.7
-  },
-  {
-   "name": "Petra",
-   "lane": "pictures and images, comments and callbacks",
-   "time": "Dec 31, 12:13 PM CST",
-   "ts": 1798740794.5069144,
-   "ask": "I love the last picture you made me. What is your favourite part of it?",
-   "reply": "I could not get an answer to that to come together this time. Tell me a little more about what you are after.",
-   "latency_s": 4.6
-  },
-  {
-   "name": "Ellis",
-   "lane": "plain loosely worded how-things-work questions",
-   "time": "Dec 31, 12:12 PM CST",
-   "ts": 1798740768.5848236,
-   "ask": "Slightly different question on the same thing: why do we dream when we sleep",
-   "reply": "We dream when we sleep because our brain is active during certain stages of sleep, especially during a phase called REM  sleep. During this time, the brain processes information, emotions, and experiences from the day. Dreams are like the brain's way of making sense of these things, though they often appear strange or confusing.",
-   "latency_s": 3.7
-  },
-  {
-   "name": "Rosa",
-   "lane": "D&D player, Vesper DMs, plays in role",
-   "time": "Dec 31, 12:12 PM CST",
-   "ts": 1798740743.214615,
-   "ask": "Slightly different question on the same thing: I hear something upstairs. I draw my dagger and climb slowly.",
-   "reply": "The steps are quiet, but not silent. Each one you take is measured, each breath held just a moment longer. The air is still, and the house seems to hold its own breath with you. What do you see when you reach the top?",
-   "latency_s": 3.3
-  },
-  {
-   "name": "Sam",
-   "lane": "everyday conversation, school, hobbies, small talk",
-   "time": "Dec 31, 12:12 PM CST",
-   "ts": 1798740720.0737789,
-   "ask": "Slightly different question on the same thing: What is the best way to save pocket money for something big?",
-   "reply": "The best way to save pocket money for something big is to start by setting a clear goal. Know exactly what you're saving for and how much it will cost. This helps you stay motivated.\n\nNext, create a budget. Track your income and expenses to see where your money is going. Cut back on unnecessary spending, like buying extra snacks or impulse purchases.\n\nYou can also set up a separate savings account for your goal. This keeps your savings separate from your regular spending and makes it easier to stick to your plan.\n\nFinally, save consistently. Even small amounts added regularly can add up over time. For example, saving $10 a week for a year is $520—enough for many small to medium-sized goals.\n\nWould you like to talk about a specific goal you're saving for? I'm here to help.",
-   "latency_s": 5.2
-  },
-  {
-   "name": "Mina",
-   "lane": "Minecraft and sandbox gaming help",
-   "time": "Dec 31, 12:11 PM CST",
-   "ts": 1798740714.9044063,
-   "ask": "Can you say that again in a simpler way, the part about This?",
-   "reply": "This means that the information about castle walls comes from general historical knowledge, not from the book I am using.",
-   "latency_s": 2.7
-  },
-  {
-   "name": "Leo",
-   "lane": "music, instruments, learning and listening",
-   "time": "Dec 31, 12:11 PM CST",
-   "ts": 1798740691.633467,
-   "ask": "What would you do first if you were me, about Additionally?",
-   "reply": "I'm not sure what you mean by \"Additionally.\" Could you clarify or provide more context about what you're asking? That way, I can help you better.",
-   "latency_s": 4.4
-  },
-  {
-   "name": "Grace",
-   "lane": "travel, trips, places and planning",
-   "time": "Dec 31, 12:11 PM CST",
-   "ts": 1798740666.9499013,
-   "ask": "What would you do first if you were me, about Would?",
-   "reply": "What you're asking about is a bit unclear. Could you clarify what you mean by \"about Would\"? If you're referring to a specific situation, a book, or a concept, I'd be happy to help if you can provide more details.",
-   "latency_s": 4.7
-  },
-  {
-   "name": "Tom",
-   "lane": "school-style homework questions, maths and facts",
-   "time": "Dec 31, 12:10 PM CST",
-   "ts": 1798740642.2282119,
-   "ask": "What would you do first if you were me, about What?",
-   "reply": "If I were you and considering \"What,\" the first thing I would do is think about what \"What\" means in your situation. It could be a question, a mystery, or something you're curious about. Understanding what you're trying to explore or learn is the first step. What is \"What\" in your case, and what would you like to discover?",
-   "latency_s": 5.0
   },
   {
    "name": "Jude",
