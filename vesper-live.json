@@ -1,17 +1,125 @@
 {
  "feed": "vesper-live",
  "state": "live",
- "generated_at": "Fri, Jan 01, 2027, 11:15 AM CST",
- "generated_ts": 1798823743.740811,
+ "generated_at": "Fri, Jan 01, 2027, 11:20 AM CST",
+ "generated_ts": 1798824036.821341,
  "run_started": "Sun, Dec 27, 2026, 07:56 AM CST",
  "run_started_ts": 1798379809.418167,
  "run_ends": "Sun, Jan 03, 2027, 07:56 AM CST",
  "run_ends_ts": 1798984609.418167,
- "exchanges_total": 17370,
- "exchanges_shown": 193,
+ "exchanges_total": 17382,
+ "exchanges_shown": 194,
  "final_ts": null,
  "final_time": null,
  "exchanges": [
+  {
+   "name": "Priya",
+   "lane": "movies, recommendations, film questions",
+   "time": "Jan 01, 11:13 AM CST",
+   "ts": 1798823620.6002033,
+   "ask": "What makes a great movie villain?",
+   "reply": "A great movie villain is often defined by their complexity, motivation, and impact on the story. They are not simply evil for the sake of it; instead, they have clear goals and reasons for their actions, which make them more relatable and memorable. A strong presence on screen, combined with a personal connection to the hero, can add depth to their conflict. For example, a villain might have once been a friend or mentor, making their actions more emotionally charged. (Source: Backstage)",
+   "latency_s": 4.0
+  },
+  {
+   "name": "Felix",
+   "lane": "sports, rules, training, records and results",
+   "time": "Jan 01, 11:13 AM CST",
+   "ts": 1798823595.3172529,
+   "ask": "How do I pick the right size football boots?",
+   "reply": "To pick the right size football boots, start by measuring your feet. Here's a simple guide:\n\n1. **Measure Your Feet**: Stand on a flat surface and measure the length from your heel to the end of your longest toe. Do this for both feet, as they might be slightly different.\n\n2. **Check the Brand's Sizing Chart**: Different brands can fit differently. For example, Nike and Puma often run narrower, while Adidas tends to be more true to size. Always check the specific brand's sizing chart.\n\n3. **Consider the Fit**: You should have about a thumb's width of space between your toes and the end of the boot. This allows for movement and prevents discomfort.\n\n4. **Try Them On**: If possible, try the boots on to ensure they fit comfortably. Make sure there's no pressure on your toes or heels.\n\nFor more detailed information, you can refer to the SportsDirect guide on how to pick your first pair of football boots. Would you like more details on any of these steps?",
+   "latency_s": 3.8
+  },
+  {
+   "name": "Nora",
+   "lane": "cooking and home, recipes, kitchen questions",
+   "time": "Jan 01, 11:12 AM CST",
+   "ts": 1798823570.8184395,
+   "ask": "What is an easy homemade pizza dough recipe?",
+   "reply": "Here's a simple homemade pizza dough recipe you can try:\n\n### **Easy Homemade Pizza Dough**\n#### **Ingredients:**\n- 2 ½ cups all-purpose flour\n- 1 teaspoon salt\n- 1 teaspoon sugar\n- 1 packet (about 2 ¼ teaspoons) active dry yeast\n- 1 cup warm water (about 110°F or 45°C)\n- 2 tablespoons olive oil\n\n#### **Instructions:**\n1. In a large mixing bowl, combine the flour, salt, sugar, and yeast.\n2. Add the warm water and olive oil, and mix until a dough forms.\n3. Knead the dough on a floured surface for about 5–7 minutes until it becomes smooth and elastic.\n4. Place the dough in a greased bowl, cover it, and let it rise in a warm place for about 1 hour, or until it doubles in size.\n5. Once risen, punch down the dough and shape it into a pizza crust.\n6. Top with your favorite sauce, cheese, and toppings, then bake at 475°F (245°C) for 10–15 minutes, or until the crust is golden and crispy.\n\nThis recipe comes from *The Taylor House* and is a great starting point for homemade pizza. Would you like to try this recipe or need any adjustments?",
+   "latency_s": 4.3
+  },
+  {
+   "name": "Petra",
+   "lane": "pictures and images, comments and callbacks",
+   "time": "Jan 01, 11:12 AM CST",
+   "ts": 1798823543.5024264,
+   "ask": "Tell me more about the scene in the picture you made earlier.",
+   "reply": "The scene in the picture is a quiet, peaceful moment in a small, cozy cottage nestled in a snowy landscape. The cottage has a thatched roof and wooden walls, giving it a rustic and charming appearance. A small chimney on the roof emits a gentle stream of smoke, indicating that there is warmth and life inside the cottage. The windows are small and round, with curtains that flutter slightly in the breeze. The overall mood of the scene is one of comfort and tranquility, inviting the viewer to imagine the warmth and safety of the cottage on a cold winter day. Would you like to add any other details or make changes to this description?",
+   "latency_s": 1.9
+  },
+  {
+   "name": "Ellis",
+   "lane": "plain loosely worded how-things-work questions",
+   "time": "Jan 01, 11:12 AM CST",
+   "ts": 1798823520.1113222,
+   "ask": "how deep is the ocean at the deepest bit",
+   "reply": "The deepest part of the ocean is the Challenger Deep, located in the Mariana Trench in the western Pacific Ocean. It reaches a depth of about 10,935 meters (35,876 feet) below sea level. This is so deep that if Mount Everest were placed at the bottom of the Challenger Deep, its peak would still be more than 2,000 meters below the ocean surface.\n\nThis information is drawn from the article \"How deep is the ocean?\" on [SciQuest](https://sciquest.org/how-deep-is-the-ocean). Would you like to know more about the Mariana Trench or the life that exists in such extreme depths?",
+   "latency_s": 3.5
+  },
+  {
+   "name": "Rosa",
+   "lane": "D&D player, Vesper DMs, plays in role",
+   "time": "Jan 01, 11:11 AM CST",
+   "ts": 1798823492.9735022,
+   "ask": "Let me roll initiative if it comes at me. What do I need to roll?",
+   "reply": "You need to roll a d20. If you roll a 10 or higher, you will be able to react in time. If you roll a 9 or lower, you will be caught off guard.",
+   "latency_s": 1.4
+  },
+  {
+   "name": "Sam",
+   "lane": "everyday conversation, school, hobbies, small talk",
+   "time": "Jan 01, 11:11 AM CST",
+   "ts": 1798823475.3404264,
+   "ask": "How do I get better at drawing hands, they always look weird?",
+   "reply": "There are several strategies you can use to improve your ability to draw hands. One approach is to break down the hand into simpler shapes, such as cylinders or blocks, to get the basic structure right before adding details. This method helps you focus on the overall form rather than getting lost in the complexity of individual fingers and joints.\n\nAnother helpful technique is to practice drawing hands from different angles and perspectives. This can help you understand how the hand moves and changes shape depending on the position. You can also use references, such as photographs or real-life observations, to guide your drawings.\n\nIf you're looking for more structured guidance, there are many online tutorials and resources that can help you improve your skills. For example, the YouTube video \"How I learned to draw Hands\" provides a step-by-step approach to drawing hands, focusing on the structure and movement of the hand.\n\nWould you like to explore any of these techniques further?",
+   "latency_s": 3.7
+  },
+  {
+   "name": "Jude",
+   "lane": "story-driven gamer, Starfield and Zelda, follow-ups and variant phrasings",
+   "time": "Jan 01, 11:11 AM CST",
+   "ts": 1798823471.6652176,
+   "ask": "What is the deal with the Starborn in Starfield, in simple terms?",
+   "reply": "The Starborn are a group of humans in *Starfield* who have gained powerful abilities by connecting with something called the Unity. The Unity is a mysterious force that gives them special powers, like cloaking, time manipulation, and enhanced strength. \n\nThe Starborn are often seen as enemies because they want to control the Unity and use its power for their own goals. Some of them, like the Hunter and the Emissary, have different views on how the Unity should be used, which leads to conflicts.\n\nIn simple terms, the Starborn are humans who have become more powerful through the Unity, and their actions play a big role in the story of *Starfield*. Would you like to know more about how they interact with the game's story or characters?",
+   "latency_s": 30.1
+  },
+  {
+   "name": "Mina",
+   "lane": "Minecraft and sandbox gaming help",
+   "time": "Jan 01, 11:10 AM CST",
+   "ts": 1798823419.7933688,
+   "ask": "What should I build first in a new survival world?",
+   "reply": "In a new survival world, the first thing you should build is a **shelter**. A shelter provides protection from hostile mobs, weather, and other dangers. It's essential for survival, especially during the first night.\n\nA simple and functional shelter can be as basic as a small cabin or a cave with a fire. The key is to create a safe space where you can rest, store resources, and plan your next steps. As you progress, you can expand and improve your base.\n\nFor more detailed guidance, you can check out the guide on [ThingLabs](https://thinglabs.io/things-to-build-in-minecraft-survival).",
+   "latency_s": 3.2
+  },
+  {
+   "name": "Leo",
+   "lane": "music, instruments, learning and listening",
+   "time": "Jan 01, 11:09 AM CST",
+   "ts": 1798823393.2555177,
+   "ask": "What is the difference between a major and a minor chord, in sound?",
+   "reply": "A major chord sounds bright and happy, while a minor chord sounds darker and sadder. The difference comes from the notes in the chord. A major chord has a major third, which gives it that uplifting sound, and a minor chord has a minor third, which gives it a more somber tone. Would you like to hear examples of each?",
+   "latency_s": 1.7
+  },
+  {
+   "name": "Grace",
+   "lane": "travel, trips, places and planning",
+   "time": "Jan 01, 11:09 AM CST",
+   "ts": 1798823371.6941059,
+   "ask": "How do travel adapters work, do I need one for Japan?",
+   "reply": "You're asking about travel adapters and whether you need one for Japan. Let me explain.\n\nA travel adapter is a small device that changes the shape of your plug so it can fit into an outlet in another country. It doesn’t change the electricity itself — that’s what a voltage converter does. Most modern devices, like phones, laptops, and cameras, are designed to work with a range of voltages, so they usually only need an adapter, not a converter.\n\nJapan uses Type A and Type B outlets, which have two flat pins (Type A) or two flat pins plus a grounding pin (Type B). The standard voltage in Japan is 100 volts, with a frequency of 50 Hz in the east and 60 Hz in the west.\n\nIf you're traveling from the United States or Canada, your plugs (which are also Type A) should fit into Japanese outlets without an adapter. However, some outlets in Japan may not have grounding, so you might need a simple adapter if your plug has three prongs.\n\nIf you're from the UK, Europe, or Australia, you’ll likely need a plug adapter because your plugs don’t match the shape of Japanese outlets. Again, as long as your devices are compatible with 100 volts, you won’t need a voltage converter.\n\nFor more details, you can check out the information from [Japan Authentic](https://japanauthentic.com/blog/best-travel-adapter-japan) or [Travelodge Hotels](https://travelodgehotels.asia/travel-guide/japan-plug-travel-adapter).",
+   "latency_s": 5.1
+  },
+  {
+   "name": "Tom",
+   "lane": "school-style homework questions, maths and facts",
+   "time": "Jan 01, 11:09 AM CST",
+   "ts": 1798823344.8178034,
+   "ask": "What is the longest river in the world and how long is it?",
+   "reply": "The longest river in the world is the Nile River. It is approximately 6,650 kilometers (4,130 miles) long. The Nile flows through northeastern Africa, passing through countries such as Egypt, Sudan, and Uganda. This information comes from a study on the longest rivers of the world.",
+   "latency_s": 3.3
+  },
   {
    "name": "Felix",
    "lane": "sports, rules, training, records and results",
@@ -265,96 +373,6 @@
    "latency_s": 4.4
   },
   {
-   "name": "Jude",
-   "lane": "story-driven gamer, Starfield and Zelda, follow-ups and variant phrasings",
-   "time": "Jan 01, 10:58 AM CST",
-   "ts": 1798822714.3122337,
-   "ask": "How do I make money fast in Starfield that is not just looting?",
-   "reply": "In *Starfield*, there are several ways to make money fast beyond just looting. Here are some effective methods from the guide: - **Sell Survey Data to Vladimir**: Once you complete a full planetary survey, sell the data to Vladimir on The Eye for a high price. Generic traders will pay much less. - **Complete Mission Boards and Side Quests**: These provide steady income and often come with rewards like better gear. - **Contraband Smuggling**: This can be very profitable if you have shielded cargo to avoid scans on faction-controlled planets. - **Trade Authority Kiosk Sales**: Sell valuable items like antiques, books, and junk to the Trade Authority Kiosk at spaceports. These methods, especially combining Survey Data sales with mission boards, can help you earn credits quickly.\n\nSource: https://games.gg/starfield/guides/starfield-money-making-guide (games.gg).",
-   "latency_s": 29.3
-  },
-  {
-   "name": "Mina",
-   "lane": "Minecraft and sandbox gaming help",
-   "time": "Jan 01, 10:57 AM CST",
-   "ts": 1798822664.5110254,
-   "ask": "How do I get mending on my gear?",
-   "reply": "To get mending on your gear in *Minecraft*, you have a few options depending on whether you're referring to real-world clothing repair or the game. Here's a breakdown of both:\n\n### For Real-World Clothing Mending:\n1. **Prepare Your Supplies**: Gather a needle, thread, and any additional materials needed for the type of repair you're doing.\n2. **Identify the Damage**: Look at the area that needs mending, such as a tear, hole, or loose seam.\n3. **Sew the Area Together**: Depending on the type of fabric and the severity of the damage, you may choose to hand stitch or use a sewing machine. Follow the instructions for the specific type of mending and take your time to ensure it is done correctly.\n4. **Finish the Repair**: Once the area is sewn, trim any excess thread and check the repair to make sure it is secure.\n\nFor more detailed instructions, you can check out the guide on [Peace House Studio](https://www.peacehousestudio.com/blogs/news/get-mending-3-tips-to-ditch-fast-fashion-and-textile-waste).\n\n### For *Minecraft* Gear Mending:\n1. **Trade with a Villager**: One of the most reliable ways to get a mending book is by trading with a librarian villager. They can offer enchanted books, and sometimes they will have a Mending book.\n2. **Use a Lectern**: Place a lectern near the villager and check the trades. If the Mending book isn't available, break and replace the lectern to re-roll the trade.\n3. **Apply the Mending Enchantment**: Once you have a Mending book, you can apply it to your gear using an anvil. This will allow your gear to be repaired using experience orbs.\n\nFor more detailed guidance, you can check out the guide on [Esports Driven](https://esportsdriven.com/minecraft/guides/845/how-to-get-mending-in-minecraft).",
-   "latency_s": 4.5
-  },
-  {
-   "name": "Leo",
-   "lane": "music, instruments, learning and listening",
-   "time": "Jan 01, 10:57 AM CST",
-   "ts": 1798822636.7982137,
-   "ask": "What makes vinyl records sound different from streaming?",
-   "reply": "This can give it a warmer, richer feel. Streaming, on the other hand, uses digital files, which break the sound into tiny pieces of data. These pieces are then played back to recreate the sound. Would you like to explore what kind of music you enjoy, or maybe compare a few songs in both formats?",
-   "latency_s": 1.8
-  },
-  {
-   "name": "Grace",
-   "lane": "travel, trips, places and planning",
-   "time": "Jan 01, 10:56 AM CST",
-   "ts": 1798822611.3064291,
-   "ask": "How do I plan a trip to see cherry blossom in Japan?",
-   "reply": "You can check the cherry blossom forecast online to plan your visit. Would you like suggestions on the best places to see the blossoms?",
-   "latency_s": 1.3
-  },
-  {
-   "name": "Tom",
-   "lane": "school-style homework questions, maths and facts",
-   "time": "Jan 01, 10:56 AM CST",
-   "ts": 1798822586.894676,
-   "ask": "What is the difference between an acid and an alkali?",
-   "reply": "An acid is a substance that can donate a proton  in a chemical reaction. Acids often taste sour and can react with metals to produce hydrogen gas. An example of an acid is hydrochloric acid, which is found in the stomach and helps in digestion. An alkali, also known as a base, is a substance that can accept a proton in a chemical reaction. An example of an alkali is sodium hydroxide, which is used in making soap. E.",
-   "latency_s": 1.9
-  },
-  {
-   "name": "Priya",
-   "lane": "movies, recommendations, film questions",
-   "time": "Jan 01, 10:56 AM CST",
-   "ts": 1798822561.708555,
-   "ask": "What was the first film with sound like?",
-   "reply": "It was a big deal because it was the first feature-length motion picture to include synchronized dialogue, although it was mostly silent with some spoken lines and musical numbers.",
-   "latency_s": 1.7
-  },
-  {
-   "name": "Felix",
-   "lane": "sports, rules, training, records and results",
-   "time": "Jan 01, 10:55 AM CST",
-   "ts": 1798822539.5816762,
-   "ask": "How do home and away legs work in European football ties?",
-   "reply": "I could not get an answer about Stale away-goals rule presented as current to come together this time. Which part of Stale away-goals rule presented as current should I dig into first?",
-   "latency_s": 4.6
-  },
-  {
-   "name": "Nora",
-   "lane": "cooking and home, recipes, kitchen questions",
-   "time": "Jan 01, 10:55 AM CST",
-   "ts": 1798822514.2258334,
-   "ask": "My tomatoes from the garden are endless, what do I do with them all?",
-   "reply": "You could make a simple tomato sauce to use with pasta, or you could can them for later use. You could also make tomato soup, or use them in salads, sandwiches, or even as a base for other dishes. \n\nIf you'd like, I can help you come up with a few specific recipes or ideas for using your tomatoes. What sounds most appealing to you?",
-   "latency_s": 4.2
-  },
-  {
-   "name": "Ellis",
-   "lane": "plain loosely worded how-things-work questions",
-   "time": "Jan 01, 10:55 AM CST",
-   "ts": 1798822509.969979,
-   "ask": "Going back to earlier, you said something about Really. I keep thinking about it. What else should I know?",
-   "reply": "I said \"Really\" because it is a word that can open a door to deeper understanding. When someone says something, and you respond with \"Really,\" you are inviting them to go further, to explain, to clarify, to share more. It is a way of saying, I am listening, and I want to know more.\n\nThis is not just about words. It is about presence. It is about being fully there, not just in the moment, but in the meaning of what is being said. It is about curiosity, not judgment. It is about letting the other person feel seen, not just heard.\n\nIf you are thinking about \"Really,\" it may be because you are looking for a way to connect more deeply, or to understand something that feels important. What is it that you are thinking about, and what would you like to know more about?",
-   "latency_s": 2.0
-  },
-  {
-   "name": "Rosa",
-   "lane": "D&D player, Vesper DMs, plays in role",
-   "time": "Jan 01, 10:54 AM CST",
-   "ts": 1798822485.0077808,
-   "ask": "Going back to earlier, you said something about What. I keep thinking about it. What else should I know?",
-   "reply": "I said that if you were to head back up to the tavern, it's possible that some of the adventurers might notice you're back, depending on how long you've been away and how much attention they've been paying. If you were gone for only a short time, they may not have noticed your absence. However, if you were gone for a longer period, someone might ask where you've been.\n\nIn a lively tavern like this, people are often engaged in their own conversations and activities, so it's possible that no one will notice your return immediately. But if you're concerned about being noticed, you could try to be discreet or blend back into the group.\n\nWould you like to go back to the tavern now, or is there something else you'd like to do first?",
-   "latency_s": 2.0
-  },
-  {
    "name": "Sam",
    "lane": "everyday conversation, school, hobbies, small talk",
    "time": "Jan 01, 10:54 AM CST",
@@ -363,15 +381,6 @@
    "reply": "Here is your picture of a seaside town with boats in the harbour. Would you like me to change anything about it?",
    "latency_s": 10.0,
    "image": "feed-media/60f7a1655481.jpg"
-  },
-  {
-   "name": "Jude",
-   "lane": "story-driven gamer, Starfield and Zelda, follow-ups and variant phrasings",
-   "time": "Jan 01, 10:53 AM CST",
-   "ts": 1798822435.1299305,
-   "ask": "Going back to earlier, you said something about Anti. I keep thinking about it. What else should I know?",
-   "reply": "It works by lifting enemies into the air, making them vulnerable to attacks. Here are a few more things to consider: - When enemies are airborne, they are harder to hit with melee attacks, but they are more exposed to ranged weapons and explosives. This can be a great way to clear out groups of enemies quickly. - The power can also be used to lift yourself or others, which can help in navigating difficult terrain or reaching higher areas. - It's not just for direct combat. You can use it to create space, reposition, or set up for a better attack. Would you like tips on how to use it effectively in different situations?",
-   "latency_s": 2.1
   },
   {
    "name": "Rosa",
