@@ -54,6 +54,7 @@
   @media (max-width:820px){.gallery{grid-template-columns:1fr}}
   figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
   figure img{width:100%;height:auto;border-radius:6px;display:block}
+  figure video{width:100%;height:auto;border-radius:6px;display:block;background:#02081a}
   figcaption{margin-top:10px;font-size:14px;color:var(--muted)}
   table.rates{border-collapse:collapse;width:100%;max-width:700px}
   table.rates th,table.rates td{border-top:1px solid var(--line);padding:10px 8px;text-align:left;font-size:15.5px;vertical-align:top}
@@ -129,6 +130,13 @@
     <section>
       <h2>Recent work from the lab</h2>
       <div class="gallery">
+        <figure>
+          <video controls muted loop playsinline preload="metadata" poster="print-lab-k2plus-skull-poster.jpg" aria-label="The Creality K2 Plus printing a white anatomically accurate academic skull model, supports visible, layers going down clean">
+            <source src="print-lab-k2plus-skull-printing.mp4" type="video/mp4">
+            Your browser does not support embedded video.
+          </video>
+          <figcaption>Printing now on our Creality K2 Plus: an anatomically accurate skull model for academic study use, in white PLA. Supports in place, layers going down clean.</figcaption>
+        </figure>
         <figure>
           <img src="print-lab-skull-holder-finished.jpg" alt="The finished white partial skull glasses and key holder on a wood table, printed in white PLA on the Bambu Lab H3C" loading="lazy">
           <figcaption>The finished skull glasses and key holder, printed in white PLA on our Bambu Lab H3C: the same skull that was on the printer above, now off the plate and ready to use.</figcaption>
